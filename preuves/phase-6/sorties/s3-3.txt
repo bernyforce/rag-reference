@@ -1,0 +1,4 @@
+$ python3 outils/explicabilite.py verif-carte
+{"fichiers_suivis": 2, "manquants": []}
+VERDICT_CARTE PASS manquants=0
+(code 0, 0.0 s)

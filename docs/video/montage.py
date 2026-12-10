@@ -154,6 +154,9 @@ def html_terminal(cmd, sortie, code, page, pages):
     return f'<!doctype html><meta charset="utf-8"><style>{CSS}</style><div class="bar"><b>terminal</b> réel, rejeu du {time.strftime("%Y-%m-%d")}</div><pre>{corps}</pre>{t}'
 
 
+SCENES = 14  # une scène par phase (0 à 7, avec 3b et 4b), plus carte, Modèles, Colab et effet final
+
+
 def cmd_images():
     from playwright.sync_api import sync_playwright
     scenes = lire_script()
@@ -188,6 +191,11 @@ def cmd_images():
                         f = img / f"{nom}{'' if len(morceaux)==1 else chr(97+j)}.png"
                         page.screenshot(path=str(f))
                         plan[s["n"]].append(str(f))
+                elif typ == "img":
+                    f = img / f"{nom}.png"
+                    sh(["ffmpeg", "-y", "-loglevel", "error", "-i", str(ROOT / val), "-vf",
+                        f"scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2:color=0x0d1117", str(f)])
+                    plan[s["n"]].append(str(f))
                 elif typ == "clip":
                     plan[s["n"]].append(str(enregistrer_clip(pw, nom)))
         nav.close()
@@ -314,10 +322,10 @@ def cmd_controles():
     res = {
         "date": time.strftime("%Y-%m-%dT%H:%M:%S"),
         "scenes_script": len(scenes),
-        "scenes_attendues": 9,
-        "scenes_presentes": len(scenes) == 9 and len(ch) == 9,
+        "scenes_attendues": SCENES,
+        "scenes_presentes": len(scenes) == SCENES and len(ch) == SCENES,
         "duree_s": round(d, 2),
-        "duree_entre_480_et_720": 480 <= d <= 720,
+        "duree_entre_600_et_900": 600 <= d <= 900,
         "ffprobe_v_error_sortie": ff.stderr.strip() + ff.stdout.strip(),
         "ffprobe_sans_sortie": not (ff.stderr.strip() + ff.stdout.strip()),
         "codec_video": video["codec_name"], "resolution": f"{video['width']}x{video['height']}",
@@ -330,8 +338,8 @@ def cmd_controles():
         "luminance_images": lum,
         "luminance_toutes_sup_20": all(x["ok"] for x in lum),
     }
-    res["verdict"] = "PASS" if all(res[k] for k in ("scenes_presentes", "duree_entre_480_et_720", "ffprobe_sans_sortie", "h264_1920x1080",
-                                                      "ecart_inferieur_2s", "luminance_toutes_sup_20", "piste_sous_titres")) and len(ch) == 9 else "FAIL"
+    res["verdict"] = "PASS" if all(res[k] for k in ("scenes_presentes", "duree_entre_600_et_900", "ffprobe_sans_sortie", "h264_1920x1080",
+                                                      "ecart_inferieur_2s", "luminance_toutes_sup_20", "piste_sous_titres")) and len(ch) == SCENES else "FAIL"
     PREUVES.mkdir(parents=True, exist_ok=True)
     (PREUVES / "controles.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     print(res["verdict"], f"{d:.1f}s", "chapitres", len(ch), "ecart", res["ecart_fin_srt_duree_s"])

@@ -14,6 +14,7 @@ Généré par `python3 outils/explicabilite.py carte`, contrôlé par `python3 o
 00-DIRECTION/mission/dashboard/
 contrats/
 docs/
+docs/initialisation/
 docs/modules/
 docs/phases/
 docs/video/
@@ -40,6 +41,7 @@ tests/
 | `00-DIRECTION/bascule-gemma-verif-task.md` | Mandat du vérificateur pour bascule-gemma. | Fixe les contrôles rejoués avant le verdict. |
 | `00-DIRECTION/checklist-state.js` | État lu par checklist.html. | Alimente la checklist. |
 | `00-DIRECTION/checklist.html` | Checklist visuelle de la mission. | Montre l'état des étapes. |
+| `00-DIRECTION/colab-cellule-jeton.md` | Contrat, plan ou checklist gelés de la mission finale. | Le SHA gelé empêche de changer les règles en cours. |
 | `00-DIRECTION/explicabilite-task.md` | Mandat de l'exécutant pour explicabilite. | Fixe le périmètre et les critères binaires. |
 | `00-DIRECTION/final-b-task.md` | Mandat de l'exécutant pour final-b. | Fixe le périmètre et les critères binaires. |
 | `00-DIRECTION/final-report.md` | Rapport de l'exécutant pour final. | Trace de ce qui a été fait, à vérifier sur preuves. |
@@ -137,6 +139,16 @@ tests/
 | `docs/decision-skill.md` | Décision sur le skill. | Document de référence pour le lecteur. |
 | `docs/index.html` | Version HTML (5 thèmes) de index.md. | Lecture confortable dans le navigateur. |
 | `docs/index.md` | Index de la documentation. | Document de référence pour le lecteur. |
+| `docs/initialisation/cahier-des-charges.html` | Version HTML (5 thèmes) de cahier-des-charges.md. | Lecture confortable dans le navigateur. |
+| `docs/initialisation/cahier-des-charges.md` | Initialisation du projet : cahier des charges. | Fixe le cadre et les critères avant de construire. |
+| `docs/initialisation/checklist-conformite.html` | Version HTML (5 thèmes) de checklist-conformite.md. | Lecture confortable dans le navigateur. |
+| `docs/initialisation/checklist-conformite.md` | Initialisation du projet : checklist conformite. | Fixe le cadre et les critères avant de construire. |
+| `docs/initialisation/document-cadre.html` | Version HTML (5 thèmes) de document-cadre.md. | Lecture confortable dans le navigateur. |
+| `docs/initialisation/document-cadre.md` | Initialisation du projet : document cadre. | Fixe le cadre et les critères avant de construire. |
+| `docs/initialisation/index.html` | Version HTML (5 thèmes) de index.md. | Lecture confortable dans le navigateur. |
+| `docs/initialisation/index.md` | Initialisation du projet : index. | Fixe le cadre et les critères avant de construire. |
+| `docs/initialisation/plan-jalons.html` | Version HTML (5 thèmes) de plan-jalons.md. | Lecture confortable dans le navigateur. |
+| `docs/initialisation/plan-jalons.md` | Initialisation du projet : plan jalons. | Fixe le cadre et les critères avant de construire. |
 | `docs/modules/cli.html` | Version HTML (5 thèmes) de cli.md. | Lecture confortable dans le navigateur. |
 | `docs/modules/cli.md` | Documentation du module cli. | Dit quoi, comment l'appeler et comment changer son modèle. |
 | `docs/modules/client.html` | Version HTML (5 thèmes) de client.md. | Lecture confortable dans le navigateur. |
@@ -193,6 +205,7 @@ tests/
 | `docs/sources.md` | Sources citées. | Document de référence pour le lecteur. |
 | `docs/video/fabriquer.sh` | Refait toute la vidéo : narration, images, sous-titres, montage. | La vidéo se régénère depuis le script. |
 | `docs/video/montage.py` | Montage de la vidéo à partir de script.md. | Lie chaque scène à ses captures et à sa narration. |
+| `docs/video/rag-reference.mp4` | Vidéo explicative finale, une scène par phase. | Montre le projet en vraies captures (E6). |
 | `docs/video/script.md` | Source unique de la vidéo : une scène par phase. | Le texte dit et montré vient d'ici. |
 | `docs/video/sous-titres.srt` | Sous-titres alignés sur la narration. | Rend la vidéo lisible sans le son. |
 

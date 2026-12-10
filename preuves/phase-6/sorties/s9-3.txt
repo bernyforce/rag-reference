@@ -1,7 +1,4 @@
-$ grep -A4 "^## Q24" preuves/phase-4/demo.md
-## Q24 (image) : Quel thème est sélectionné dans la liste déroulante de la capture theme_win98.png ?
-
-Réponse : Le thème sélectionné dans la liste déroulante de la capture **theme_win98.png** est **Windows 98** [3].
-
-- [3] 420-A61/cours01_flask/tutoriel_interactif/theme_win98.png, page 1, type image
-(code 0, 0.0 s)
+$ ./rejouer.sh 4b
+phase 4b : pas de rejeu léger (phases 6 et 7 non faites à ce jour)
+OK /Users/bf/orca/workspaces/rag-reference/marron/docs/video/sortie/copie/preuves/rejeu-2026-12-10.json
+(code 1, 0.0 s)

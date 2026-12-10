@@ -1,4 +1,4 @@
-$ ./rejouer.sh 3b
-phase 3b : obtenu PASS, attendu PASS
+$ ./rejouer.sh 3
+phase 3 : obtenu PARTIEL, attendu PARTIEL
 OK /Users/bf/orca/workspaces/rag-reference/marron/docs/video/sortie/copie/preuves/rejeu-2026-12-10.json
-(code 0, 2.7 s)
+(code 1, 0.0 s)

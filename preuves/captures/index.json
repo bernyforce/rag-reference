@@ -21,7 +21,8 @@
   "phase-4b",
   "phase-5",
   "phase-6",
-  "phase-7"
+  "phase-7",
+  "carnet-colab"
  ],
  "captures": [
   {
@@ -155,6 +156,12 @@
    "fichier": "preuves/captures/phase-7.png",
    "quoi": "docs/phases/phase-7.html, section Code déterminant",
    "luminance": 245.09
+  },
+  {
+   "element": "carnet-colab",
+   "fichier": "preuves/captures/carnet-colab.png",
+   "quoi": "carnet exécuté dans le vrai Google Colab (GPU T4), cellule d'installation : install.sh PASS",
+   "luminance": 242.16
   }
  ]
 }

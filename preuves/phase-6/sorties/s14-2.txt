@@ -1,0 +1,11 @@
+$ ./rag.sh search "theme_win98 thème sélectionné liste déroulante" 2>&1 | cut -c1-170 | head -n 9
+0.0325 cos=0.495 420-A61/cours01_flask/tutoriel_interactif/theme_linuxmint.png, page 1 [420-A61-BB_PR_PARATION_DE_LA_SOLUTION_D_-50c3b5c2]
+   [420-A61/cours01_flask/tutoriel_interactif/theme_linuxmint.png, page 1] [Texte lu dans l'image] © Collège de Bois-de-Boulogne (Déploiement Flask)  Theme: Linux 
+0.0315 cos=0.444 420-A61/cours01_flask/tutoriel_interactif/theme_winxp.png, page 1 [420-A61-BB_PR_PARATION_DE_LA_SOLUTION_D_-50c3b5c2]
+   [420-A61/cours01_flask/tutoriel_interactif/theme_winxp.png, page 1] [Texte lu dans l'image] © Collège de Bois-de-Boulogne - 420-A61-BB - Exercice 1  (Déploiemen
+0.0315 cos=0.436 420-A61/cours01_flask/tutoriel_interactif/theme_macos.png, page 1 [420-A61-BB_PR_PARATION_DE_LA_SOLUTION_D_-50c3b5c2]
+   [420-A61/cours01_flask/tutoriel_interactif/theme_macos.png, page 1] [Texte lu dans l'image] © Collège de Bois-de-Boulogne (Déploiement Flask)  Théme: @ macOS Cu
+0.0313 cos=0.408 420-A61/cours01_flask/tutoriel_interactif/theme_win98.png, page 1 [420-A61-BB_PR_PARATION_DE_LA_SOLUTION_D_-50c3b5c2]
+   [420-A61/cours01_flask/tutoriel_interactif/theme_win98.png, page 1] [Texte lu dans l'image] © Collège de Bois-de-Boulogne - 420-A61-BB : Exercice 1  ÉTAPES DE L
+0.0277 cos=0.389 420-A61/cours01_flask/tutoriel_interactif/theme_void.png, page 1 [420-A61-BB_PR_PARATION_DE_LA_SOLUTION_D_-50c3b5c2]
+(code 0, 0.1 s)

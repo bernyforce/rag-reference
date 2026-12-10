@@ -106,6 +106,8 @@ def role(f):
     if f.startswith("docs/"):
         if p.suffix == ".html":
             return (f"Version HTML (5 thèmes) de {p.with_suffix('.md').name}.", "Lecture confortable dans le navigateur.")
+        if f.startswith("docs/initialisation/"):
+            return (f"Initialisation du projet : {p.stem.replace('-', ' ')}.", "Fixe le cadre et les critères avant de construire.")
         if f.startswith("docs/modules/"):
             return (f"Documentation du module {p.stem}.", "Dit quoi, comment l'appeler et comment changer son modèle.")
         if f.startswith("docs/phases/"):

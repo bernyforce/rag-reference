@@ -51,6 +51,7 @@ Changer de modèle : modifier la ligne `modele:` du rôle dans [modeles.yaml](mo
 - [Carte des fichiers](docs/carte-des-fichiers.md) : chaque fichier, son rôle et pourquoi il compte.
 - [Présentation, une diapositive par phase](docs/presentation.md).
 - [Rapport final](docs/rapport-final.md) et [index de la documentation](docs/index.md).
+- [Initialisation du projet](docs/initialisation/index.md).
 - [Rejouer pas à pas](REJOUER.md), et le [carnet Colab](notebooks/rag-reference.ipynb).
 - [Vidéo explicative](docs/video/rag-reference.mp4), son [script](docs/video/script.md) et ses [sous-titres](docs/video/sous-titres.srt).
 

@@ -1,0 +1,24 @@
+$ cat preuves/colab/sorties-resume.txt | head -n 22
+== c02 (198 car.)
+dépôt : /private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/9f2c4d7b-1161-4191-a618-82fecb2e1504/scratchpad/nbt4/rag-reference | port réponse : 8031 | petit modèle : qwen2.5:1.5b
+== c03 (335 car.)
+modèles téléchargés : bge-m3, qwen2.5:1.5b
+== Environnement Python (.venv)
+
+== Outils système (tesseract, pdftoppm)
+== Modèle d'embeddings (Ollama)
+== Blocs de modeles.yaml
+  reponse: répond (gemma-4-26B-A4B-heretic-Q4_K_M)
+  embeddings: répond (bge-m3)
+  vision: répond (qwen2.5vl-3b-cpu)
+  reranker: répond (bge-reranker-v2-m3)
+PASS
+== c05 (417 car.)
+e:
+5-  fournisseur: local
+6-  base_url: http://127.0.0.1:8000/v1
+7-  modele: gemma-4-26B-A4B-heretic-Q4_K_M
+/private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/9f2c4d7b-1161-4191-a618-82fecb2e1504/scratchpad/nbt4/rag-reference/.backups/modeles.yaml.bak-20261210-080817-666774
+APRÈS :
+4:reponse:
+(code 0, 0.0 s)

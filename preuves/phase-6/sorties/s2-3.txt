@@ -1,7 +1,7 @@
 $ .venv/bin/python -m unittest discover -s tests 2>&1 | tail -n 6
 .........................
 ----------------------------------------------------------------------
-Ran 25 tests in 21.013s
+Ran 25 tests in 20.261s
 
 OK
-(code 0, 21.1 s)
+(code 0, 20.4 s)

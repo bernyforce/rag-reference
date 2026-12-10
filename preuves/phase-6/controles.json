@@ -1,35 +1,40 @@
 {
- "date": "2026-12-10T05:24:15",
- "scenes_script": 9,
- "scenes_attendues": 9,
+ "date": "2026-12-10T08:45:01",
+ "scenes_script": 14,
+ "scenes_attendues": 14,
  "scenes_presentes": true,
- "duree_s": 600.82,
- "duree_entre_480_et_720": true,
+ "duree_s": 766.77,
+ "duree_entre_600_et_900": true,
  "ffprobe_v_error_sortie": "",
  "ffprobe_sans_sortie": true,
  "codec_video": "h264",
  "resolution": "1920x1080",
  "h264_1920x1080": true,
  "piste_sous_titres": true,
- "chapitres": 9,
+ "chapitres": 14,
  "titres_chapitres": [
   "Scène 1 : Phase 0, le cadrage",
   "Scène 2 : Phase 1, la construction",
-  "Scène 3 : Phase 2, brancher et débrancher un dossier",
-  "Scène 4 : Phase 3, choisir les modèles sur processeur seul",
-  "Scène 5 : Phase 3b, le cockpit",
-  "Scène 6 : Phase 4, la mesure sur le dossier Automne 2026",
-  "Scène 7 : Phase 5, rejouable et documenté",
-  "Scène 8 : Phase 7, le rejeu à froid",
-  "Scène 9 : L'effet final"
+  "Scène 3 : La carte des fichiers",
+  "Scène 4 : Phase 2, brancher et débrancher un dossier",
+  "Scène 5 : Phase 3, choisir les modèles sur processeur seul",
+  "Scène 6 : Phase 3b, le cockpit",
+  "Scène 7 : L'onglet Modèles et la bascule",
+  "Scène 8 : Phase 4, la mesure sur le dossier Automne 2026",
+  "Scène 9 : Phase 4b, l'essai vision sur toutes les images",
+  "Scène 10 : Phase 5, rejouable et documenté",
+  "Scène 11 : Phase 6, la vidéo elle-même",
+  "Scène 12 : Phase 7, le rejeu à froid",
+  "Scène 13 : Le carnet Colab",
+  "Scène 14 : L'effet final"
  ],
- "fin_dernier_sous_titre_s": 599.82,
+ "fin_dernier_sous_titre_s": 765.77,
  "ecart_fin_srt_duree_s": 1.0,
  "ecart_inferieur_2s": true,
  "luminance_images": [
   {
    "image": "s1-1.png",
-   "luminance_moyenne": 227.5,
+   "luminance_moyenne": 225.75,
    "ok": true
   },
   {
@@ -39,12 +44,107 @@
   },
   {
    "image": "s1-3.png",
-   "luminance_moyenne": 227.5,
+   "luminance_moyenne": 223.8,
+   "ok": true
+  },
+  {
+   "image": "s1-4.png",
+   "luminance_moyenne": 206.52,
+   "ok": true
+  },
+  {
+   "image": "s10-1.png",
+   "luminance_moyenne": 226.21,
+   "ok": true
+  },
+  {
+   "image": "s10-2.png",
+   "luminance_moyenne": 61.01,
+   "ok": true
+  },
+  {
+   "image": "s10-3.png",
+   "luminance_moyenne": 229.18,
+   "ok": true
+  },
+  {
+   "image": "s10-4.png",
+   "luminance_moyenne": 207.07,
+   "ok": true
+  },
+  {
+   "image": "s11-1.png",
+   "luminance_moyenne": 226.15,
+   "ok": true
+  },
+  {
+   "image": "s11-2.png",
+   "luminance_moyenne": 206.85,
+   "ok": true
+  },
+  {
+   "image": "s12-1.png",
+   "luminance_moyenne": 226.07,
+   "ok": true
+  },
+  {
+   "image": "s12-2.png",
+   "luminance_moyenne": 60.73,
+   "ok": true
+  },
+  {
+   "image": "s12-3.png",
+   "luminance_moyenne": 206.99,
+   "ok": true
+  },
+  {
+   "image": "s12-4.png",
+   "luminance_moyenne": 30.94,
+   "ok": true
+  },
+  {
+   "image": "s13-1.png",
+   "luminance_moyenne": 184.97,
+   "ok": true
+  },
+  {
+   "image": "s13-2.png",
+   "luminance_moyenne": 187.88,
+   "ok": true
+  },
+  {
+   "image": "s13-3.png",
+   "luminance_moyenne": 187.87,
+   "ok": true
+  },
+  {
+   "image": "s13-4.png",
+   "luminance_moyenne": 187.95,
+   "ok": true
+  },
+  {
+   "image": "s13-5.png",
+   "luminance_moyenne": 189.04,
+   "ok": true
+  },
+  {
+   "image": "s14-1.png",
+   "luminance_moyenne": 227.82,
+   "ok": true
+  },
+  {
+   "image": "s14-2.png",
+   "luminance_moyenne": 71.7,
+   "ok": true
+  },
+  {
+   "image": "s14-3.png",
+   "luminance_moyenne": 62.5,
    "ok": true
   },
   {
    "image": "s2-1.png",
-   "luminance_moyenne": 227.95,
+   "luminance_moyenne": 226.39,
    "ok": true
   },
   {
@@ -58,48 +158,93 @@
    "ok": true
   },
   {
+   "image": "s2-4.png",
+   "luminance_moyenne": 207.09,
+   "ok": true
+  },
+  {
+   "image": "s2-5.png",
+   "luminance_moyenne": 30.94,
+   "ok": true
+  },
+  {
    "image": "s3-1.png",
-   "luminance_moyenne": 227.7,
+   "luminance_moyenne": 205.72,
    "ok": true
   },
   {
    "image": "s3-2.png",
-   "luminance_moyenne": 61.01,
+   "luminance_moyenne": 37.45,
+   "ok": true
+  },
+  {
+   "image": "s3-3.png",
+   "luminance_moyenne": 31.83,
    "ok": true
   },
   {
    "image": "s4-1.png",
-   "luminance_moyenne": 227.2,
+   "luminance_moyenne": 225.96,
    "ok": true
   },
   {
    "image": "s4-2.png",
-   "luminance_moyenne": 61.07,
+   "luminance_moyenne": 61.01,
    "ok": true
   },
   {
    "image": "s4-3.png",
-   "luminance_moyenne": 227.2,
+   "luminance_moyenne": 206.81,
+   "ok": true
+  },
+  {
+   "image": "s4-4.png",
+   "luminance_moyenne": 32.09,
+   "ok": true
+  },
+  {
+   "image": "s4-5.png",
+   "luminance_moyenne": 34.35,
+   "ok": true
+  },
+  {
+   "image": "s4-6.png",
+   "luminance_moyenne": 30.92,
    "ok": true
   },
   {
    "image": "s5-1.png",
-   "luminance_moyenne": 227.76,
+   "luminance_moyenne": 225.85,
    "ok": true
   },
   {
    "image": "s5-2.png",
-   "luminance_moyenne": 61.03,
+   "luminance_moyenne": 61.07,
+   "ok": true
+  },
+  {
+   "image": "s5-3.png",
+   "luminance_moyenne": 224.62,
+   "ok": true
+  },
+  {
+   "image": "s5-4.png",
+   "luminance_moyenne": 206.71,
+   "ok": true
+  },
+  {
+   "image": "s5-5.png",
+   "luminance_moyenne": 32.89,
    "ok": true
   },
   {
    "image": "s6-1.png",
-   "luminance_moyenne": 227.39,
+   "luminance_moyenne": 225.83,
    "ok": true
   },
   {
    "image": "s6-2.png",
-   "luminance_moyenne": 61.07,
+   "luminance_moyenne": 61.03,
    "ok": true
   },
   {
@@ -108,53 +253,73 @@
    "ok": true
   },
   {
+   "image": "s6-4.png",
+   "luminance_moyenne": 206.6,
+   "ok": true
+  },
+  {
+   "image": "s6-5.png",
+   "luminance_moyenne": 207.35,
+   "ok": true
+  },
+  {
    "image": "s7-1.png",
-   "luminance_moyenne": 227.47,
+   "luminance_moyenne": 126.28,
    "ok": true
   },
   {
    "image": "s7-2.png",
-   "luminance_moyenne": 61.01,
+   "luminance_moyenne": 122.81,
    "ok": true
   },
   {
    "image": "s7-3.png",
-   "luminance_moyenne": 229.18,
+   "luminance_moyenne": 120.8,
    "ok": true
   },
   {
    "image": "s8-1.png",
-   "luminance_moyenne": 227.85,
+   "luminance_moyenne": 226.44,
    "ok": true
   },
   {
    "image": "s8-2.png",
-   "luminance_moyenne": 61.2,
+   "luminance_moyenne": 61.07,
    "ok": true
   },
   {
    "image": "s8-3.png",
-   "luminance_moyenne": 60.2,
+   "luminance_moyenne": 206.93,
+   "ok": true
+  },
+  {
+   "image": "s8-4.png",
+   "luminance_moyenne": 32.19,
    "ok": true
   },
   {
    "image": "s9-1.png",
-   "luminance_moyenne": 228.08,
+   "luminance_moyenne": 225.61,
    "ok": true
   },
   {
    "image": "s9-2.png",
-   "luminance_moyenne": 71.7,
+   "luminance_moyenne": 206.14,
    "ok": true
   },
   {
    "image": "s9-3.png",
-   "luminance_moyenne": 62.5,
+   "luminance_moyenne": 61.23,
    "ok": true
   },
   {
    "image": "s5-3.mp4 (image à 5 s)",
    "luminance_moyenne": 227.41,
+   "ok": true
+  },
+  {
+   "image": "s6-3.mp4 (image à 5 s)",
+   "luminance_moyenne": 227.38,
    "ok": true
   }
  ],

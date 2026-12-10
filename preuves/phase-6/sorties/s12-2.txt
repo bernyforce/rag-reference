@@ -1,0 +1,15 @@
+$ ls preuves/phase-7
+corr
+inv
+k1.log
+k2-diff.txt
+k2-tentative-a.log
+k2.json
+k2.log
+k3.log
+k4.txt
+k5.txt
+memoire-apres.json
+verif
+verif2
+(code 0, 0.0 s)

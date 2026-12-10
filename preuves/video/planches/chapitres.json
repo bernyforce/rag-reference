@@ -1,0 +1,158 @@
+{
+    "chapters": [
+        {
+            "id": 0,
+            "time_base": "1/24000000",
+            "start": 0,
+            "start_time": "0.000000",
+            "end": 1602960000,
+            "end_time": "66.790000",
+            "tags": {
+                "title": "Scène 1 : Phase 0, le cadrage"
+            }
+        },
+        {
+            "id": 1,
+            "time_base": "1/24000000",
+            "start": 1602960000,
+            "start_time": "66.790000",
+            "end": 3131760000,
+            "end_time": "130.490000",
+            "tags": {
+                "title": "Scène 2 : Phase 1, la construction"
+            }
+        },
+        {
+            "id": 2,
+            "time_base": "1/24000000",
+            "start": 3131760000,
+            "start_time": "130.490000",
+            "end": 4017840000,
+            "end_time": "167.410000",
+            "tags": {
+                "title": "Scène 3 : La carte des fichiers"
+            }
+        },
+        {
+            "id": 3,
+            "time_base": "1/24000000",
+            "start": 4017840000,
+            "start_time": "167.410000",
+            "end": 5446080000,
+            "end_time": "226.920000",
+            "tags": {
+                "title": "Scène 4 : Phase 2, brancher et débrancher un dossier"
+            }
+        },
+        {
+            "id": 4,
+            "time_base": "1/24000000",
+            "start": 5446080000,
+            "start_time": "226.920000",
+            "end": 7189200000,
+            "end_time": "299.550000",
+            "tags": {
+                "title": "Scène 5 : Phase 3, choisir les modèles sur processeur seul"
+            }
+        },
+        {
+            "id": 5,
+            "time_base": "1/24000000",
+            "start": 7189200000,
+            "start_time": "299.550000",
+            "end": 8640480000,
+            "end_time": "360.020000",
+            "tags": {
+                "title": "Scène 6 : Phase 3b, le cockpit"
+            }
+        },
+        {
+            "id": 6,
+            "time_base": "1/24000000",
+            "start": 8640480000,
+            "start_time": "360.020000",
+            "end": 9552336000,
+            "end_time": "398.014000",
+            "tags": {
+                "title": "Scène 7 : L'onglet Modèles et la bascule"
+            }
+        },
+        {
+            "id": 7,
+            "time_base": "1/24000000",
+            "start": 9552336000,
+            "start_time": "398.014000",
+            "end": 11421000000,
+            "end_time": "475.875000",
+            "tags": {
+                "title": "Scène 8 : Phase 4, la mesure sur le dossier Automne 2026"
+            }
+        },
+        {
+            "id": 8,
+            "time_base": "1/24000000",
+            "start": 11421000000,
+            "start_time": "475.875000",
+            "end": 12223464000,
+            "end_time": "509.311000",
+            "tags": {
+                "title": "Scène 9 : Phase 4b, l'essai vision sur toutes les images"
+            }
+        },
+        {
+            "id": 9,
+            "time_base": "1/24000000",
+            "start": 12223464000,
+            "start_time": "509.311000",
+            "end": 13770744000,
+            "end_time": "573.781000",
+            "tags": {
+                "title": "Scène 10 : Phase 5, rejouable et documenté"
+            }
+        },
+        {
+            "id": 10,
+            "time_base": "1/24000000",
+            "start": 13770744000,
+            "start_time": "573.781000",
+            "end": 14618424000,
+            "end_time": "609.101000",
+            "tags": {
+                "title": "Scène 11 : Phase 6, la vidéo elle-même"
+            }
+        },
+        {
+            "id": 11,
+            "time_base": "1/24000000",
+            "start": 14618424000,
+            "start_time": "609.101000",
+            "end": 15489144000,
+            "end_time": "645.381000",
+            "tags": {
+                "title": "Scène 12 : Phase 7, le rejeu à froid"
+            }
+        },
+        {
+            "id": 12,
+            "time_base": "1/24000000",
+            "start": 15489144000,
+            "start_time": "645.381000",
+            "end": 16382904000,
+            "end_time": "682.621000",
+            "tags": {
+                "title": "Scène 13 : Le carnet Colab"
+            }
+        },
+        {
+            "id": 13,
+            "time_base": "1/24000000",
+            "start": 16382904000,
+            "start_time": "682.621000",
+            "end": 18402504000,
+            "end_time": "766.771000",
+            "tags": {
+                "title": "Scène 14 : L'effet final"
+            }
+        }
+    ]
+}
