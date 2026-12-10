@@ -42,6 +42,7 @@ tests/
 | `00-DIRECTION/checklist-state.js` | État lu par checklist.html. | Alimente la checklist. |
 | `00-DIRECTION/checklist.html` | Checklist visuelle de la mission. | Montre l'état des étapes. |
 | `00-DIRECTION/colab-cellule-jeton.md` | Contrat, plan ou checklist gelés de la mission finale. | Le SHA gelé empêche de changer les règles en cours. |
+| `00-DIRECTION/explicabilite-report.md` | Rapport de l'exécutant pour explicabilite. | Trace de ce qui a été fait, à vérifier sur preuves. |
 | `00-DIRECTION/explicabilite-task.md` | Mandat de l'exécutant pour explicabilite. | Fixe le périmètre et les critères binaires. |
 | `00-DIRECTION/final-b-task.md` | Mandat de l'exécutant pour final-b. | Fixe le périmètre et les critères binaires. |
 | `00-DIRECTION/final-report.md` | Rapport de l'exécutant pour final. | Trace de ce qui a été fait, à vérifier sur preuves. |
