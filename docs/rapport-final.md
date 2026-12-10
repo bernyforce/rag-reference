@@ -93,6 +93,15 @@ Verdict : PARTIEL puis PASS en 7b ; mémoire avant incomplète (2 modèles).
 - Preuves : `preuves/phase-7/verif/`, `preuves/phase-7/verif2/`.
 - Preuve : `preuves/phase-7/` ([détail](phases/phase-7.md))
 
+## Bascule vers gemma-4-26B (choix de Bernard)
+Verdict : PASS (B1, B2, B3, B5) ; seuil citations non atteint (B4).
+
+- Rôle réponse : gemma-4-26B-A4B-heretic-Q4_K_M sur 127.0.0.1:8000, ligne « bascule » dans `data/journal-modeles.jsonl`.
+- top_k 6 : fidélité 0,8929, citations 0,9286, refus 1,0, 2,58 s par question, RAM max 16,57 Go.
+- Essai unique top_k 12 (sources : Anthropic « Contextual Retrieval » 2024-09-19, Liu et al. arXiv:2307.03172) : fidélité 0,9286, citations 0,9286, refus 1,0, 4,77 s par question. Retenu.
+- Citations sous 0,95 : Q11 et Q12 citent la bonne leçon à la mauvaise page.
+- Preuve : `preuves/bascule-gemma/metriques.md`, verdict `00-DIRECTION/bascule-gemma-verdict.md`.
+
 ## Démo de 10 questions (phase 4)
 Réponses et sources de `preuves/phase-4/demo.md` (page, fichier, type de source). Vidéo : [rag-reference.mp4](video/sortie/rag-reference.mp4).
 

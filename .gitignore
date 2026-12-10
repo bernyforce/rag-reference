@@ -16,3 +16,5 @@ preuves/phase-0/inventaire.csv
 preuves/phase-0/sous-ensemble.txt
 preuves/**/inventaire.csv
 preuves/**/sous-ensemble.txt
+preuves/final/commit.txt
+preuves/final/b/stat.txt

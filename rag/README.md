@@ -30,9 +30,10 @@ Dans `modeles.yaml`, modifier la ligne `modele:` du bloc voulu (et `base_url:` s
 - Ollama : option `num_gpu: 0` (Modelfile `PARAMETER num_gpu 0`, ou `"options": {"num_gpu": 0}` dans la requête).
 
 ## Démarrage CPU seul des modèles retenus (phase 3)
-Tous sont forcés sur CPU. Ports : réponse 8104, embeddings Ollama 11434.
+Tous sont forcés sur CPU. Ports : réponse 8000, embeddings Ollama 11434. Depuis le 2026-12-10, le rôle réponse est gemma-4-26B (choix de Bernard, `preuves/bascule-gemma/`), avec `top_k: 12` dans `config.yaml`.
 ```
-# Réponse : Qwen4-35B-A3B (le llama-server Homebrew ne charge pas Qwen4, on utilise le build qwen4)
+# Réponse : gemma-4-26B-A4B-heretic-Q4_K_M, servi par le routeur llama-server du port 8000 (chargé à la demande)
+# Ancien choix, gardé en repli : Qwen4-35B-A3B (le llama-server Homebrew ne charge pas Qwen4, on utilise le build qwen4)
 /Users/bf/ai-stack/llama-qwen4/src/build/bin/llama-server -m <Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf> -ngl 0 --port 8104 --jinja -c 8192
 # Embeddings : bge-m3 via Ollama (modèle léger, 1,2 Go)
 ollama pull bge-m3

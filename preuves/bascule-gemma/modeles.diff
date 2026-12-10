@@ -1,0 +1,13 @@
+diff --git a/modeles.yaml b/modeles.yaml
+index a7d18ce..74164a9 100644
+--- a/modeles.yaml
++++ b/modeles.yaml
+@@ -4,7 +4,7 @@
+ reponse:
+   fournisseur: local
+   base_url: http://127.0.0.1:8000/v1
+-  modele: Qwen4-35B-A3B-UD-Q4_K_M
++  modele: gemma-4-26B-A4B-heretic-Q4_K_M
+   cle_env: ""
+ embeddings:
+   fournisseur: local

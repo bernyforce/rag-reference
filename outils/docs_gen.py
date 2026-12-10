@@ -244,6 +244,12 @@ def main():
     rf = ["# Rapport final", "", "[Index](index.md)", "", "Chiffres recopiés des verdicts du vérificateur, sans arrondi. Phases 3 et 4 : PARTIEL (citations sous 0,95). Phase 7 : PARTIEL puis PASS en 7b, mémoire avant incomplète. Les autres phases sont PASS. Fichiers de verdict dans `00-DIRECTION/`.", ""]
     for p in PHASES:
         rf += [f"## Phase {p[0]} : {p[1]}", f"Verdict : {p[5]}.", ""] + [f"- {f}" for f in p[3]] + [f"- Preuve : `{p[4]}` ([détail](phases/phase-{p[0]}.md))", ""]
+    rf += ["## Bascule vers gemma-4-26B (choix de Bernard)", "Verdict : PASS (B1, B2, B3, B5) ; seuil citations non atteint (B4).", "",
+           "- Rôle réponse : gemma-4-26B-A4B-heretic-Q4_K_M sur 127.0.0.1:8000, ligne « bascule » dans `data/journal-modeles.jsonl`.",
+           "- top_k 6 : fidélité 0,8929, citations 0,9286, refus 1,0, 2,58 s par question, RAM max 16,57 Go.",
+           "- Essai unique top_k 12 (sources : Anthropic « Contextual Retrieval » 2024-09-19, Liu et al. arXiv:2307.03172) : fidélité 0,9286, citations 0,9286, refus 1,0, 4,77 s par question. Retenu.",
+           "- Citations sous 0,95 : Q11 et Q12 citent la bonne leçon à la mauvaise page.",
+           "- Preuve : `preuves/bascule-gemma/metriques.md`, verdict `00-DIRECTION/bascule-gemma-verdict.md`.", ""]
     rf += ["## Démo de 10 questions (phase 4)", "Réponses et sources de `preuves/phase-4/demo.md` (page, fichier, type de source). Vidéo : [rag-reference.mp4](video/sortie/rag-reference.mp4).", "", demo()]
     ecrire(D / "rapport-final.md", "Rapport final", "\n".join(rf))
     for nom in ("decision-skill", "sources"):  # fichiers existants : seule la version HTML est ajoutée

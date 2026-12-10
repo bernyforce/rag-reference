@@ -6,7 +6,7 @@ Règle de lecture : le rejeu compare ce qu'il mesure au verdict officiel de la p
 
 ## Avant de commencer
 1. Lancer `./install.sh`. Sortie attendue : `PASS` en dernière ligne, code 0. Critère : code 0.
-2. Démarrer le serveur de réponse (CPU seul) : `llama-server -m <Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf> -ngl 0 --port 8104 --jinja -c 8192` (build `llama-qwen4`, voir `rag/README.md`). Critère : `curl -s 127.0.0.1:8104/v1/models` répond.
+2. Vérifier le serveur de réponse : `curl -s 127.0.0.1:8000/v1/models` doit lister `gemma-4-26B-A4B-heretic-Q4_K_M` (bloc `reponse` de `modeles.yaml`, choix du 2026-12-10). Ancienne commande Qwen4, gardée en repli : voir `rag/README.md`.
 3. Ollama doit servir `bge-m3` et `qwen2.5vl-3b-cpu` : `curl -s 127.0.0.1:11434/api/tags`.
 
 ## Phase 0 : cadrage
