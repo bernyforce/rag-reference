@@ -2,7 +2,7 @@
 
 Tout se lance depuis la racine du dépôt. Avant tout, définir le dossier du corpus : `export CORPUS="<chemin du dossier Aut. 2026>"` (aucun chemin personnel n'est écrit dans le dépôt ; `dossiers.yaml` reste hors git, modèle : `dossiers.example.yaml`). Le lanceur est `./rag.sh` (le nom `rag` est pris par le paquet Python). Raccourci : `./rejouer.sh tout` rejoue les preuves légères et écrit `preuves/rejeu-<date>.json` ; `./rejouer.sh 4` rejoue une seule phase ; `./rejouer.sh tout --complet` ajoute l'évaluation longue (environ 12 minutes).
 
-Règle de lecture : le rejeu compare ce qu'il mesure au verdict officiel de la phase. Les phases 3 et 4 ont un verdict PARTIEL (citations sous 0,95) : le rejeu les déclare PARTIEL (avec l'écart « conforme » au verdict officiel dans le JSON) et sort en code 1. Le code 0 n'existe que si toutes les phases rejouées obtiennent PASS : PARTIEL ou FAIL donne le code 1. Le détail par phase reste dans `preuves/rejeu-<date>.json`.
+Règle de lecture : le rejeu compare ce qu'il mesure au verdict officiel de la phase. Les phases 3 et 4 ont un verdict PARTIEL (citations sous 0,95) : le rejeu les déclare PARTIEL (avec l'écart « conforme » au verdict officiel dans le JSON) et sort en code 1. Le code 0 n'existe que si toutes les phases rejouées obtiennent PASS : PARTIEL ou FAIL donne le code 1. Le détail par phase reste dans `preuves/rejeu-<date>.json`. Le code de sortie 1 est attendu tant que les phases 3 et 4 sont PARTIEL. Les tests se lancent avec `.venv/bin/python`.
 
 ## Avant de commencer
 1. Lancer `./install.sh`. Sortie attendue : `PASS` en dernière ligne, code 0. Critère : code 0.
@@ -48,3 +48,5 @@ Non faite à ce jour. Aucun rejeu possible. Critères du plan : 8 scènes, 8 à 
 
 ## Phase 7 : rejeu à froid
 Non faite à ce jour. Critère du plan : session neuve sur un clone propre (`git clone`, `./install.sh`, `./rejouer.sh tout`) avec le même verdict.
+
+Clone propre sans corpus : `./rejouer.sh tout` crée `data/` et marque les phases 2 et 5 « NON_REJOUABLE_SANS_CORPUS » (code 1, JSON écrit). `install.sh` donne un avertissement, pas un échec, si un serveur de modèle ne répond pas.

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/73c4529c-f0a3-4427-af32-b1cffe87eb65/scratchpad/c/outils/rejouer.py", line 144, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/73c4529c-f0a3-4427-af32-b1cffe87eb65/scratchpad/c/outils/rejouer.py", line 119, in main
+    PHASES[p]()
+  File "/private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/73c4529c-f0a3-4427-af32-b1cffe87eb65/scratchpad/c/outils/rejouer.py", line 55, in p2
+    shutil.copytree(R / "data", tmp / "data")
+  File "/Users/bf/.local/share/uv/python/cpython-3.11.16-macos-aarch64-none/lib/python3.11/shutil.py", line 571, in copytree
+    with os.scandir(src) as itr:
+         ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/73c4529c-f0a3-4427-af32-b1cffe87eb65/scratchpad/c/data'

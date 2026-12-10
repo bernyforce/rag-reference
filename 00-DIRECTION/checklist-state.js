@@ -4,10 +4,10 @@ window.__CHECKLIST_DATA = {
   "progress": 60,
   "completedSteps": 3,
   "totalSteps": 5,
-  "statusText": "INITIALISÉ",
-  "statusColor": "#38bdf8",
-  "gateText": "EN ATTENTE DÉMARRAGE",
-  "gateColor": "#94a3b8",
+  "statusText": "TERMINÉ (PARTIEL)",
+  "statusColor": "#f59e0b",
+  "gateText": "PORTE : PARTIEL",
+  "gateColor": "#f59e0b",
   "audioUrl": null,
   "phases": [
     {
@@ -51,5 +51,6 @@ window.__CHECKLIST_DATA = {
         }
       ]
     }
-  ]
+  ],
+  "closedAt": "2026-12-10T10:16:40.641565+00:00"
 };

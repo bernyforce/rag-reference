@@ -1,0 +1,2 @@
+duree 600.818 dernier_fin 599.818 ecart 1.0 chevauchements 0
+H4 PASS

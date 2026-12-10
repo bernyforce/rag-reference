@@ -1,0 +1,4 @@
+$ ./rejouer.sh 7
+phase 7 : pas de rejeu léger (phases 6 et 7 non faites à ce jour)
+OK /Users/bf/orca/workspaces/rag-reference/marron/docs/video/sortie/copie/preuves/rejeu-2026-12-10.json
+(code 1, 0.0 s)

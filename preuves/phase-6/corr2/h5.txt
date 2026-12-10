@@ -1,0 +1,7 @@
+docs/video/script.md
+docs/video/sortie/audio/empreintes.json
+docs/video/sortie/audio/s4.wav
+docs/video/sortie/audio/s9.wav
+docs/video/sortie/rag-reference.mp4
+docs/video/sous-titres.srt
+(autres fichiers audio s1-s3, s5-s8 : sha identiques)

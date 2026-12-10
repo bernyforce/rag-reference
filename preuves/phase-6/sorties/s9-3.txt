@@ -1,0 +1,7 @@
+$ grep -A4 "^## Q24" preuves/phase-4/demo.md
+## Q24 (image) : Quel thème est sélectionné dans la liste déroulante de la capture theme_win98.png ?
+
+Réponse : Le thème sélectionné dans la liste déroulante de la capture **theme_win98.png** est **Windows 98** [3].
+
+- [3] 420-A61/cours01_flask/tutoriel_interactif/theme_win98.png, page 1, type image
+(code 0, 0.0 s)

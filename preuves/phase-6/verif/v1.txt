@@ -1,0 +1,5 @@
+width=1920
+height=1080
+width=N/A
+height=N/A
+duration=585.091000

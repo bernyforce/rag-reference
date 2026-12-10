@@ -19,3 +19,5 @@ Tous les serveurs de modèles tournent sans GPU : `llama-server -m <modele.gguf>
 
 ## Changer de modèle en une ligne
 Rôle embeddings : Dans `modeles.yaml`, changer la ligne `modele:` du bloc `embeddings` (et `base_url:` si le fournisseur change). Exemple : `modele: Qwen3.8-27B-UD-Q4_K_M`.
+
+Interface web : [interface](interface.md).

@@ -1,0 +1,9 @@
+0.000000,66.790000,"Scène 1 : Phase 0, le cadrage"
+66.790000,130.490000,"Scène 2 : Phase 1, la construction"
+130.490000,186.720000,"Scène 3 : Phase 2, brancher et débrancher un dossier"
+186.720000,258.582000,"Scène 4 : Phase 3, choisir les modèles sur processeur seul"
+258.582000,316.812000,"Scène 5 : Phase 3b, le cockpit"
+316.812000,393.522000,"Scène 6 : Phase 4, la mesure sur le dossier Automne 2026"
+393.522000,459.621000,"Scène 7 : Phase 5, rejouable et documenté"
+459.621000,508.141000,"Scène 8 : Phase 7, le rejeu à froid"
+508.141000,585.091000,Scène 9 : L'effet final

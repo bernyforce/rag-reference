@@ -1,0 +1,6 @@
+H1 grep phase 3 .. PASS : aucune ligne (code 1)
+H3 bash -n fabriquer.sh=0 ; ffprobe muet=0 ; 1920x1080 ; duree 600.818 s ; 9 chapitres
+H4 136 cues, dernier fin 599.818 vs 600.818 (ecart 1.0 s), chevauchements 0
+H5 sha-avant/apres : memes fichiers ; changes = script.md, empreintes.json, s4.wav, s9.wav, mp4, sous-titres.srt
+I6 verdicts annonces : ph0 PASS, ph1 PASS, ph2 PASS, ph3 PARTIEL, ph3b PASS, ph4 PARTIEL, ph5 PASS apres 3 tentatives, ph6 en verification, ph7 a faire (script l.12-150, srt cues 19,33,49,62,74,85,98,103,131-136) = tableau
+I7 s4.wav 70.43 s vs cues 63-... scene 4 (3:06.721 a 4:17.151)=70.43 ; s9.wav 84.43 s vs cues 116-136 (8:35.388 a 9:59.818)=84.43 ; ecart 0

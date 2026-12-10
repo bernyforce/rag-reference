@@ -18,7 +18,7 @@ window.setTheme=function(n){document.documentElement.setAttribute('data-theme',n
 document.querySelectorAll('.theme-selector button').forEach(function(b){b.classList.toggle('on',b.dataset.t===n)})};
 document.addEventListener('DOMContentLoaded',function(){setTheme(document.documentElement.getAttribute('data-theme'))});})();</script></head><body id="top"><main><div class="theme-selector"><button data-t="win98" onclick="setTheme('win98')">98</button><button data-t="winxp" onclick="setTheme('winxp')">XP</button><button data-t="macos" onclick="setTheme('macos')">Mac</button><button data-t="linuxmint" onclick="setTheme('linuxmint')">Mint</button><button data-t="void" onclick="setTheme('void')">Void</button></div><article><h1>Rapport final</h1>
 <p><a href="index.html">Index</a></p>
-<p>Chiffres recopiés des verdicts du vérificateur, sans arrondi. Deux phases ne sont pas PASS : la phase 3 a des écarts et la phase 4 est PARTIEL.</p>
+<p>Chiffres recopiés des verdicts du vérificateur, sans arrondi. Phases 3 et 4 : PARTIEL (citations sous 0,95). Phase 7 : PARTIEL puis PASS en 7b, mémoire avant incomplète. Les autres phases sont PASS. Fichiers de verdict dans <code>00-DIRECTION/</code>.</p>
 <h2>Phase 0 : Cadrage</h2>
 <p>Verdict : PASS.</p>
 <ul>
@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded',function(){setTheme(document.docume
 <li>Preuve : <code>preuves/phase-2/</code> (<a href="phases/phase-2.html">détail</a>)</li>
 </ul>
 <h2>Phase 3 : Choix des modèles en CPU seul</h2>
-<p>Verdict : PASS avec écarts (mesures exactes et honnêtes).</p>
+<p>Verdict : PARTIEL (le fichier de verdict écrit : PASS avec écarts ; citations 0,8571 &lt; 0,95).</p>
 <ul>
 <li>Embeddings : bge-m3 rappel@6 0,9286 contre Qwen3-Embedding-0.6B 0,8571.</li>
 </ul>
@@ -130,15 +130,15 @@ document.addEventListener('DOMContentLoaded',function(){setTheme(document.docume
 <li>Preuve : <code>preuves/phase-4b/</code> (<a href="phases/phase-4b.html">détail</a>)</li>
 </ul>
 <h2>Phase 5 : Rejouable et documenté</h2>
-<p>Verdict : En attente du vérificateur.</p>
+<p>Verdict : PASS (3e tentative, réserve D3).</p>
 <ul>
-<li>Export puis import avec <code>--remap</code> : preuve dans <code>preuves/phase-5/migration.json</code>.</li>
+<li>Verdict de la 3e tentative (5d) : D1 PASS (2 passages, code 0, lien interface dans index.md et index.html), D2 PASS (md5 interface.md identique avant et après), D3 PASS avec réserve (unittest code 0 mais 0 test découvert), V4 PASS, V5 PASS.</li>
+</ul>
+<ul>
+<li>Export puis import avec <code>--remap</code> : <code>preuves/phase-5/migration.json</code>.</li>
 </ul>
 <ul>
 <li>Installation propre : <code>preuves/phase-5/install.txt</code>.</li>
-</ul>
-<ul>
-<li>Rejeu : <code>preuves/rejeu-&lt;date&gt;.json</code>.</li>
 </ul>
 <ul>
 <li>gitleaks : <code>preuves/phase-5/gitleaks.txt</code>.</li>
@@ -147,26 +147,47 @@ document.addEventListener('DOMContentLoaded',function(){setTheme(document.docume
 <li>Contraste du lien Retour en haut : <code>preuves/phase-5/contraste.json</code>.</li>
 </ul>
 <ul>
+<li>Vérifications du vérificateur : <code>preuves/phase-5/verif3/</code>.</li>
+</ul>
+<ul>
 <li>Preuve : <code>preuves/phase-5/</code> (<a href="phases/phase-5.html">détail</a>)</li>
 </ul>
 <h2>Phase 6 : Vidéo explicative</h2>
-<p>Verdict : Non faite.</p>
+<p>Verdict : PASS (3e tentative).</p>
 <ul>
-<li>Non commencée.</li>
+<li>Verdict de la 3e tentative (6c) : PASS, H1 à H5, I6, I7 remesurés. Réserve : H2 contrôlé à l'oeil (tableau du script l.135-140, cues 131-136 du .srt).</li>
+</ul>
+<ul>
+<li>Vidéo muette 1920x1080, durée 600,818 s, 9 chapitres, 136 cues sous-titres, 0 chevauchement (H3, H4).</li>
+</ul>
+<ul>
+<li>Vidéo : <code>docs/video/sortie/rag-reference.mp4</code> (hors dépôt, régénérable par <code>docs/video/fabriquer.sh</code>). Sous-titres : <code>docs/video/sous-titres.srt</code>.</li>
+</ul>
+<ul>
+<li>Mesures : <code>preuves/phase-6/verif3/mesures.txt</code>.</li>
 </ul>
 <ul>
 <li>Preuve : <code>preuves/phase-6/</code> (<a href="phases/phase-6.html">détail</a>)</li>
 </ul>
 <h2>Phase 7 : Rejeu à froid</h2>
-<p>Verdict : Non faite.</p>
+<p>Verdict : PARTIEL puis PASS en 7b ; mémoire avant incomplète (2 modèles).</p>
 <ul>
-<li>Non commencée.</li>
+<li>Phase 7 : PARTIEL. K1 PASS (install.sh code 0), K2 PARTIEL (<code>rejouer.sh tout</code> code 1, phase 2 FAIL au 1er passage), K3 PASS (25 tests avec .venv/bin/python), K4 PARTIEL (memoire-avant.json avec 2 modèles seulement : LFM3-1.7B, Qwen3.8-27B).</li>
+</ul>
+<ul>
+<li>Phase 7b : PASS. N1 (phases 0, 1, 2, 3b, 5 PASS ; 3 et 4 PARTIEL ; code 1 attendu), N2, N3, N4 (8 modèles port 8000, 4 port 11434), N5.</li>
+</ul>
+<ul>
+<li>Réserve ouverte : la mémoire avant n'est complète que pour 2 modèles.</li>
+</ul>
+<ul>
+<li>Preuves : <code>preuves/phase-7/verif/</code>, <code>preuves/phase-7/verif2/</code>.</li>
 </ul>
 <ul>
 <li>Preuve : <code>preuves/phase-7/</code> (<a href="phases/phase-7.html">détail</a>)</li>
 </ul>
 <h2>Démo de 10 questions (phase 4)</h2>
-<p>Réponses et sources de <code>preuves/phase-4/demo.md</code> (page, fichier, type de source).</p>
+<p>Réponses et sources de <code>preuves/phase-4/demo.md</code> (page, fichier, type de source). Vidéo : <a href="video/sortie/rag-reference.mp4">rag-reference.mp4</a>.</p>
 <h4>Q01 (texte) : Quelle est l'aide maximale de l'Offensive Tr@ns Num de l'ADRIQ ?</h4>
 <p>Réponse : L'aide maximale de l'Offensive Tr@ns Num de l'ADRIQ est de <strong>25 000 $</strong> pour 50 % des dépenses, avec un maximum de <strong>125 heures de consultation</strong> [1].</p>
 <ul>

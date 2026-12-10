@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-10T05:24:15",
+ "scenes_script": 9,
+ "scenes_attendues": 9,
+ "scenes_presentes": true,
+ "duree_s": 600.82,
+ "duree_entre_480_et_720": true,
+ "ffprobe_v_error_sortie": "",
+ "ffprobe_sans_sortie": true,
+ "codec_video": "h264",
+ "resolution": "1920x1080",
+ "h264_1920x1080": true,
+ "piste_sous_titres": true,
+ "chapitres": 9,
+ "titres_chapitres": [
+  "Scène 1 : Phase 0, le cadrage",
+  "Scène 2 : Phase 1, la construction",
+  "Scène 3 : Phase 2, brancher et débrancher un dossier",
+  "Scène 4 : Phase 3, choisir les modèles sur processeur seul",
+  "Scène 5 : Phase 3b, le cockpit",
+  "Scène 6 : Phase 4, la mesure sur le dossier Automne 2026",
+  "Scène 7 : Phase 5, rejouable et documenté",
+  "Scène 8 : Phase 7, le rejeu à froid",
+  "Scène 9 : L'effet final"
+ ],
+ "fin_dernier_sous_titre_s": 599.82,
+ "ecart_fin_srt_duree_s": 1.0,
+ "ecart_inferieur_2s": true,
+ "luminance_images": [
+  {
+   "image": "s1-1.png",
+   "luminance_moyenne": 227.5,
+   "ok": true
+  },
+  {
+   "image": "s1-2.png",
+   "luminance_moyenne": 61.01,
+   "ok": true
+  },
+  {
+   "image": "s1-3.png",
+   "luminance_moyenne": 227.5,
+   "ok": true
+  },
+  {
+   "image": "s2-1.png",
+   "luminance_moyenne": 227.95,
+   "ok": true
+  },
+  {
+   "image": "s2-2.png",
+   "luminance_moyenne": 61.0,
+   "ok": true
+  },
+  {
+   "image": "s2-3.png",
+   "luminance_moyenne": 60.68,
+   "ok": true
+  },
+  {
+   "image": "s3-1.png",
+   "luminance_moyenne": 227.7,
+   "ok": true
+  },
+  {
+   "image": "s3-2.png",
+   "luminance_moyenne": 61.01,
+   "ok": true
+  },
+  {
+   "image": "s4-1.png",
+   "luminance_moyenne": 227.2,
+   "ok": true
+  },
+  {
+   "image": "s4-2.png",
+   "luminance_moyenne": 61.07,
+   "ok": true
+  },
+  {
+   "image": "s4-3.png",
+   "luminance_moyenne": 227.2,
+   "ok": true
+  },
+  {
+   "image": "s5-1.png",
+   "luminance_moyenne": 227.76,
+   "ok": true
+  },
+  {
+   "image": "s5-2.png",
+   "luminance_moyenne": 61.03,
+   "ok": true
+  },
+  {
+   "image": "s6-1.png",
+   "luminance_moyenne": 227.39,
+   "ok": true
+  },
+  {
+   "image": "s6-2.png",
+   "luminance_moyenne": 61.07,
+   "ok": true
+  },
+  {
+   "image": "s6-3.png",
+   "luminance_moyenne": 227.19,
+   "ok": true
+  },
+  {
+   "image": "s7-1.png",
+   "luminance_moyenne": 227.47,
+   "ok": true
+  },
+  {
+   "image": "s7-2.png",
+   "luminance_moyenne": 61.01,
+   "ok": true
+  },
+  {
+   "image": "s7-3.png",
+   "luminance_moyenne": 229.18,
+   "ok": true
+  },
+  {
+   "image": "s8-1.png",
+   "luminance_moyenne": 227.85,
+   "ok": true
+  },
+  {
+   "image": "s8-2.png",
+   "luminance_moyenne": 61.2,
+   "ok": true
+  },
+  {
+   "image": "s8-3.png",
+   "luminance_moyenne": 60.2,
+   "ok": true
+  },
+  {
+   "image": "s9-1.png",
+   "luminance_moyenne": 228.08,
+   "ok": true
+  },
+  {
+   "image": "s9-2.png",
+   "luminance_moyenne": 71.7,
+   "ok": true
+  },
+  {
+   "image": "s9-3.png",
+   "luminance_moyenne": 62.5,
+   "ok": true
+  },
+  {
+   "image": "s5-3.mp4 (image à 5 s)",
+   "luminance_moyenne": 227.41,
+   "ok": true
+  }
+ ],
+ "luminance_toutes_sup_20": true,
+ "verdict": "PASS"
+}

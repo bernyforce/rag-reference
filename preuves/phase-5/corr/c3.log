@@ -1,0 +1,11 @@
+dossiers.yaml absent : phases 2 et 5 NON_REJOUABLE_SANS_CORPUS
+phase 0 : obtenu PASS, attendu PASS
+phase 1 : obtenu PASS, attendu PASS
+phase 2 : obtenu PASS, attendu PASS
+phase 3 : obtenu PARTIEL, attendu PARTIEL
+phase 3b : obtenu PASS, attendu PASS
+phase 4 : obtenu PARTIEL, attendu PARTIEL
+phase 5 : obtenu PASS, attendu PASS
+OK /private/tmp/claude-501/clone5c.JnGc/c/preuves/rejeu-2026-12-10.json
+phases 2, 5 : NON_REJOUABLE_SANS_CORPUS
+CODE=1

@@ -1,0 +1,7 @@
+OK | 0, 1, 2, 3b | PASS |
+OK | 3 | PARTIEL (citations sous le seuil) |
+OK | 4 | PARTIEL (citations 0,8929 sous 0,95) |
+OK | 5 | PASS après 3 tentatives |
+OK | 6 | en vérification |
+OK | 7 | à faire |
+H2 PASS

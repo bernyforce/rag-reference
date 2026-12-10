@@ -1,0 +1,4 @@
+docs/video/fabriquer.sh:27:  grep -q 'GLOBAL : PASS' "$d/phase-5d-verdict.md" || { echo "phase 5 : verdict PASS absent de phase-5d-verdict.md" >&2; exit 3; }
+docs/video/fabriquer.sh:28:  grep -q 'verdict PASS après 3 tentatives' "$DIR/script.md" || { echo "script : phase 5 doit dire PASS" >&2; exit 3; }
+docs/video/script.md:103:Preuve : verdict PASS après 3 tentatives (`00-DIRECTION/phase-5d-verdict.md`). Migration : 10 questions sur 10 avec les mêmes sources. Export code 0, gitleaks 0 fuite.
+occurrences ;;& : 0

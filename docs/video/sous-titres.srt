@@ -1,0 +1,543 @@
+1
+00:00:00,000 --> 00:00:01,198
+Voici le RAG de référence.
+
+2
+00:00:01,198 --> 00:00:05,529
+Un RAG, c'est un outil qui lit vos documents, puis répond à vos questions en citant la source.
+
+3
+00:00:05,529 --> 00:00:08,062
+Le mot veut dire génération augmentée par la recherche.
+
+4
+00:00:08,062 --> 00:00:12,347
+Dans cette vidéo, je passe en revue chaque phase du projet, avec la preuve réelle de chacune.
+
+5
+00:00:12,347 --> 00:00:15,987
+Les commandes que vous allez voir ont été rejouées pour de vrai, pour la vidéo.
+
+6
+00:00:15,987 --> 00:00:17,922
+Je commence par la phase zéro, le cadrage.
+
+7
+00:00:17,922 --> 00:00:20,640
+Avant de construire, je veux savoir ce que je vais indexer.
+
+8
+00:00:20,640 --> 00:00:23,220
+Je compte d'abord ce qu'il y a dans le dossier du cours.
+
+9
+00:00:23,220 --> 00:00:31,605
+Il y a vingt-huit mille deux cent soixante-seize fichiers, mais seulement quarante sont des documents que je sais lire : des PDF, des documents Word, des présentations et des images.
+
+10
+00:00:31,605 --> 00:00:34,093
+Le reste, c'est du code, des caches et des extensions.
+
+11
+00:00:34,093 --> 00:00:37,825
+Je le laisse de côté, mais je le compte, pour que rien ne disparaisse sans trace.
+
+12
+00:00:37,825 --> 00:00:40,405
+Je teste ensuite deux lecteurs d'images sur vingt pages.
+
+13
+00:00:40,405 --> 00:00:42,708
+Tesseract obtient zéro virgule neuf six neuf neuf.
+
+14
+00:00:42,708 --> 00:00:45,288
+Le modèle Qwen obtient zéro virgule neuf neuf huit neuf.
+
+15
+00:00:45,288 --> 00:00:46,025
+Je retiens Qwen.
+
+16
+00:00:46,025 --> 00:00:53,904
+J'écris enfin un jeu de trente-trois questions avec la bonne réponse : vingt-trois sur du texte, cinq sur des images, et cinq dont la réponse n'est pas dans les documents.
+
+17
+00:00:53,904 --> 00:00:56,806
+C'est la règle du jeu, fixée avant de mesurer quoi que ce soit.
+
+18
+00:00:56,806 --> 00:01:04,684
+La commande de rejeu confirme que vingt-huit mille deux cent soixante-seize égale vingt-huit mille deux cent soixante-seize, et que le jeu d'or a bien trente-trois lignes.
+
+19
+00:01:04,684 --> 00:01:05,790
+Verdict officiel : PASS.
+
+20
+00:01:06,790 --> 00:01:08,448
+Phase un : la construction.
+
+21
+00:01:08,448 --> 00:01:10,413
+Le code tient en treize modules.
+
+22
+00:01:10,413 --> 00:01:18,274
+Chacun fait une seule chose : découper les documents, chercher, répondre, lire une image, parler au modèle, ou tenir le journal.
+
+23
+00:01:18,274 --> 00:01:21,529
+Seul le module client a le droit d'appeler le réseau.
+
+24
+00:01:21,529 --> 00:01:25,152
+Ça évite les surprises, et ça rend le code facile à relire.
+
+25
+00:01:25,152 --> 00:01:30,003
+Les modèles se changent dans un seul fichier, qui s'appelle modeles point yaml.
+
+26
+00:01:30,003 --> 00:01:34,548
+Changer de fournisseur, c'est changer un bloc de ce fichier, rien d'autre.
+
+27
+00:01:34,548 --> 00:01:41,487
+Aucune clé secrète n'est écrite dans le dépôt : le fichier ne contient que le nom de la variable d'environnement.
+
+28
+00:01:41,487 --> 00:01:45,540
+L'installation tient dans un script, sans droits d'administrateur.
+
+29
+00:01:45,540 --> 00:01:52,234
+À l'époque, le vérificateur, un agent distinct de moi, a relancé quatorze tests, avec le code de sortie zéro.
+
+30
+00:01:52,234 --> 00:01:57,945
+Il a aussi passé gitleaks, l'outil qui cherche les secrets oubliés dans le code : zéro fuite.
+
+31
+00:01:57,945 --> 00:02:00,709
+Depuis, d'autres phases ont ajouté des tests.
+
+32
+00:02:00,709 --> 00:02:07,280
+Vous voyez à l'écran la suite complète d'aujourd'hui, rejouée pour cette vidéo : vingt-cinq tests, tous OK.
+
+33
+00:02:07,280 --> 00:02:09,491
+Verdict officiel de la phase : PASS.
+
+34
+00:02:10,491 --> 00:02:12,705
+Phase deux : brancher et débrancher.
+
+35
+00:02:12,705 --> 00:02:15,411
+Le but est que l'outil soit prêt à l'emploi.
+
+36
+00:02:15,411 --> 00:02:18,240
+On lui donne un dossier, il s'occupe du reste.
+
+37
+00:02:18,240 --> 00:02:20,331
+Je branche deux dossiers de cours.
+
+38
+00:02:20,331 --> 00:02:26,543
+L'outil lit les quarante fichiers pris en charge : trente-six pour le premier, quatre pour le second.
+
+39
+00:02:26,543 --> 00:02:29,926
+L'écart avec l'inventaire de la phase zéro est de zéro.
+
+40
+00:02:29,926 --> 00:02:33,124
+Ensuite je relance la mise à jour sans rien changer.
+
+41
+00:02:33,124 --> 00:02:35,892
+Elle ne retraite aucun fichier : zéro traité.
+
+42
+00:02:35,892 --> 00:02:40,258
+L'outil ne refait pas le travail pour rien, et il ne perd pas de temps.
+
+43
+00:02:40,258 --> 00:02:46,224
+Enfin je débranche un dossier, sur une copie de sécurité, pour ne pas toucher aux vraies données.
+
+44
+00:02:46,224 --> 00:02:49,607
+Ses cent trente-sept passages disparaissent de l'index.
+
+45
+00:02:49,607 --> 00:02:52,928
+L'autre dossier garde ses cent onze passages, intacts.
+
+46
+00:02:52,928 --> 00:02:58,217
+Un passage, c'est un morceau de document, par exemple quelques paragraphes d'une page.
+
+47
+00:02:58,217 --> 00:03:00,862
+C'est l'unité que l'outil retrouve et cite.
+
+48
+00:03:00,862 --> 00:03:04,245
+La sortie à l'écran vient du rejeu réel de cette phase.
+
+49
+00:03:04,245 --> 00:03:05,721
+Verdict officiel : PASS.
+
+50
+00:03:06,721 --> 00:03:09,538
+Phase trois : les modèles, sur processeur seul.
+
+51
+00:03:09,538 --> 00:03:12,475
+Mon ordinateur n'a pas de carte graphique dédiée.
+
+52
+00:03:12,475 --> 00:03:17,330
+Je dois donc choisir des modèles qui tournent sur le processeur, et je le mesure.
+
+53
+00:03:17,330 --> 00:03:27,100
+Pour retrouver les bons passages, je compare deux modèles d'embeddings, c'est-à-dire des modèles qui transforment le texte en nombres pour mesurer la ressemblance.
+
+54
+00:03:27,100 --> 00:03:34,713
+BGE-M3 retrouve la bonne page dans zéro virgule neuf deux huit six des cas, contre zéro virgule huit cinq sept un pour l'autre.
+
+55
+00:03:34,713 --> 00:03:35,672
+Je garde BGE-M3.
+
+56
+00:03:35,672 --> 00:03:43,045
+Pour rédiger la réponse, je compare un petit modèle de quatre milliards de paramètres et un grand de trente-cinq milliards.
+
+57
+00:03:43,045 --> 00:03:49,998
+Le petit est fidèle dans vingt-deux cas sur vingt-huit, et il cite la bonne source vingt et une fois sur vingt-huit.
+
+58
+00:03:49,998 --> 00:03:55,512
+Le grand est fidèle vingt-sept fois sur vingt-huit, soit zéro virgule neuf six quatre trois.
+
+59
+00:03:55,512 --> 00:04:00,188
+Les deux refusent correctement les cinq questions hors corpus : cinq sur cinq.
+
+60
+00:04:00,188 --> 00:04:09,239
+Mais les citations du grand modèle restent à vingt-quatre sur vingt-huit, soit zéro virgule huit cinq sept un, pour un seuil de zéro virgule neuf cinq.
+
+61
+00:04:09,239 --> 00:04:12,236
+Je ne cache pas cet écart, et je ne l'arrange pas.
+
+62
+00:04:12,236 --> 00:04:17,151
+Le vérificateur a conclu : PARTIEL, parce que les citations restent sous le seuil.
+
+63
+00:04:18,151 --> 00:04:19,845
+Phase trois b : le cockpit.
+
+64
+00:04:19,845 --> 00:04:27,375
+C'est une page web locale, qui n'écoute que sur mon ordinateur, à l'adresse un deux sept point zéro point zéro point un.
+
+65
+00:04:27,375 --> 00:04:30,701
+Personne d'autre sur le réseau ne peut s'y connecter.
+
+66
+00:04:30,701 --> 00:04:35,408
+On y pose une question, et on voit quel modèle est actif à une date donnée.
+
+67
+00:04:35,408 --> 00:04:40,114
+Vous voyez ici la vraie page, en train de tourner, filmée pour cette vidéo.
+
+68
+00:04:40,114 --> 00:04:45,322
+Elle propose cinq thèmes, de Windows quatre-vingt-dix-huit jusqu'à un thème sombre.
+
+69
+00:04:45,322 --> 00:04:47,895
+Le choix se garde d'une visite à l'autre.
+
+70
+00:04:47,895 --> 00:04:55,112
+Pour changer de modèle, le cockpit fait d'abord une sauvegarde du fichier, puis il écrit une ligne dans un journal.
+
+71
+00:04:55,112 --> 00:04:59,504
+On peut donc toujours revenir en arrière, et savoir qui a changé quoi.
+
+72
+00:04:59,504 --> 00:05:08,101
+Le vérificateur a testé cette bascule sur une copie : le vrai fichier de configuration n'a pas bougé, son empreinte est restée identique.
+
+73
+00:05:08,101 --> 00:05:13,875
+Quatre tests du cockpit, vingt-cinq tests au total, code zéro, et cinq routes qui répondent.
+
+74
+00:05:13,875 --> 00:05:15,381
+Verdict officiel : PASS.
+
+75
+00:05:16,381 --> 00:05:21,161
+Phase quatre : la mesure sur le dossier de l'automne deux mille vingt-six.
+
+76
+00:05:21,161 --> 00:05:23,939
+Ici, on passe aux vrais documents du cours.
+
+77
+00:05:23,939 --> 00:05:31,432
+J'indexe le dossier, je pose les questions du jeu d'or, et je compare aux seuils que j'avais fixés avant de mesurer.
+
+78
+00:05:31,432 --> 00:05:34,921
+La fidélité est de zéro virgule neuf six quatre trois.
+
+79
+00:05:34,921 --> 00:05:40,734
+Les refus, quand la réponse n'est pas dans les documents, sont parfaits : un virgule zéro.
+
+80
+00:05:40,734 --> 00:05:45,192
+Mais les citations n'atteignent que zéro virgule huit neuf deux neuf.
+
+81
+00:05:45,192 --> 00:05:47,840
+Le seuil était de zéro virgule neuf cinq.
+
+82
+00:05:47,840 --> 00:05:52,168
+Trois questions sont en cause : la onze, la douze et la vingt-huit.
+
+83
+00:05:52,168 --> 00:05:56,109
+J'aurais pu modifier la bonne réponse pour coller au système.
+
+84
+00:05:56,109 --> 00:05:58,628
+Je ne l'ai pas fait, ce serait tricher.
+
+85
+00:05:58,628 --> 00:06:01,665
+Le verdict officiel est donc PARTIEL, pas PASS.
+
+86
+00:06:01,665 --> 00:06:07,931
+J'ai ensuite tenté un essai, la phase quatre b : lire toutes les images avec le modèle de vision.
+
+87
+00:06:07,931 --> 00:06:14,714
+Les trois chiffres ont baissé, à zéro virgule huit deux un quatre pour la fidélité et pour les citations.
+
+88
+00:06:14,714 --> 00:06:17,943
+J'ai rejeté l'essai et restauré l'index d'origine.
+
+89
+00:06:17,943 --> 00:06:25,889
+Un fait reste utile : la question vingt-quatre, posée sur une image, reçoit la bonne réponse, avec la capture comme source.
+
+90
+00:06:25,889 --> 00:06:32,091
+Le journal des décisions, lui, a échoué au contrôle du vérificateur, et le rapport final le dit.
+
+91
+00:06:33,091 --> 00:06:35,622
+Phase cinq : rejouable et documenté.
+
+92
+00:06:35,622 --> 00:06:41,880
+Le but, c'est que n'importe qui refasse tout, depuis zéro, et obtienne les mêmes preuves.
+
+93
+00:06:41,880 --> 00:06:46,521
+J'exporte tout l'index dans une archive de sept fichiers vérifiés.
+
+94
+00:06:46,521 --> 00:06:48,912
+Je l'importe dans un dossier neuf.
+
+95
+00:06:48,912 --> 00:06:56,647
+Puis je pose les dix questions de la démo aux deux endroits : les sources citées sont identiques, dix sur dix.
+
+96
+00:06:56,647 --> 00:07:02,905
+La commande rejouer, que vous voyez tourner, relance les preuves légères de chaque phase.
+
+97
+00:07:02,905 --> 00:07:07,475
+Elle sort en erreur tant qu'une phase n'est pas entièrement PASS.
+
+98
+00:07:07,475 --> 00:07:14,155
+La phase quatre est donc annoncée PARTIEL, parce que le seuil de citations n'y est pas atteint.
+
+99
+00:07:14,155 --> 00:07:15,702
+Je ne la maquille pas.
+
+100
+00:07:15,702 --> 00:07:25,687
+La documentation existe en deux versions, Markdown et HTML, avec un petit sélecteur de cinq thèmes et un bouton pour remonter en haut de page.
+
+101
+00:07:25,687 --> 00:07:29,133
+Il y a une page par module et une page par phase.
+
+102
+00:07:29,133 --> 00:07:35,110
+Gitleaks ne trouve aucune fuite, et les données personnelles ont été retirées de git.
+
+103
+00:07:35,110 --> 00:07:39,821
+Le vérificateur a rendu son verdict : PASS, après trois tentatives.
+
+104
+00:07:39,821 --> 00:07:45,868
+Il a signalé une réserve, aucun test unitaire n'est découvert par la commande de test.
+
+105
+00:07:46,868 --> 00:07:48,673
+Phase sept : le rejeu à froid.
+
+106
+00:07:48,673 --> 00:07:49,755
+Le but est simple.
+
+107
+00:07:49,755 --> 00:07:58,598
+Je prends un clone propre du dépôt, dans une session neuve, sans rien de ma machine, et je dois obtenir le même verdict que dans les autres phases.
+
+108
+00:07:58,598 --> 00:08:06,057
+C'est le test le plus honnête du projet, parce qu'il vérifie que tout ce qui est écrit suffit vraiment à refaire le travail.
+
+109
+00:08:06,057 --> 00:08:07,741
+Cette phase n'est pas faite.
+
+110
+00:08:07,741 --> 00:08:12,312
+La commande de rejeu le dit elle-même : pas de rejeu léger pour cette phase.
+
+111
+00:08:12,312 --> 00:08:17,064
+Et le dossier de preuves n'existe pas, comme vous le voyez avec la commande ls.
+
+112
+00:08:17,064 --> 00:08:19,230
+Je préfère vous le montrer tel quel.
+
+113
+00:08:19,230 --> 00:08:24,523
+Une phase non faite reste marquée non faite, même dans une vidéo qui présente le projet.
+
+114
+00:08:24,523 --> 00:08:26,869
+Je ne la remplace pas par une promesse.
+
+115
+00:08:26,869 --> 00:08:34,388
+Quand elle sera faite, elle aura son verdict, signé par un vérificateur distinct de l'exécutant, avec des preuves sur disque.
+
+116
+00:08:35,388 --> 00:08:38,998
+Voici l'effet final, du point de vue d'un utilisateur.
+
+117
+00:08:38,998 --> 00:08:45,950
+Premier geste : je branche un dossier avec une seule commande, rag connect, suivie du chemin du dossier.
+
+118
+00:08:45,950 --> 00:08:50,496
+L'outil lit les documents, les images aussi, et construit son index.
+
+119
+00:08:50,496 --> 00:08:52,368
+Il ne demande aucun réglage.
+
+120
+00:08:52,368 --> 00:08:54,908
+Deuxième geste : je pose une question.
+
+121
+00:08:54,908 --> 00:08:59,521
+Par exemple, quel thème est sélectionné dans la capture theme win98 ?
+
+122
+00:08:59,521 --> 00:09:03,398
+Troisième geste : je lis la réponse, et surtout sa source.
+
+123
+00:09:03,398 --> 00:09:09,548
+Ici, la recherche, rejouée en direct, trouve la capture elle-même, dans le dossier du cours.
+
+124
+00:09:09,548 --> 00:09:11,553
+C'est une image, pas un texte.
+
+125
+00:09:11,553 --> 00:09:17,703
+Le modèle de vision a lu le texte écrit dans la capture, et c'est ce texte qui a été indexé.
+
+126
+00:09:17,703 --> 00:09:21,313
+La réponse complète a été enregistrée en phase quatre.
+
+127
+00:09:21,313 --> 00:09:25,725
+Elle dit : le thème sélectionné est Windows quatre-vingt-dix-huit.
+
+128
+00:09:25,725 --> 00:09:30,204
+Elle cite le fichier theme win98 point png, page un, de type image.
+
+129
+00:09:30,204 --> 00:09:37,090
+C'est la promesse du RAG de référence : un dossier, une question, une réponse, et la source à vérifier.
+
+130
+00:09:37,090 --> 00:09:41,568
+Pour finir, les chiffres de cette vidéo viennent tous des verdicts.
+
+131
+00:09:41,568 --> 00:09:44,242
+Phases zéro, un, deux et trois b : PASS.
+
+132
+00:09:44,242 --> 00:09:47,384
+Phase trois : PARTIEL, citations sous le seuil.
+
+133
+00:09:47,384 --> 00:09:53,802
+Phase quatre : PARTIEL, citations zéro virgule huit neuf deux neuf, sous zéro virgule neuf cinq.
+
+134
+00:09:53,802 --> 00:09:56,543
+Phase cinq : PASS après trois tentatives.
+
+135
+00:09:56,543 --> 00:09:58,414
+Phase six : en vérification.
+
+136
+00:09:58,414 --> 00:09:59,818
+Phase sept : à faire.

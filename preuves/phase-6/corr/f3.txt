@@ -1,0 +1,4 @@
+sortie ffprobe -v error: code 0
+h264,1920,1080
+588.369000
+chapitres: 9

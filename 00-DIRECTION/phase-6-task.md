@@ -1,0 +1,9 @@
+# Phase 6 : mandat de l'exécutant (vidéo explicative)
+Rapport : `00-DIRECTION/phase-6-report.md`. Preuves : `preuves/phase-6/`. Signe début et fin (`--role executant`). L'écran du Mac peut être verrouillé : aucune capture d'écran physique.
+1. `docs/video/script.md` d'abord, en français facile : une scène par phase (0, 1, 2, 3, 3b, 4, 5, 7 = 8 scènes) avec but, ce qu'on fait, la commande, la preuve PASS ou PARTIEL réelle (chiffres des verdicts, sans arrondi flatteur), puis une scène finale « effet final » : brancher un dossier, poser une question, voir la source citée, dont la réponse Q24 tirée d'une image.
+2. Images réelles seulement : pages HTML de docs et cockpit capturées par Playwright headless (captures et enregistrement vidéo de page) ; commandes du terminal rejouées pour de vrai, sortie réelle rendue en images (texte monospace sur fond sombre, par ex. Pillow ou page HTML capturée). Aucune image inventée.
+3. Narration : texte de chaque scène passé à `~/.hermes/scripts/vb-voicebox.sh` (voix Bf_voice, sur l'entrée standard, il démarre Voicebox) ; sous-titres `.srt` alignés sur la durée réelle de chaque piste audio (ffprobe). Jamais afplay.
+4. Montage ffmpeg : MP4 H.264 1920x1080, 8 à 12 minutes, chapitres par scène (métadonnées ffmetadata), sous-titres en piste ou fichier. Script `docs/video/fabriquer.sh` qui reconstruit tout depuis script.md.
+5. Contrôles -> `preuves/phase-6/controles.json` : 9 scènes présentes (8 phases + effet final), durée entre 480 et 720 s, `ffprobe -v error` sans sortie, nombre de chapitres, écart entre fin du dernier sous-titre et durée < 2 s, luminance moyenne de chaque image > 20.
+6. La vidéo et les audios vont dans `docs/video/sortie/` (ajoute ce dossier à .gitignore si > 50 Mo ; garde script, srt et fabriquer.sh suivis). Pas de commit : le planificateur commitera après vérification.
+Si Voicebox échoue 3 fois : STOP, rapport avec la sortie d'erreur.

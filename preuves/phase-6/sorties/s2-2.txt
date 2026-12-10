@@ -1,0 +1,4 @@
+$ ./rejouer.sh 1
+phase 1 : obtenu PASS, attendu PASS
+OK /Users/bf/orca/workspaces/rag-reference/marron/docs/video/sortie/copie/preuves/rejeu-2026-12-10.json
+(code 0, 20.7 s)

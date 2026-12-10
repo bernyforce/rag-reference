@@ -1,0 +1,4 @@
+clone {'total': 28276, 'par_statut': {'exclu': 28236, 'pris_en_charge': 40}, 'par_statut_raison': {'exclu:cache': 10, 'exclu:extension': 19, 'pris_en_charge:': 40, 'exclu:dossier_code': 28207}, 'total_find': 28276, 'liens_symboliques_ignores': 6, 'critere_total_egal_find': True}
+phase0 {'total': 28276, 'par_statut': {'exclu': 28236, 'pris_en_charge': 40}, 'par_statut_raison': {'exclu:cache': 10, 'exclu:extension': 19, 'pris_en_charge:': 40, 'exclu:dossier_code': 28207}, 'total_find': 28276, 'liens_symboliques_ignores': 6, 'critere_total_egal_find': True}
+identique True ['total', 'critere_total_egal_find', 'par_statut']
+csv identique

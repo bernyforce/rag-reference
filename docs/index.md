@@ -16,6 +16,7 @@ Point d'entrée : [rapport final](rapport-final.md). Rejeu pas à pas : `REJOUER
 - [reponse](modules/reponse.md)
 - [cockpit](modules/cockpit.md)
 - [cli](modules/cli.md)
+- [interface](modules/interface.md)
 
 ## Phases
 - [Phase 0 : Cadrage](phases/phase-0.md)

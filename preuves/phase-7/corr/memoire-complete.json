@@ -1,0 +1,18 @@
+{
+ "port_8000": [
+  "LFM3-1.7B-Q4_K_M",
+  "Qwen3.8-27B-UD-Q4_K_M",
+  "Qwen3.8-4B-Distill-Q4_K_M",
+  "Qwen4-35B-A3B-UD-Q4_K_M",
+  "gemma-4-26B-A4B-heretic-Q4_K_M",
+  "handy-computer/SenseVoiceSmall-gguf:Q8_0",
+  "handy-computer/canary-180m-flash-gguf:Q8_0",
+  "unsloth/Qwen4-35B-A3B-GGUF:Q4_K_M"
+ ],
+ "port_11434": [
+  "bge-m3:latest",
+  "qwen2.5vl-3b-cpu:latest",
+  "granite3.2-vision:2b",
+  "qwen2.5vl:3b"
+ ]
+}

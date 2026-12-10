@@ -2,7 +2,7 @@
 
 [Index](index.md)
 
-Chiffres recopiés des verdicts du vérificateur, sans arrondi. Deux phases ne sont pas PASS : la phase 3 a des écarts et la phase 4 est PARTIEL.
+Chiffres recopiés des verdicts du vérificateur, sans arrondi. Phases 3 et 4 : PARTIEL (citations sous 0,95). Phase 7 : PARTIEL puis PASS en 7b, mémoire avant incomplète. Les autres phases sont PASS. Fichiers de verdict dans `00-DIRECTION/`.
 
 ## Phase 0 : Cadrage
 Verdict : PASS.
@@ -29,7 +29,7 @@ Verdict : PASS.
 - Preuve : `preuves/phase-2/` ([détail](phases/phase-2.md))
 
 ## Phase 3 : Choix des modèles en CPU seul
-Verdict : PASS avec écarts (mesures exactes et honnêtes).
+Verdict : PARTIEL (le fichier de verdict écrit : PASS avec écarts ; citations 0,8571 < 0,95).
 
 - Embeddings : bge-m3 rappel@6 0,9286 contre Qwen3-Embedding-0.6B 0,8571.
 - Réponse 4B : fidélité 22/28=0,7857, citations 21/28=0,75, refus 5/5=1,0.
@@ -65,29 +65,36 @@ Verdict : T4 rejetée (rapport exécutant, `phase-4b-report.md`).
 - Preuve : `preuves/phase-4b/` ([détail](phases/phase-4b.md))
 
 ## Phase 5 : Rejouable et documenté
-Verdict : En attente du vérificateur.
+Verdict : PASS (3e tentative, réserve D3).
 
-- Export puis import avec `--remap` : preuve dans `preuves/phase-5/migration.json`.
+- Verdict de la 3e tentative (5d) : D1 PASS (2 passages, code 0, lien interface dans index.md et index.html), D2 PASS (md5 interface.md identique avant et après), D3 PASS avec réserve (unittest code 0 mais 0 test découvert), V4 PASS, V5 PASS.
+- Export puis import avec `--remap` : `preuves/phase-5/migration.json`.
 - Installation propre : `preuves/phase-5/install.txt`.
-- Rejeu : `preuves/rejeu-<date>.json`.
 - gitleaks : `preuves/phase-5/gitleaks.txt`.
 - Contraste du lien Retour en haut : `preuves/phase-5/contraste.json`.
+- Vérifications du vérificateur : `preuves/phase-5/verif3/`.
 - Preuve : `preuves/phase-5/` ([détail](phases/phase-5.md))
 
 ## Phase 6 : Vidéo explicative
-Verdict : Non faite.
+Verdict : PASS (3e tentative).
 
-- Non commencée.
+- Verdict de la 3e tentative (6c) : PASS, H1 à H5, I6, I7 remesurés. Réserve : H2 contrôlé à l'oeil (tableau du script l.135-140, cues 131-136 du .srt).
+- Vidéo muette 1920x1080, durée 600,818 s, 9 chapitres, 136 cues sous-titres, 0 chevauchement (H3, H4).
+- Vidéo : `docs/video/sortie/rag-reference.mp4` (hors dépôt, régénérable par `docs/video/fabriquer.sh`). Sous-titres : `docs/video/sous-titres.srt`.
+- Mesures : `preuves/phase-6/verif3/mesures.txt`.
 - Preuve : `preuves/phase-6/` ([détail](phases/phase-6.md))
 
 ## Phase 7 : Rejeu à froid
-Verdict : Non faite.
+Verdict : PARTIEL puis PASS en 7b ; mémoire avant incomplète (2 modèles).
 
-- Non commencée.
+- Phase 7 : PARTIEL. K1 PASS (install.sh code 0), K2 PARTIEL (`rejouer.sh tout` code 1, phase 2 FAIL au 1er passage), K3 PASS (25 tests avec .venv/bin/python), K4 PARTIEL (memoire-avant.json avec 2 modèles seulement : LFM3-1.7B, Qwen3.8-27B).
+- Phase 7b : PASS. N1 (phases 0, 1, 2, 3b, 5 PASS ; 3 et 4 PARTIEL ; code 1 attendu), N2, N3, N4 (8 modèles port 8000, 4 port 11434), N5.
+- Réserve ouverte : la mémoire avant n'est complète que pour 2 modèles.
+- Preuves : `preuves/phase-7/verif/`, `preuves/phase-7/verif2/`.
 - Preuve : `preuves/phase-7/` ([détail](phases/phase-7.md))
 
 ## Démo de 10 questions (phase 4)
-Réponses et sources de `preuves/phase-4/demo.md` (page, fichier, type de source).
+Réponses et sources de `preuves/phase-4/demo.md` (page, fichier, type de source). Vidéo : [rag-reference.mp4](video/sortie/rag-reference.mp4).
 
 #### Q01 (texte) : Quelle est l'aide maximale de l'Offensive Tr@ns Num de l'ADRIQ ?
 

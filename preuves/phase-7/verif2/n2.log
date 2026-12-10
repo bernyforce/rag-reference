@@ -1,0 +1,3 @@
+phase 2 : obtenu PASS, attendu PASS
+OK /Users/bf/orca/workspaces/rag-reference/marron/preuves/rejeu-2026-12-10.json
+./rejouer.sh 2  0.50s user 0.39s system 87% cpu 1.012 total

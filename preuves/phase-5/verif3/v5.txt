@@ -1,0 +1,11 @@
+ REJOUER.md                    |  2 ++
+ docs/index.html               |  3 +++
+ docs/index.md                 |  1 +
+ docs/modules/index.html       |  3 ++-
+ docs/modules/index.md         |  2 ++
+ install.sh                    |  5 ++---
+ modeles.yaml                  |  2 +-
+ outils/docs_gen.py            | 10 ++++++++--
+ preuves/rejeu-2026-12-10.json |  6 +++---
+ rejouer.sh                    | 29 ++++++++++++++++++++++++++++-
+ 10 files changed, 52 insertions(+), 11 deletions(-)

@@ -1,0 +1,10 @@
+scène 1 : audio en cache
+scène 2 : audio en cache
+scène 3 : audio en cache
+scène 4 : audio en cache
+scène 5 : audio en cache
+scène 6 : audio en cache
+scène 7 : ok 72.8s
+scène 8 : audio en cache
+scène 9 : ok 71.5s
+rc=0

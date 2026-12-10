@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-10T05:03:25",
+ "criteres": [
+  {
+   "phase": "0",
+   "critere": "inventaire.csv = total find enregistré",
+   "valeur": "28276 = 28276",
+   "resultat": "PASS"
+  },
+  {
+   "phase": "0",
+   "critere": "jeu d'or >= 30 lignes",
+   "valeur": 33,
+   "resultat": "PASS"
+  },
+  {
+   "phase": "1",
+   "critere": "tests unitaires code 0",
+   "valeur": "code 0 ; OK",
+   "resultat": "PASS"
+  },
+  {
+   "phase": "3",
+   "critere": "métriques enregistrées = verdict officiel",
+   "valeur": {
+    "fidelite": 0.9643,
+    "citations": 0.8571,
+    "refus": 1.0
+   },
+   "resultat": "PASS"
+  },
+  {
+   "phase": "3",
+   "critere": "seuil citations >= 0,95 (FAIL attendu : verdict PARTIEL)",
+   "valeur": 0.8571,
+   "resultat": "FAIL"
+  },
+  {
+   "phase": "3b",
+   "critere": "test_cockpit code 0",
+   "valeur": "code 0",
+   "resultat": "PASS"
+  },
+  {
+   "phase": "4",
+   "critere": "métriques enregistrées = verdict officiel",
+   "valeur": {
+    "fidelite": 0.9643,
+    "citations": 0.8929,
+    "refus": 1.0
+   },
+   "resultat": "PASS"
+  },
+  {
+   "phase": "4",
+   "critere": "seuil citations >= 0,95 (FAIL attendu : verdict PARTIEL)",
+   "valeur": 0.8929,
+   "resultat": "FAIL"
+  }
+ ],
+ "phases": {
+  "0": {
+   "obtenu": "PASS",
+   "attendu": "PASS",
+   "conforme": true
+  },
+  "1": {
+   "obtenu": "PASS",
+   "attendu": "PASS",
+   "conforme": true
+  },
+  "2": {
+   "obtenu": "NON_REJOUABLE_SANS_CORPUS",
+   "attendu": "PASS",
+   "conforme": false
+  },
+  "3": {
+   "obtenu": "PARTIEL",
+   "attendu": "PARTIEL",
+   "conforme": true
+  },
+  "3b": {
+   "obtenu": "PASS",
+   "attendu": "PASS",
+   "conforme": true
+  },
+  "4": {
+   "obtenu": "PARTIEL",
+   "attendu": "PARTIEL",
+   "conforme": true
+  },
+  "5": {
+   "obtenu": "NON_REJOUABLE_SANS_CORPUS",
+   "attendu": "PASS",
+   "conforme": false
+  }
+ },
+ "global": "OK",
+ "tout_pass": false
+}

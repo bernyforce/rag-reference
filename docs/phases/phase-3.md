@@ -16,4 +16,4 @@ Choisir les modèles légers sur le jeu d'or, en CPU seul.
 Dossier : `preuves/phase-3/`
 
 ## Verdict officiel
-PASS avec écarts (mesures exactes et honnêtes). Source : `00-DIRECTION/phase-3-verdict.md`.
+PARTIEL (le fichier de verdict écrit : PASS avec écarts ; citations 0,8571 < 0,95). Source : `00-DIRECTION/phase-3-verdict.md`.

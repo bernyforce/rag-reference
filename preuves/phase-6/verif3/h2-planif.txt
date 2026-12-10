@@ -1,0 +1,5 @@
+PARTIEL (citations sous le seuil) : 2
+PARTIEL (citations 0,8929 sous 0,95) : 1
+PASS après 3 tentatives : 2
+en vérification : 2
+à faire : 2

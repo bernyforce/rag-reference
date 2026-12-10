@@ -3,7 +3,7 @@
 # Phase 3 : choix mesurés en CPU seul (voir rag/README.md pour les commandes de démarrage)
 reponse:
   fournisseur: local
-  base_url: http://127.0.0.1:8104/v1
+  base_url: http://127.0.0.1:8000/v1
   modele: Qwen4-35B-A3B-UD-Q4_K_M
   cle_env: ""
 embeddings:

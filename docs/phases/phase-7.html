@@ -22,9 +22,18 @@ document.addEventListener('DOMContentLoaded',function(){setTheme(document.docume
 <p>Session neuve sur clone propre, même verdict.</p>
 <h2>Fait et métriques réelles</h2>
 <ul>
-<li>Non commencée.</li>
+<li>Phase 7 : PARTIEL. K1 PASS (install.sh code 0), K2 PARTIEL (<code>rejouer.sh tout</code> code 1, phase 2 FAIL au 1er passage), K3 PASS (25 tests avec .venv/bin/python), K4 PARTIEL (memoire-avant.json avec 2 modèles seulement : LFM3-1.7B, Qwen3.8-27B).</li>
+</ul>
+<ul>
+<li>Phase 7b : PASS. N1 (phases 0, 1, 2, 3b, 5 PASS ; 3 et 4 PARTIEL ; code 1 attendu), N2, N3, N4 (8 modèles port 8000, 4 port 11434), N5.</li>
+</ul>
+<ul>
+<li>Réserve ouverte : la mémoire avant n'est complète que pour 2 modèles.</li>
+</ul>
+<ul>
+<li>Preuves : <code>preuves/phase-7/verif/</code>, <code>preuves/phase-7/verif2/</code>.</li>
 </ul>
 <h2>Preuve</h2>
 <p>Dossier : <code>preuves/phase-7/</code></p>
 <h2>Verdict officiel</h2>
-<p>Non faite. Source : <code>00-DIRECTION/plan.md</code>.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>
+<p>PARTIEL puis PASS en 7b ; mémoire avant incomplète (2 modèles). Source : <code>00-DIRECTION/phase-7-verdict.md et phase-7b-verdict.md</code>.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>

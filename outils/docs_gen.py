@@ -96,6 +96,7 @@ INSTALL = "Depuis la racine du dépôt : `./install.sh` (crée `.venv`, installe
 CPU = "Tous les serveurs de modèles tournent sans GPU : `llama-server -m <modele.gguf> --port <port> -ngl 0 --jinja`, ou Ollama avec `PARAMETER num_gpu 0`."
 SANS_MODELE = "Sans objet : ce module n'appelle aucun modèle."
 UNE_LIGNE = "Dans `modeles.yaml`, changer la ligne `modele:` du bloc `{role}` (et `base_url:` si le fournisseur change). Exemple : `modele: Qwen3.8-27B-UD-Q4_K_M`."
+EXISTANTS = ("interface",)
 MODULES = {
     "config": ("Lit `config.yaml`, `modeles.yaml`, `dossiers.yaml` et tient le journal `data/journal.jsonl`.", "`from rag import config; config.modeles()`",
                "Sortie : dictionnaires de réglages. Variables relues à chaque appel : `RAG_RACINE`, `RAG_DATA`, `RAG_CONFIG`, `RAG_MODELES`, `RAG_DOSSIERS`.", SANS_MODELE),
@@ -168,7 +169,7 @@ PHASES = [
       "Réponse 4B : fidélité 22/28=0,7857, citations 21/28=0,75, refus 5/5=1,0.",
       "Réponse 35B : fidélité 27/28=0,9643, citations 24/28=0,8571, refus 5/5=1,0.",
       "Écart : seuil citations 0,95 non atteint (0,8571), accepté par le mandat. Or trop strict sur Q11 et Q12.", "16 tests OK."],
-     "preuves/phase-3/", "PASS avec écarts (mesures exactes et honnêtes)", "phase-3-verdict.md"),
+     "preuves/phase-3/", "PARTIEL (le fichier de verdict écrit : PASS avec écarts ; citations 0,8571 < 0,95)", "phase-3-verdict.md"),
     ("3b", "Cockpit", "Interface web locale avec onglet Modèles.",
      ["4 tests du cockpit et suite de 25 tests, code 0.", "5 routes en 200, bind 127.0.0.1, 5 thèmes appliqués.", "Bascule sur copie : sauvegarde créée, journal ajouté, vrai `modeles.yaml` inchangé."],
      "preuves/phase-3b/", "PASS", "phase-3b-verdict.md"),
@@ -180,11 +181,22 @@ PHASES = [
      ["Avant : fidélité 0,9643, citations 0,8929, refus 1,0.", "Après T4 : 0,8214 / 0,8214 / 1,0.", "T4 rejetée, index et config restaurés. Pas de verdict du vérificateur dans le dépôt (rapport de l'exécutant seulement)."],
      "preuves/phase-4b/", "T4 rejetée (rapport exécutant, `phase-4b-report.md`)", "phase-4b-report.md"),
     ("5", "Rejouable et documenté", "Rendre le dépôt rejouable (export, import, installation, rejeu) et documenter.",
-     ["Export puis import avec `--remap` : preuve dans `preuves/phase-5/migration.json`.", "Installation propre : `preuves/phase-5/install.txt`.", "Rejeu : `preuves/rejeu-<date>.json`.",
-      "gitleaks : `preuves/phase-5/gitleaks.txt`.", "Contraste du lien Retour en haut : `preuves/phase-5/contraste.json`."],
-     "preuves/phase-5/", "En attente du vérificateur", "phase-5-task.md"),
-    ("6", "Vidéo explicative", "8 scènes, 8 à 12 minutes, sous-titres .srt.", ["Non commencée."], "preuves/phase-6/", "Non faite", "plan.md"),
-    ("7", "Rejeu à froid", "Session neuve sur clone propre, même verdict.", ["Non commencée."], "preuves/phase-7/", "Non faite", "plan.md"),
+     ["Verdict de la 3e tentative (5d) : D1 PASS (2 passages, code 0, lien interface dans index.md et index.html), D2 PASS (md5 interface.md identique avant et après), D3 PASS avec réserve (unittest code 0 mais 0 test découvert), V4 PASS, V5 PASS.",
+      "Export puis import avec `--remap` : `preuves/phase-5/migration.json`.", "Installation propre : `preuves/phase-5/install.txt`.", "gitleaks : `preuves/phase-5/gitleaks.txt`.",
+      "Contraste du lien Retour en haut : `preuves/phase-5/contraste.json`.", "Vérifications du vérificateur : `preuves/phase-5/verif3/`."],
+     "preuves/phase-5/", "PASS (3e tentative, réserve D3)", "phase-5d-verdict.md"),
+    ("6", "Vidéo explicative", "8 scènes, 8 à 12 minutes, sous-titres .srt.",
+     ["Verdict de la 3e tentative (6c) : PASS, H1 à H5, I6, I7 remesurés. Réserve : H2 contrôlé à l'oeil (tableau du script l.135-140, cues 131-136 du .srt).",
+      "Vidéo muette 1920x1080, durée 600,818 s, 9 chapitres, 136 cues sous-titres, 0 chevauchement (H3, H4).",
+      "Vidéo : `docs/video/sortie/rag-reference.mp4` (hors dépôt, régénérable par `docs/video/fabriquer.sh`). Sous-titres : `docs/video/sous-titres.srt`.",
+      "Mesures : `preuves/phase-6/verif3/mesures.txt`."],
+     "preuves/phase-6/", "PASS (3e tentative)", "phase-6c-verdict.md"),
+    ("7", "Rejeu à froid", "Session neuve sur clone propre, même verdict.",
+     ["Phase 7 : PARTIEL. K1 PASS (install.sh code 0), K2 PARTIEL (`rejouer.sh tout` code 1, phase 2 FAIL au 1er passage), K3 PASS (25 tests avec .venv/bin/python), K4 PARTIEL (memoire-avant.json avec 2 modèles seulement : LFM3-1.7B, Qwen3.8-27B).",
+      "Phase 7b : PASS. N1 (phases 0, 1, 2, 3b, 5 PASS ; 3 et 4 PARTIEL ; code 1 attendu), N2, N3, N4 (8 modèles port 8000, 4 port 11434), N5.",
+      "Réserve ouverte : la mémoire avant n'est complète que pour 2 modèles.",
+      "Preuves : `preuves/phase-7/verif/`, `preuves/phase-7/verif2/`."],
+     "preuves/phase-7/", "PARTIEL puis PASS en 7b ; mémoire avant incomplète (2 modèles)", "phase-7-verdict.md et phase-7b-verdict.md"),
 ]
 
 
@@ -216,18 +228,23 @@ def demo():
 
 def main():
     for nom, d in MODULES.items():
-        ecrire(D / "modules" / f"{nom}.md", f"Module {nom}", doc_module(nom, d))
+        md = doc_module(nom, d)
+        if nom == "index":
+            md += "\nInterface web : [interface](interface.md).\n"
+        ecrire(D / "modules" / f"{nom}.md", f"Module {nom}", md)
+    for nom in EXISTANTS:  # page écrite à la main : le .md n'est jamais écrasé, seul le .html est régénéré
+        ecrire(D / "modules" / f"{nom}.md", f"Module {nom}", (D / "modules" / f"{nom}.md").read_text(encoding="utf-8"), ecrire_md=False)
     for p in PHASES:
         ecrire(D / "phases" / f"phase-{p[0]}.md", f"Phase {p[0]}", doc_phase(p))
     idx = ["# Documentation du RAG de référence", "", "Point d'entrée : [rapport final](rapport-final.md). Rejeu pas à pas : `REJOUER.md` à la racine.", "", "## Modules"]
-    idx += [f"- [{n}](modules/{n}.md)" for n in MODULES]
+    idx += [f"- [{n}](modules/{n}.md)" for n in [*MODULES, *EXISTANTS]]
     idx += ["", "## Phases"] + [f"- [Phase {p[0]} : {p[1]}](phases/phase-{p[0]}.md)" for p in PHASES]
     idx += ["", "## Autres", "- [Décision sur le skill](decision-skill.md)", "- [Sources](sources.md)"]
     ecrire(D / "index.md", "Documentation RAG", "\n".join(idx))
-    rf = ["# Rapport final", "", "[Index](index.md)", "", "Chiffres recopiés des verdicts du vérificateur, sans arrondi. Deux phases ne sont pas PASS : la phase 3 a des écarts et la phase 4 est PARTIEL.", ""]
+    rf = ["# Rapport final", "", "[Index](index.md)", "", "Chiffres recopiés des verdicts du vérificateur, sans arrondi. Phases 3 et 4 : PARTIEL (citations sous 0,95). Phase 7 : PARTIEL puis PASS en 7b, mémoire avant incomplète. Les autres phases sont PASS. Fichiers de verdict dans `00-DIRECTION/`.", ""]
     for p in PHASES:
         rf += [f"## Phase {p[0]} : {p[1]}", f"Verdict : {p[5]}.", ""] + [f"- {f}" for f in p[3]] + [f"- Preuve : `{p[4]}` ([détail](phases/phase-{p[0]}.md))", ""]
-    rf += ["## Démo de 10 questions (phase 4)", "Réponses et sources de `preuves/phase-4/demo.md` (page, fichier, type de source).", "", demo()]
+    rf += ["## Démo de 10 questions (phase 4)", "Réponses et sources de `preuves/phase-4/demo.md` (page, fichier, type de source). Vidéo : [rag-reference.mp4](video/sortie/rag-reference.mp4).", "", demo()]
     ecrire(D / "rapport-final.md", "Rapport final", "\n".join(rf))
     for nom in ("decision-skill", "sources"):  # fichiers existants : seule la version HTML est ajoutée
         ecrire(D / f"{nom}.md", nom, (D / f"{nom}.md").read_text(encoding="utf-8"), ecrire_md=False)

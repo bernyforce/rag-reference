@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-10T05:04:12",
+ "criteres": [
+  {
+   "phase": "0",
+   "critere": "inventaire.csv = total find enregistré",
+   "valeur": "28276 = 28276",
+   "resultat": "PASS"
+  },
+  {
+   "phase": "0",
+   "critere": "jeu d'or >= 30 lignes",
+   "valeur": 33,
+   "resultat": "PASS"
+  },
+  {
+   "phase": "1",
+   "critere": "tests unitaires code 0",
+   "valeur": "code 0 ; OK",
+   "resultat": "PASS"
+  },
+  {
+   "phase": "2",
+   "critere": "update : traites=0 partout",
+   "valeur": [
+    0,
+    0
+   ],
+   "resultat": "PASS"
+  },
+  {
+   "phase": "2",
+   "critere": "couverture : fichiers indexés = pris en charge",
+   "valeur": "40 = 40",
+   "resultat": "PASS"
+  },
+  {
+   "phase": "2",
+   "critere": "disconnect sur copie : A61 retirée, A62 intacte",
+   "valeur": [
+    "420-A62-BB_PROJET_DE_SYNTH_SE-3cc29f09"
+   ],
+   "resultat": "PASS"
+  },
+  {
+   "phase": "3",
+   "critere": "métriques enregistrées = verdict officiel",
+   "valeur": {
+    "fidelite": 0.9643,
+    "citations": 0.8571,
+    "refus": 1.0
+   },
+   "resultat": "PASS"
+  },
+  {
+   "phase": "3",
+   "critere": "seuil citations >= 0,95 (FAIL attendu : verdict PARTIEL)",
+   "valeur": 0.8571,
+   "resultat": "FAIL"
+  },
+  {
+   "phase": "3b",
+   "critere": "test_cockpit code 0",
+   "valeur": "code 0",
+   "resultat": "PASS"
+  },
+  {
+   "phase": "4",
+   "critere": "métriques enregistrées = verdict officiel",
+   "valeur": {
+    "fidelite": 0.9643,
+    "citations": 0.8929,
+    "refus": 1.0
+   },
+   "resultat": "PASS"
+  },
+  {
+   "phase": "4",
+   "critere": "seuil citations >= 0,95 (FAIL attendu : verdict PARTIEL)",
+   "valeur": 0.8929,
+   "resultat": "FAIL"
+  },
+  {
+   "phase": "5",
+   "critere": "export code 0",
+   "valeur": "{\"export\": \"/private/var/folders/sm/l4mlp9mj4sqg28sl7qrbyx080000gn/T/rejeu-mig-f2347dog/rag.tar.gz\", \"fichiers\": 7}",
+   "resultat": "PASS"
+  },
+  {
+   "phase": "5",
+   "critere": "migration : mêmes sources (recherche) 10/10",
+   "valeur": "PASS 10 / 10",
+   "resultat": "PASS"
+  },
+  {
+   "phase": "5",
+   "critere": "gitleaks 0 fuite",
+   "valeur": "mscanned ~32454147 bytes (32.45 MB) in 11.8s\u001b[0m\n\u001b[90m5:04AM\u001b[0m \u001b[32mINF\u001b[0m \u001b[1mno leaks found\u001b[0m",
+   "resultat": "PASS"
+  }
+ ],
+ "phases": {
+  "0": {
+   "obtenu": "PASS",
+   "attendu": "PASS",
+   "conforme": true
+  },
+  "1": {
+   "obtenu": "PASS",
+   "attendu": "PASS",
+   "conforme": true
+  },
+  "2": {
+   "obtenu": "PASS",
+   "attendu": "PASS",
+   "conforme": true
+  },
+  "3": {
+   "obtenu": "PARTIEL",
+   "attendu": "PARTIEL",
+   "conforme": true
+  },
+  "3b": {
+   "obtenu": "PASS",
+   "attendu": "PASS",
+   "conforme": true
+  },
+  "4": {
+   "obtenu": "PARTIEL",
+   "attendu": "PARTIEL",
+   "conforme": true
+  },
+  "5": {
+   "obtenu": "PASS",
+   "attendu": "PASS",
+   "conforme": true
+  }
+ },
+ "global": "OK",
+ "tout_pass": false
+}
