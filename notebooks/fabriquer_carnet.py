@@ -55,14 +55,14 @@ if [ -n "$RAG_NB_SOURCE" ]; then
   rsync -a --delete --exclude .venv --exclude data --exclude .backups --exclude preuves --exclude docs/video/sortie --exclude dossiers.yaml "$RAG_NB_SOURCE/" rag-reference/
 else
   [ -d rag-reference ] || git clone -q {DEPOT}.git
-  apt-get -qq update >/dev/null && apt-get -qq install -y tesseract-ocr tesseract-ocr-fra poppler-utils zstd >/dev/null
+  apt-get -qq update >/dev/null && apt-get -qq install -y tesseract-ocr tesseract-ocr-fra poppler-utils zstd python3-venv "python$(python3 -c 'import sys;print(\"%d.%d\"%sys.version_info[:2])')-venv" >/dev/null
   command -v ollama >/dev/null || (curl -fsSL https://ollama.com/install.sh | sh >/dev/null)
 fi
 curl -s -o /dev/null http://127.0.0.1:11434/api/tags || (nohup ollama serve >"$RAG_NB_TRAVAIL/ollama.log" 2>&1 &)
 curl -s -o /dev/null http://127.0.0.1:$RAG_NB_PORT/api/tags || (OLLAMA_HOST=127.0.0.1:$RAG_NB_PORT nohup ollama serve >"$RAG_NB_TRAVAIL/ollama-$RAG_NB_PORT.log" 2>&1 &)
 sleep 5
 ollama pull bge-m3 >/dev/null 2>&1 && ollama pull "$PETIT" >/dev/null 2>&1 && echo "modèles téléchargés : bge-m3, $PETIT"
-cd rag-reference && ./install.sh 2>&1 | grep -v -e notice -e 'pip install'""")
+cd rag-reference && ( [ -x .venv/bin/pip ] || python3 -m venv --clear .venv ) && ./install.sh 2>&1 | grep -v -e notice -e 'pip install'""")
 
 md("""## Le changement de modèle, en une ligne de `modeles.yaml`
 
