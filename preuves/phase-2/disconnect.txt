@@ -1,0 +1,2 @@
+{"deconnecte": "$CORPUS/420-A62-BB PROJET DE SYNTHÈSE", "collections_supprimees": ["420-A62-BB_PROJET_DE_SYNTH_SE-3cc29f09"]}
+rc=0

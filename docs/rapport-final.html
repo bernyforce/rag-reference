@@ -1,0 +1,218 @@
+<!doctype html><html lang="fr" data-theme="macos"><head><meta charset="utf-8"><title>Rapport final</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+:root,[data-theme=macos]{--bg:#f5f5f7;--fg:#1d1d1f;--card:#fff;--ac:#0058b8;--bd:#d2d2d7;--f:-apple-system,sans-serif;--lk:#0058b8}
+[data-theme=win98]{--bg:#008080;--fg:#000;--card:#c0c0c0;--ac:#000080;--bd:#808080;--f:Tahoma,Arial,sans-serif;--lk:#ffffff}
+[data-theme=winxp]{--bg:#3a6ea5;--fg:#000;--card:#ece9d8;--ac:#0b58d0;--bd:#7a96df;--f:Tahoma,Verdana,sans-serif;--lk:#ffffff}
+[data-theme=linuxmint]{--bg:#e8e8e8;--fg:#2e3436;--card:#fafafa;--ac:#2f6b2f;--bd:#c4c4c4;--f:Ubuntu,sans-serif;--lk:#1d5c1d}
+[data-theme=void]{--bg:#0d1117;--fg:#e6edf3;--card:#161b22;--ac:#58a6ff;--bd:#30363d;--f:system-ui,sans-serif;--lk:#79b8ff}
+body{background:var(--bg);color:var(--fg);font-family:var(--f);margin:0;padding:1rem;line-height:1.55}
+a{color:var(--lk)}main{max-width:62rem;margin:auto}
+article{background:var(--card);border:1px solid var(--bd);padding:1rem 1.4rem;margin:.8rem 0;color:var(--fg)}
+article a{color:var(--ac)}
+pre{background:rgba(127,127,127,.15);padding:.6rem;overflow:auto}code{font-family:ui-monospace,Menlo,monospace}
+table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}td,th{border:1px solid var(--bd);padding:.3rem .5rem;text-align:left;vertical-align:top}
+.theme-selector{display:flex;gap:.4rem;flex-wrap:wrap}.theme-selector button{font:inherit;padding:.3rem .7rem;cursor:pointer}
+.theme-selector button.on{outline:2px solid var(--ac)}
+</style><script>(function(){var t='macos';try{t=localStorage.getItem('odtheme')||'macos'}catch(e){}
+document.documentElement.setAttribute('data-theme',t);
+window.setTheme=function(n){document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('odtheme',n)}catch(e){}
+document.querySelectorAll('.theme-selector button').forEach(function(b){b.classList.toggle('on',b.dataset.t===n)})};
+document.addEventListener('DOMContentLoaded',function(){setTheme(document.documentElement.getAttribute('data-theme'))});})();</script></head><body id="top"><main><div class="theme-selector"><button data-t="win98" onclick="setTheme('win98')">98</button><button data-t="winxp" onclick="setTheme('winxp')">XP</button><button data-t="macos" onclick="setTheme('macos')">Mac</button><button data-t="linuxmint" onclick="setTheme('linuxmint')">Mint</button><button data-t="void" onclick="setTheme('void')">Void</button></div><article><h1>Rapport final</h1>
+<p><a href="index.html">Index</a></p>
+<p>Chiffres recopiés des verdicts du vérificateur, sans arrondi. Deux phases ne sont pas PASS : la phase 3 a des écarts et la phase 4 est PARTIEL.</p>
+<h2>Phase 0 : Cadrage</h2>
+<p>Verdict : PASS.</p>
+<ul>
+<li>Inventaire : 28276 fichiers = <code>find</code> ; 40 pris en charge, 28207 dossier_code, 19 extension, 10 cache.</li>
+</ul>
+<ul>
+<li>Vision sur 20 pages : tesseract 0,9699, qwen 0,9989.</li>
+</ul>
+<ul>
+<li>Jeu d'or : 33 lignes (23 texte, 5 image, 5 hors corpus). 8 sources.</li>
+</ul>
+<ul>
+<li>Preuve : <code>preuves/phase-0/</code> (<a href="phases/phase-0.html">détail</a>)</li>
+</ul>
+<h2>Phase 1 : Construction</h2>
+<p>Verdict : PASS.</p>
+<ul>
+<li>14 tests, code 0.</li>
+</ul>
+<ul>
+<li>13 modules, imports autorisés.</li>
+</ul>
+<ul>
+<li>gitleaks : 0 fuite.</li>
+</ul>
+<ul>
+<li>Preuve : <code>preuves/phase-1/</code> (<a href="phases/phase-1.html">détail</a>)</li>
+</ul>
+<h2>Phase 2 : Plug and play</h2>
+<p>Verdict : PASS.</p>
+<ul>
+<li>Couverture : écart 0 (A61 36/36, A62 4/4).</li>
+</ul>
+<ul>
+<li><code>update</code> : traites=0 pour A61 et A62.</li>
+</ul>
+<ul>
+<li>Disconnect sur copie : A61 137 passages puis supprimée, A62 111 inchangé.</li>
+</ul>
+<ul>
+<li>Preuve : <code>preuves/phase-2/</code> (<a href="phases/phase-2.html">détail</a>)</li>
+</ul>
+<h2>Phase 3 : Choix des modèles en CPU seul</h2>
+<p>Verdict : PASS avec écarts (mesures exactes et honnêtes).</p>
+<ul>
+<li>Embeddings : bge-m3 rappel@6 0,9286 contre Qwen3-Embedding-0.6B 0,8571.</li>
+</ul>
+<ul>
+<li>Réponse 4B : fidélité 22/28=0,7857, citations 21/28=0,75, refus 5/5=1,0.</li>
+</ul>
+<ul>
+<li>Réponse 35B : fidélité 27/28=0,9643, citations 24/28=0,8571, refus 5/5=1,0.</li>
+</ul>
+<ul>
+<li>Écart : seuil citations 0,95 non atteint (0,8571), accepté par le mandat. Or trop strict sur Q11 et Q12.</li>
+</ul>
+<ul>
+<li>16 tests OK.</li>
+</ul>
+<ul>
+<li>Preuve : <code>preuves/phase-3/</code> (<a href="phases/phase-3.html">détail</a>)</li>
+</ul>
+<h2>Phase 3b : Cockpit</h2>
+<p>Verdict : PASS.</p>
+<ul>
+<li>4 tests du cockpit et suite de 25 tests, code 0.</li>
+</ul>
+<ul>
+<li>5 routes en 200, bind 127.0.0.1, 5 thèmes appliqués.</li>
+</ul>
+<ul>
+<li>Bascule sur copie : sauvegarde créée, journal ajouté, vrai <code>modeles.yaml</code> inchangé.</li>
+</ul>
+<ul>
+<li>Preuve : <code>preuves/phase-3b/</code> (<a href="phases/phase-3b.html">détail</a>)</li>
+</ul>
+<h2>Phase 4 : Indexation Aut. 2026 et mesure</h2>
+<p>Verdict : PARTIEL (citations 0,8929 &lt; 0,95).</p>
+<ul>
+<li>Fidélité 0,9643 (hors : Q28), citations 0,8929 (Q11, Q12, Q28), refus 1,0.</li>
+</ul>
+<ul>
+<li>Seuils : fidélité PASS, refus PASS, citations FAIL.</li>
+</ul>
+<ul>
+<li>Démo de 10 questions, dont Q24 avec source image : confirmée.</li>
+</ul>
+<ul>
+<li>Journal des décisions : ÉCHEC du vérificateur (T1, T2, T3 sans 2 sources).</li>
+</ul>
+<ul>
+<li>21 tests OK.</li>
+</ul>
+<ul>
+<li>Preuve : <code>preuves/phase-4/</code> (<a href="phases/phase-4.html">détail</a>)</li>
+</ul>
+<h2>Phase 4b : Essai vision sur toutes les images (T4)</h2>
+<p>Verdict : T4 rejetée (rapport exécutant, <code>phase-4b-report.md</code>).</p>
+<ul>
+<li>Avant : fidélité 0,9643, citations 0,8929, refus 1,0.</li>
+</ul>
+<ul>
+<li>Après T4 : 0,8214 / 0,8214 / 1,0.</li>
+</ul>
+<ul>
+<li>T4 rejetée, index et config restaurés. Pas de verdict du vérificateur dans le dépôt (rapport de l'exécutant seulement).</li>
+</ul>
+<ul>
+<li>Preuve : <code>preuves/phase-4b/</code> (<a href="phases/phase-4b.html">détail</a>)</li>
+</ul>
+<h2>Phase 5 : Rejouable et documenté</h2>
+<p>Verdict : En attente du vérificateur.</p>
+<ul>
+<li>Export puis import avec <code>--remap</code> : preuve dans <code>preuves/phase-5/migration.json</code>.</li>
+</ul>
+<ul>
+<li>Installation propre : <code>preuves/phase-5/install.txt</code>.</li>
+</ul>
+<ul>
+<li>Rejeu : <code>preuves/rejeu-&lt;date&gt;.json</code>.</li>
+</ul>
+<ul>
+<li>gitleaks : <code>preuves/phase-5/gitleaks.txt</code>.</li>
+</ul>
+<ul>
+<li>Contraste du lien Retour en haut : <code>preuves/phase-5/contraste.json</code>.</li>
+</ul>
+<ul>
+<li>Preuve : <code>preuves/phase-5/</code> (<a href="phases/phase-5.html">détail</a>)</li>
+</ul>
+<h2>Phase 6 : Vidéo explicative</h2>
+<p>Verdict : Non faite.</p>
+<ul>
+<li>Non commencée.</li>
+</ul>
+<ul>
+<li>Preuve : <code>preuves/phase-6/</code> (<a href="phases/phase-6.html">détail</a>)</li>
+</ul>
+<h2>Phase 7 : Rejeu à froid</h2>
+<p>Verdict : Non faite.</p>
+<ul>
+<li>Non commencée.</li>
+</ul>
+<ul>
+<li>Preuve : <code>preuves/phase-7/</code> (<a href="phases/phase-7.html">détail</a>)</li>
+</ul>
+<h2>Démo de 10 questions (phase 4)</h2>
+<p>Réponses et sources de <code>preuves/phase-4/demo.md</code> (page, fichier, type de source).</p>
+<h4>Q01 (texte) : Quelle est l'aide maximale de l'Offensive Tr@ns Num de l'ADRIQ ?</h4>
+<p>Réponse : L'aide maximale de l'Offensive Tr@ns Num de l'ADRIQ est de <strong>25 000 $</strong> pour 50 % des dépenses, avec un maximum de <strong>125 heures de consultation</strong> [1].</p>
+<ul>
+<li>[1] 420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf, page 6, type texte</li>
+</ul>
+<h3>Q02 (texte) : Quel est le maximum de l'Essor volet 1B (diagnostics numériques) ?</h3>
+<p>Réponse : Le maximum de l'Essor volet 1B pour la réalisation de diagnostics numériques est de <strong>20 000 $</strong>, couvrant 50 % des dépenses [1].</p>
+<ul>
+<li>[1] 420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf, page 6, type texte</li>
+</ul>
+<h3>Q03 (texte) : Combien d'heures par projet au maximum la mesure MFOR de Services Québec finance-t-elle ?</h3>
+<p>Réponse : La mesure MFOR de Services Québec finance un maximum de <strong>80 heures par projet</strong>, au taux horaire de 150 $, avec un maximum de 1 à 2 projets par an [1].</p>
+<ul>
+<li>[1] 420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf, page 6, type texte</li>
+</ul>
+<h3>Q04 (texte) : Quelle est la subvention minimale du programme Innovation Bois ?</h3>
+<p>Réponse : La subvention minimale du programme Innovation Bois est de <strong>100 000 $</strong>, pour un projet d'un minimum de 200 000 $, avec un maximum de 2,5 M$ par entreprise [1].</p>
+<ul>
+<li>[1] 420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf, page 7, type texte</li>
+</ul>
+<h3>Q05 (texte) : Quelle valeur de soutien offre le Podium Manufacturier ?</h3>
+<p>Réponse : Le Podium Manufacturier offre un soutien flexible à la réalisation de projets d'amélioration avec la collaboration d'experts externes, d'une valeur se situant entre <strong>60 000 $ et 70 000 $</strong> [1][3].</p>
+<ul>
+<li>[1] 420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf, page 7, type texte</li>
+</ul>
+<ul>
+<li>[3] 420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf, page 7, type texte</li>
+</ul>
+<h3>Q06 (texte) : Quel montant par projet offre Défi-Québec de la Ville de Québec ?</h3>
+<p>Réponse : Le programme <strong>Défi-Québec</strong> de la Ville de Québec offre <strong>50 000 $ par projet</strong> [1]. Il s'agit d'appels de projets innovants, avec deux appels par an [1].</p>
+<ul>
+<li>[1] 420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf, page 8, type texte</li>
+</ul>
+<h3>Q07 (texte) : Jusqu'à quel montant par projet le programme DÉPART peut-il aller ?</h3>
+<p>Réponse : Le programme DÉPART peut aller jusqu'à <strong>150 000 $ par projet</strong>, couvrant 50 % des dépenses admissibles, avec un maximum de deux projets par entreprise [1].</p>
+<ul>
+<li>[1] 420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf, page 8, type texte</li>
+</ul>
+<h3>Q24 (image) : Quel thème est sélectionné dans la liste déroulante de la capture theme_win98.png ?</h3>
+<p>Réponse : Le thème sélectionné dans la liste déroulante de la capture <strong>theme_win98.png</strong> est <strong>Windows 98</strong> [3].</p>
+<ul>
+<li>[3] 420-A61/cours01_flask/tutoriel_interactif/theme_win98.png, page 1, type image</li>
+</ul>
+<h3>Q28 (image) : Dans la capture screenshot_void.png, quelle valeur de Budget TV (k$) est saisie dans le simulateur ?</h3>
+<p>Réponse : Non couvert par les documents indexés.</p>
+<p>Sources : aucune (refus)</p>
+<h3>Q29 (hors_corpus) : Quel est le tarif mensuel de l'abonnement Trello Premium ?</h3>
+<p>Réponse : Non couvert par les documents indexés.</p>
+<p>Sources : aucune (refus)</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>

@@ -1,0 +1,13 @@
+0.00.117.392 I srv  llama_server: initializing ...
+0.00.117.400 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.117.590 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.119.246 I srv    load_model: loading model '/Users/bf/.cache/huggingface/hub/models--unsloth--Qwen4-35B-A3B-GGUF/snapshots/85a51187d937d87d799be9a10fa30732ee31432c/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf'
+0.00.184.831 E llama_model_load: error loading model: error loading model vocabulary: unknown pre-tokenizer type: 'qwen4'
+0.00.184.836 E llama_model_load_from_file_impl: failed to load model
+0.00.184.866 E common_fit_params: encountered an error while trying to fit params to free device memory: failed to load model
+0.00.249.273 E llama_model_load: error loading model: error loading model vocabulary: unknown pre-tokenizer type: 'qwen4'
+0.00.249.278 E llama_model_load_from_file_impl: failed to load model
+0.00.249.280 E cmn  common_init_: failed to load model '/Users/bf/.cache/huggingface/hub/models--unsloth--Qwen4-35B-A3B-GGUF/snapshots/85a51187d937d87d799be9a10fa30732ee31432c/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf'
+0.00.249.280 E srv    load_model: failed to load model, '/Users/bf/.cache/huggingface/hub/models--unsloth--Qwen4-35B-A3B-GGUF/snapshots/85a51187d937d87d799be9a10fa30732ee31432c/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf'
+0.00.249.297 I srv    operator(): operator(): cleaning up before exit...
+0.00.249.462 E srv  server_run_i: exiting due to model loading error

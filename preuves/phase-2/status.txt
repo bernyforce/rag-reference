@@ -1,0 +1,40 @@
+{
+ "modeles": {
+  "reponse": {
+   "base_url": "http://127.0.0.1:8000/v1",
+   "modele": "Qwen4-35B-A3B-UD-Q4_K_M"
+  },
+  "embeddings": {
+   "base_url": "http://127.0.0.1:11434/v1",
+   "modele": "bge-m3"
+  },
+  "vision": {
+   "base_url": "http://127.0.0.1:8000/v1",
+   "modele": "Qwen4-35B-A3B-UD-Q4_K_M",
+   "actif": true
+  }
+ },
+ "collections": [
+  {
+   "collection": "420-A62-BB_PROJET_DE_SYNTH_SE-3cc29f09",
+   "chemin": "$CORPUS/420-A62-BB PROJET DE SYNTHÈSE",
+   "passages": 111,
+   "fichiers": 4,
+   "meta": {
+    "modele_embeddings": "bge-m3",
+    "dimension": "1024"
+   }
+  },
+  {
+   "collection": "420-A61-BB_PR_PARATION_DE_LA_SOLUTION_D_-50c3b5c2",
+   "chemin": "$CORPUS/420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE...",
+   "passages": 137,
+   "fichiers": 36,
+   "meta": {
+    "modele_embeddings": "bge-m3",
+    "dimension": "1024"
+   }
+  }
+ ]
+}
+rc=0

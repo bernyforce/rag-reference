@@ -1,0 +1,9 @@
+test_actif_le (tests.test_cockpit.TestCockpit.test_actif_le) ... ok
+test_bascule_ecrit_yaml_et_sauvegarde (tests.test_cockpit.TestCockpit.test_bascule_ecrit_yaml_et_sauvegarde) ... ok
+test_charger_decharger_recharger (tests.test_cockpit.TestCockpit.test_charger_decharger_recharger) ... ok
+test_serveur_simple_bouton_desactive (tests.test_cockpit.TestCockpit.test_serveur_simple_bouton_desactive) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.547s
+
+OK

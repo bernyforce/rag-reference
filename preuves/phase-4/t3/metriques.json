@@ -1,0 +1,10 @@
+{
+ "n_questions": 33,
+ "n_avec_source": 28,
+ "fidelite": 0.8571,
+ "citations_exactes": 0.8214,
+ "refus": 1.0,
+ "temps_moyen_s": 21.0744,
+ "temps_total_s": 695.4549,
+ "erreurs": 0
+}

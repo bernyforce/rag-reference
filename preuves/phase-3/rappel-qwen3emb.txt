@@ -1,0 +1,1 @@
+{"n": 28, "rappel_at_6": 0.8571, "temps_total_s": 3.3384}

@@ -1,0 +1,6 @@
+Ignoring wrong pointing object 6 0 (offset 0)
+Ignoring wrong pointing object 9 0 (offset 0)
+Ignoring wrong pointing object 11 0 (offset 0)
+Ignoring wrong pointing object 23 0 (offset 0)
+{"collection": "420-A61-BB_PR_PARATION_DE_LA_SOLUTION_D_-50c3b5c2", "pris_en_charge": 36, "traites": 36, "inchanges": 0, "retires": 0, "illisibles": 0, "passages": 156, "exclus": 28241}
+{"collection": "420-A62-BB_PROJET_DE_SYNTH_SE-3cc29f09", "pris_en_charge": 4, "traites": 4, "inchanges": 0, "retires": 0, "illisibles": 0, "passages": 111, "exclus": 0}

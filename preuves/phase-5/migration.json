@@ -1,0 +1,172 @@
+{
+ "import": {
+  "import": "exports/rag.tar.gz",
+  "fichiers_verifies": 7,
+  "dossiers": 2
+ },
+ "questions": 10,
+ "identiques": 10,
+ "verdict": "PASS",
+ "details": [
+  {
+   "id": "Q01",
+   "refus_origine": false,
+   "refus_import": false,
+   "sources_origine": [
+    [
+     "420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+     6
+    ]
+   ],
+   "sources_import": [
+    [
+     "420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+     6
+    ]
+   ],
+   "identiques": true
+  },
+  {
+   "id": "Q02",
+   "refus_origine": false,
+   "refus_import": false,
+   "sources_origine": [
+    [
+     "420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+     6
+    ]
+   ],
+   "sources_import": [
+    [
+     "420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+     6
+    ]
+   ],
+   "identiques": true
+  },
+  {
+   "id": "Q03",
+   "refus_origine": false,
+   "refus_import": false,
+   "sources_origine": [
+    [
+     "420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+     6
+    ]
+   ],
+   "sources_import": [
+    [
+     "420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+     6
+    ]
+   ],
+   "identiques": true
+  },
+  {
+   "id": "Q04",
+   "refus_origine": false,
+   "refus_import": false,
+   "sources_origine": [
+    [
+     "420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+     7
+    ]
+   ],
+   "sources_import": [
+    [
+     "420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+     7
+    ]
+   ],
+   "identiques": true
+  },
+  {
+   "id": "Q05",
+   "refus_origine": false,
+   "refus_import": false,
+   "sources_origine": [
+    [
+     "420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+     7
+    ]
+   ],
+   "sources_import": [
+    [
+     "420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+     7
+    ]
+   ],
+   "identiques": true
+  },
+  {
+   "id": "Q06",
+   "refus_origine": false,
+   "refus_import": false,
+   "sources_origine": [
+    [
+     "420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+     8
+    ]
+   ],
+   "sources_import": [
+    [
+     "420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+     8
+    ]
+   ],
+   "identiques": true
+  },
+  {
+   "id": "Q07",
+   "refus_origine": false,
+   "refus_import": false,
+   "sources_origine": [
+    [
+     "420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+     8
+    ]
+   ],
+   "sources_import": [
+    [
+     "420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+     8
+    ]
+   ],
+   "identiques": true
+  },
+  {
+   "id": "Q24",
+   "refus_origine": false,
+   "refus_import": false,
+   "sources_origine": [
+    [
+     "420-A61/cours01_flask/tutoriel_interactif/theme_win98.png",
+     1
+    ]
+   ],
+   "sources_import": [
+    [
+     "420-A61/cours01_flask/tutoriel_interactif/theme_win98.png",
+     1
+    ]
+   ],
+   "identiques": true
+  },
+  {
+   "id": "Q28",
+   "refus_origine": true,
+   "refus_import": true,
+   "sources_origine": [],
+   "sources_import": [],
+   "identiques": true
+  },
+  {
+   "id": "Q29",
+   "refus_origine": true,
+   "refus_import": true,
+   "sources_origine": [],
+   "sources_import": [],
+   "identiques": true
+  }
+ ]
+}

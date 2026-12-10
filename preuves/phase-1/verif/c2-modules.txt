@@ -1,0 +1,13 @@
+ok config
+ok contrats
+ok client
+ok ingestion
+ok vision
+ok extraction
+ok decoupage
+ok index
+ok recherche
+ok reponse
+ok interface
+ok cli
+ok __init__

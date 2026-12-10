@@ -1,0 +1,153 @@
+{
+ "regle_decision": "Qwen retenu si moyenne >= moyenne tesseract - 0.05, sinon tesseract pour l'OCR et Qwen pour la description",
+ "n_pages": 20,
+ "moyenne_tesseract": 0.9699,
+ "moyenne_qwen": 0.9989,
+ "duree_s": {
+  "tesseract": 11.2,
+  "qwen": 212.6
+ },
+ "decision": "Qwen retenu pour OCR et description",
+ "pages": [
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+   "page": 3,
+   "mots_verite": 52,
+   "tesseract": 1.0,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+   "page": 5,
+   "mots_verite": 90,
+   "tesseract": 0.9111,
+   "qwen": 0.9889
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+   "page": 6,
+   "mots_verite": 63,
+   "tesseract": 0.9206,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+   "page": 7,
+   "mots_verite": 96,
+   "tesseract": 1.0,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+   "page": 8,
+   "mots_verite": 72,
+   "tesseract": 0.9444,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+   "page": 10,
+   "mots_verite": 59,
+   "tesseract": 1.0,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf",
+   "page": 11,
+   "mots_verite": 93,
+   "tesseract": 0.9247,
+   "qwen": 0.9892
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/Cahier_etudiant_stage_IA1302_Vseptembre2026_VF.pdf",
+   "page": 2,
+   "mots_verite": 24,
+   "tesseract": 0.9583,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/Cahier_etudiant_stage_IA1302_Vseptembre2026_VF.pdf",
+   "page": 3,
+   "mots_verite": 145,
+   "tesseract": 1.0,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/Cahier_etudiant_stage_IA1302_Vseptembre2026_VF.pdf",
+   "page": 4,
+   "mots_verite": 130,
+   "tesseract": 1.0,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/Cahier_etudiant_stage_IA1302_Vseptembre2026_VF.pdf",
+   "page": 5,
+   "mots_verite": 84,
+   "tesseract": 0.9881,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/Cahier_etudiant_stage_IA1302_Vseptembre2026_VF.pdf",
+   "page": 6,
+   "mots_verite": 159,
+   "tesseract": 1.0,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/Cahier_etudiant_stage_IA1302_Vseptembre2026_VF.pdf",
+   "page": 7,
+   "mots_verite": 129,
+   "tesseract": 1.0,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/Cahier_etudiant_stage_IA1302_Vseptembre2026_VF.pdf",
+   "page": 8,
+   "mots_verite": 64,
+   "tesseract": 0.9844,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/Cahier_etudiant_stage_IA1302_Vseptembre2026_VF.pdf",
+   "page": 9,
+   "mots_verite": 143,
+   "tesseract": 0.979,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/Cahier_etudiant_stage_IA1302_Vseptembre2026_VF.pdf",
+   "page": 10,
+   "mots_verite": 93,
+   "tesseract": 0.9892,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/Cahier_etudiant_stage_IA1302_Vseptembre2026_VF.pdf",
+   "page": 11,
+   "mots_verite": 40,
+   "tesseract": 0.975,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/GR_14_1302_sequence_IA_14_avril_2025_au_16_avril_2027.pdf",
+   "page": 1,
+   "mots_verite": 96,
+   "tesseract": 0.8229,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A62-BB PROJET DE SYNTHÈSE/Seance_4_Acquisition_donnees.pdf",
+   "page": 2,
+   "mots_verite": 45,
+   "tesseract": 1.0,
+   "qwen": 1.0
+  },
+  {
+   "fichier": "420-A62-BB PROJET DE SYNTHÈSE/Seance_4_Acquisition_donnees.pdf",
+   "page": 3,
+   "mots_verite": 42,
+   "tesseract": 1.0,
+   "qwen": 1.0
+  }
+ ]
+}

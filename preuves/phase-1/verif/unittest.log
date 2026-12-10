@@ -1,0 +1,19 @@
+test_changement_embeddings_refuse_update (test_bascule_modeles.TestBascule.test_changement_embeddings_refuse_update) ... ok
+test_embeddings (test_bascule_modeles.TestBascule.test_embeddings) ... ok
+test_reponse (test_bascule_modeles.TestBascule.test_reponse) ... ok
+test_vision (test_bascule_modeles.TestBascule.test_vision) ... ok
+test_extraction_et_decoupage (test_contrats.TestContrats.test_extraction_et_decoupage) ... ok
+test_ingestion (test_contrats.TestContrats.test_ingestion) ... ok
+test_non_conforme_leve_valueerror (test_contrats.TestContrats.test_non_conforme_leve_valueerror) ... ok
+test_recherche_reponse (test_contrats.TestContrats.test_recherche_reponse) ... ok
+test_vision (test_contrats.TestContrats.test_vision) ... ok
+test_manifeste_altere_refuse (test_export_import.TestExportImport.test_manifeste_altere_refuse) ... ok
+test_memes_resultats (test_export_import.TestExportImport.test_memes_resultats) ... ok
+test_cycle_complet (test_plug_and_play.TestPlugAndPlay.test_cycle_complet) ... ok
+test_deux_dossiers_disconnect (test_plug_and_play.TestPlugAndPlay.test_deux_dossiers_disconnect) ... ok
+test_fichier_illisible_liste (test_plug_and_play.TestPlugAndPlay.test_fichier_illisible_liste) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 9.679s
+
+OK

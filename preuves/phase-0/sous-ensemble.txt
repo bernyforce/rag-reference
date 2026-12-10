@@ -1,0 +1,40 @@
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cheminement_A61.docx
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/auditeur-27b-report.md
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/auditeur-report.md
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/auditeur-task.md
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/cahier02_projet_flask.docx
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/cours02_intro_flask.pptx
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/exercice_deploiement_flask.docx
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/README.md
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/proof_desktop.png
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/proof_desktop_fixed.png
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/proof_desktop_scroll1.png
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/proof_desktop_scroll2.png
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/proof_mobile.png
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/proof_mobile_fixed.png
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/screenshot_desktop.png
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/screenshot_mobile.png
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/screenshot_void.png
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/solution/paquets-venv.txt
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/solution/requirements.txt
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/theme_linuxmint.png
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/theme_macos.png
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/theme_void.png
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/theme_win98.png
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/theme_winxp.png
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours05/paquets-venv.txt
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/e6_420-A61-BB_IA1302_a26 à valider.docx
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/travaux_a_faire.docx
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/09-Formulaire_Entreprise_offre_de_stage_AEC (5) (1).docx
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/09-Formulaire_Entreprise_offre_de_stage_AEC (5) (2).docx
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/CV_Bernard_Feugang_Noussi_IA_Cyberenquete_Projets.docx
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/Cahier_etudiant_stage_IA1302_Vseptembre2026_VF.pdf
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/GR_14_1302_sequence_IA_14_avril_2025_au_16_avril_2027.pdf
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/Lettre_de_recherche_de_stage_Sonia_Gounar_IA1302.pdf
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/Reconnaissance de dette.docx
+420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/Respect_de_lentente_IA1302_A_SIGNER.pdf
+420-A62-BB PROJET DE SYNTHÈSE/Seance_1_Projet_IA_theme_Khadidja.pptx
+420-A62-BB PROJET DE SYNTHÈSE/Seance_2_Projet_de_synthese_IA_theme_Khadidja.pptx
+420-A62-BB PROJET DE SYNTHÈSE/Seance_4_Acquisition_donnees.pdf
+420-A62-BB PROJET DE SYNTHÈSE/Seance_5_Gestion_agile_projet de syntheses.pdf

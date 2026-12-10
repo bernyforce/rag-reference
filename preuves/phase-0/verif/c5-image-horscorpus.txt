@@ -1,0 +1,21 @@
+Ignoring wrong pointing object 6 0 (offset 0)
+Ignoring wrong pointing object 9 0 (offset 0)
+Ignoring wrong pointing object 11 0 (offset 0)
+Ignoring wrong pointing object 23 0 (offset 0)
+26 121032
+0.188530 []
+230.1 []
+windows 98 []
+windows xp []
+macos cupertino []
+trello ['_5_Gestion_agile_projet de syntheses.pdf']
+coupe du monde []
+canberra []
+australie []
+django []
+salaire horaire []
+tarif mensuel []
+qatar []
+argentine []
+premium []
+montreal ['er ExplorAI_Prêts et subventions IA.pdf', 'cherche_de_stage_Sonia_Gounar_IA1302.pdf']

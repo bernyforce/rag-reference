@@ -1,0 +1,7 @@
+# Rapport phase 4 (exécutant)
+- Index complet : `update --full` (A61 138 passages, A62 111), tesseract puis qwen2.5vl-3b-cpu. Avant : fidélité 0,9643, citations 0,8929 (strict), refus 1,0, 21,0116 s (`preuves/phase-4/avant/`).
+- T1 reranker : rejeté (citations 0,8929, fidélité 0,8929 ; Q12 gagnée, Q26 perdue, Q11 non fidèle). Bloc `reranker` `actif: false`, `rag/reclassement.py`, `client.rerank`, `tests/test_reclassement.py` (3 tests) conservés, inactifs.
+- T2 consigne de réponse : rejetée (0,9643 / 0,8929, aucun id changé), `reponse.py` restauré. T3 passages 800 : rejetée (0,8571 / 0,8214), config et index restaurés.
+- Final (`preuves/phase-4/final/metriques.json`) : fidélité 0,9643, citations strictes 0,8929, refus 1,0, 22,3193 s par question. Seuil 0,95 citations manqué : Q11 et Q12 (or strict, pages 7 et 6, la réponse est aussi ailleurs), Q28 (passage indexé de screenshot_void.png sans « 230.1 » : tesseract rend plus de 40 caractères, la vision n'est donc pas lancée, cause probable `vision_si_ocr_moins_de: 40`).
+- Modèles : gemma-4-26B 0,8929 / 0,9286 / 1,0, 2,1495 s, 16,3 Go RAM, 15,6 Go disque ; Qwen3.8-27B 0,8571 / 0,8571 / 1,0, 12,7094 s ; aucun ne passe, Qwen4-35B conservé.
+- Propositions d'or : `preuves/phase-4/or-pages-alternatives-proposition.csv` (Q11 p14 partielle, Q12 p21). Démo : `preuves/phase-4/demo.md` (10 questions, Q24 répondue depuis une image, Q28 et Q29 refusées). Tests : 19 OK (`preuves/phase-4/tests.txt`). Sources 14 à 21 ajoutées, journal et README mis à jour. Serveur 8104 arrêté. Aucun commit.

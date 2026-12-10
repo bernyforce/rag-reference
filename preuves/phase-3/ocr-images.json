@@ -1,0 +1,42 @@
+[
+ {
+  "id": "Q24",
+  "attendue": "Windows 98",
+  "trouve_ocr": false,
+  "duree_s": 0.24,
+  "chemin": "$CORPUS/420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/theme_win98.png",
+  "ocr_extrait": "© Collège de Bois-de-Boulogne - 420-A61-BB : Exercice 1\n\nÉTAPES DE L'EXERCICE (CAHIER 02)\nPréalable : Modèle RL Advertising\n\n(J) Manipulation 1 : Préparation du\nprojet Flask\n\nL] Manipulation 2 : Utilisation de\ntemplates\n\n[1 Manipulation 3 : Création de\nFormulaire & Inférence RL\n\nConformité stricte :"
+ },
+ {
+  "id": "Q25",
+  "attendue": "Windows XP",
+  "trouve_ocr": true,
+  "duree_s": 0.25,
+  "chemin": "$CORPUS/420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/theme_winxp.png",
+  "ocr_extrait": "© Collège de Bois-de-Boulogne - 420-A61-BB - Exercice 1\n\n(Déploiement Flask)\n\nThème : Windows XP v\n\nÉTAPES DE L'EXERCICE (CAHIER 02)\nCO Préalable : Modèle RL Advertising\n\n© Manipulation 1 : Préparation du\nprojet Flask\n\nCO Manipulation 2 : Utilisation de\ntemplates\n\n[1 Manipulation 3 : Création de\nFor"
+ },
+ {
+  "id": "Q26",
+  "attendue": "macOS Cupertino",
+  "trouve_ocr": true,
+  "duree_s": 0.24,
+  "chemin": "$CORPUS/420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/screenshot_mobile.png",
+  "ocr_extrait": "© Collège de\nBois-de-\nBoulogne -\n420-A61-BB -\nExercice 1\n(Déploiement\nFlask)\n\nThème\n@ macOS Cupertino +\n\nÉTAPES DE L'EXERCICE (CAHIER 02)\n© Préalable : Modèle RL Advertising\n© Manipulation 1 : Préparation du projet Flask\n© Manipulation 2 : Utilisation de templates\n\n© Manipulation 3 : Création de For"
+ },
+ {
+  "id": "Q27",
+  "attendue": "0.188530",
+  "trouve_ocr": true,
+  "duree_s": 0.7,
+  "chemin": "$CORPUS/420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/screenshot_void.png",
+  "ocr_extrait": "fr Collège de Bois-de-Boulogne : 420-A61-BB Thème :\n- Exercice 1 (Déploiement Flask) EJAntigravity Void =v\n\nÉTAPES DE L'EXERCICE (CAHIER 02)\n\nM Préalable : Modèle RL Advertising Résolution guidée : Exercice 1\n(Déploiement Flask)\n\nM Manipulation 1 : Préparation du\nprojet Flask\nÉnoncé officiel (exerci"
+ },
+ {
+  "id": "Q28",
+  "attendue": "230.1",
+  "trouve_ocr": false,
+  "duree_s": 0.71,
+  "chemin": "$CORPUS/420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/screenshot_void.png",
+  "ocr_extrait": "fr Collège de Bois-de-Boulogne : 420-A61-BB Thème :\n- Exercice 1 (Déploiement Flask) EJAntigravity Void =v\n\nÉTAPES DE L'EXERCICE (CAHIER 02)\n\nM Préalable : Modèle RL Advertising Résolution guidée : Exercice 1\n(Déploiement Flask)\n\nM Manipulation 1 : Préparation du\nprojet Flask\nÉnoncé officiel (exerci"
+ }
+]

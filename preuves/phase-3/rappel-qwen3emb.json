@@ -1,0 +1,119 @@
+{
+ "n": 28,
+ "rappel_at_6": 0.8571,
+ "temps_total_s": 3.3384,
+ "detail": [
+  {
+   "id": "Q01",
+   "trouve": true
+  },
+  {
+   "id": "Q02",
+   "trouve": true
+  },
+  {
+   "id": "Q03",
+   "trouve": true
+  },
+  {
+   "id": "Q04",
+   "trouve": true
+  },
+  {
+   "id": "Q05",
+   "trouve": true
+  },
+  {
+   "id": "Q06",
+   "trouve": true
+  },
+  {
+   "id": "Q07",
+   "trouve": true
+  },
+  {
+   "id": "Q08",
+   "trouve": true
+  },
+  {
+   "id": "Q09",
+   "trouve": true
+  },
+  {
+   "id": "Q10",
+   "trouve": true
+  },
+  {
+   "id": "Q11",
+   "trouve": false
+  },
+  {
+   "id": "Q12",
+   "trouve": true
+  },
+  {
+   "id": "Q13",
+   "trouve": true
+  },
+  {
+   "id": "Q14",
+   "trouve": true
+  },
+  {
+   "id": "Q15",
+   "trouve": true
+  },
+  {
+   "id": "Q16",
+   "trouve": true
+  },
+  {
+   "id": "Q17",
+   "trouve": true
+  },
+  {
+   "id": "Q18",
+   "trouve": true
+  },
+  {
+   "id": "Q19",
+   "trouve": true
+  },
+  {
+   "id": "Q20",
+   "trouve": true
+  },
+  {
+   "id": "Q21",
+   "trouve": true
+  },
+  {
+   "id": "Q22",
+   "trouve": true
+  },
+  {
+   "id": "Q23",
+   "trouve": false
+  },
+  {
+   "id": "Q24",
+   "trouve": false
+  },
+  {
+   "id": "Q25",
+   "trouve": true
+  },
+  {
+   "id": "Q26",
+   "trouve": false
+  },
+  {
+   "id": "Q27",
+   "trouve": true
+  },
+  {
+   "id": "Q28",
+   "trouve": true
+  }
+ ]
+}

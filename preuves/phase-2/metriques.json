@@ -1,0 +1,4 @@
+{"couverture_100pct":{"valeur":"A62 4/4, A61 36/36, illisibles 0","PASS":true},
+ "idempotence_update2":{"valeur":"traites=0 sur les 2 collections","PASS":true},
+ "disconnect":{"valeur":"passages A=0, dossier A absent, B 137 inchange","PASS":true},
+ "ecart_cli":"search n'accepte pas --json (seul ask l'a); search-avant.json contient le texte brut de ./rag.sh search sans l'option"}

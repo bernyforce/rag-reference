@@ -1,0 +1,44 @@
+contrats/contrats.json
+rag/README.md
+rag/__init__.py
+rag/cli.py
+rag/client.py
+rag/config.py
+rag/contrats.py
+rag/decoupage.py
+rag/extraction.py
+rag/index.py
+rag/ingestion.py
+rag/interface.py
+rag/recherche.py
+rag/reponse.py
+rag/vision.py
+tests/faux_serveur.py
+tests/outils_tests.py
+tests/test_bascule_modeles.py
+tests/test_contrats.py
+tests/test_export_import.py
+tests/test_plug_and_play.py
+---
+       8 contrats/contrats.json
+      29 rag/README.md
+       1 rag/__init__.py
+     307 rag/cli.py
+      57 rag/client.py
+      72 rag/config.py
+      21 rag/contrats.py
+      38 rag/decoupage.py
+      98 rag/extraction.py
+      90 rag/index.py
+      57 rag/ingestion.py
+      46 rag/interface.py
+      57 rag/recherche.py
+      28 rag/reponse.py
+      60 rag/vision.py
+      55 tests/faux_serveur.py
+      56 tests/outils_tests.py
+      79 tests/test_bascule_modeles.py
+      90 tests/test_contrats.py
+      65 tests/test_export_import.py
+      78 tests/test_plug_and_play.py
+    1392 total

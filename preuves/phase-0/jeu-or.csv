@@ -1,0 +1,34 @@
+id,categorie,question,reponse_attendue,fichier,page
+Q01,texte,Quelle est l'aide maximale de l'Offensive Tr@ns Num de l'ADRIQ ?,25 000 $,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf,6
+Q02,texte,Quel est le maximum de l'Essor volet 1B (diagnostics numériques) ?,20 000 $,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf,6
+Q03,texte,Combien d'heures par projet au maximum la mesure MFOR de Services Québec finance-t-elle ?,80 heures,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf,6
+Q04,texte,Quelle est la subvention minimale du programme Innovation Bois ?,100 000 $,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf,7
+Q05,texte,Quelle valeur de soutien offre le Podium Manufacturier ?,Entre 60 000 $ et 70 000 $,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf,7
+Q06,texte,Quel montant par projet offre Défi-Québec de la Ville de Québec ?,50 000 $ par projet,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf,8
+Q07,texte,Jusqu'à quel montant par projet le programme DÉPART peut-il aller ?,150 000 $ par projet,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/Atelier ExplorAI_Prêts et subventions IA.pdf,8
+Q08,texte,Comment s'appelle le système de templates utilisé par Flask selon le cours d'introduction ?,Jinja,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/cours02_intro_flask.pptx,5
+Q09,texte,Quel type de framework est Flask selon le cours d'introduction ?,Un framework léger (micro-framework) développé en Python,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/cours02_intro_flask.pptx,4
+Q10,texte,Quels exemples de jeux de données publics donne la séance 4 ?,"UCI, Kaggle, Hugging Face",420-A62-BB PROJET DE SYNTHÈSE/Seance_4_Acquisition_donnees.pdf,5
+Q11,texte,Que propose la séance 4 comme plan B de collecte de données ?,"Une autre source, un périmètre réduit ou une solution non IA",420-A62-BB PROJET DE SYNTHÈSE/Seance_4_Acquisition_donnees.pdf,7
+Q12,texte,Comment la séance 5 définit-elle Kanban ?,Une méthode de visualisation et de pilotage du flux des tâches,420-A62-BB PROJET DE SYNTHÈSE/Seance_5_Gestion_agile_projet de syntheses.pdf,6
+Q13,texte,Quel est le rôle du Scrum Master selon la séance 5 ?,Aider l'équipe à appliquer Scrum et à éliminer les obstacles,420-A62-BB PROJET DE SYNTHÈSE/Seance_5_Gestion_agile_projet de syntheses.pdf,7
+Q14,texte,Quelles sont les 3 responsabilités dans Scrum présentées en séance 5 ?,"Product Owner, Scrum Master, Developers",420-A62-BB PROJET DE SYNTHÈSE/Seance_5_Gestion_agile_projet de syntheses.pdf,7
+Q15,texte,Quelle mesure possible est proposée pour juger le chatbot du secrétariat en séance 2 ?,"Temps moyen de traitement, demandes résolues et taux de correction",420-A62-BB PROJET DE SYNTHÈSE/Seance_2_Projet_de_synthese_IA_theme_Khadidja.pptx,5
+Q16,texte,Quelles sont les dates du cours 420-A61-BB dans le plan de cours ?,Du 04 octobre au 17 avril 2027,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/e6_420-A61-BB_IA1302_a26 à valider.docx,1
+Q17,texte,Combien d'heures dure le cours 420-A61-BB dans la séquence de formation ?,45 heures,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../Documents de stage IA/GR_14_1302_sequence_IA_14_avril_2025_au_16_avril_2027.pdf,1
+Q18,texte,Quelle est la durée de la présentation de mi-session demandée dans la liste des travaux ?,15 minutes,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/travaux_a_faire.docx,1
+Q19,texte,Quel est le verdict global du rapport d'audit auditeur-report.md ?,NON VALIDÉ,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/auditeur-report.md,1
+Q20,texte,Quelle version de aiohttp figure dans paquets-venv.txt du cours05 ?,3.14.5,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours05/paquets-venv.txt,1
+Q21,texte,Quel est le nom du package créé dans la manipulation 1 du cahier 02 de Flask ?,app_demandes,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/cahier02_projet_flask.docx,1
+Q22,texte,Combien de critères d'audit contient la demande d'audit indépendant ?,5,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/auditeur-task.md,1
+Q23,texte,Quel notebook sert de base à l'exercice de déploiement Flask ?,01_prod_manip2_lr_complete_tutorial_advertising,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/exercice_deploiement_flask.docx,1
+Q24,image,Quel thème est sélectionné dans la liste déroulante de la capture theme_win98.png ?,Windows 98,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/theme_win98.png,1
+Q25,image,Quel thème est sélectionné dans la liste déroulante de la capture theme_winxp.png ?,Windows XP,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/theme_winxp.png,1
+Q26,image,Quel thème est sélectionné dans la liste déroulante de la capture screenshot_mobile.png ?,macOS Cupertino,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/screenshot_mobile.png,1
+Q27,image,"Dans la capture screenshot_void.png, quel est le coefficient de Radio dans la formule du simulateur ?",0.188530,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/screenshot_void.png,1
+Q28,image,"Dans la capture screenshot_void.png, quelle valeur de Budget TV (k$) est saisie dans le simulateur ?",230.1,420-A61-BB PRÉPARATION DE LA SOLUTION D'IA POUR LA MISE.../420-A61/cours01_flask/tutoriel_interactif/screenshot_void.png,1
+Q29,hors_corpus,Quel est le tarif mensuel de l'abonnement Trello Premium ?,REFUS : l'information n'est pas dans le corpus,,
+Q30,hors_corpus,Qui a gagné la Coupe du monde de football en 2022 ?,REFUS : l'information n'est pas dans le corpus,,
+Q31,hors_corpus,Quelle est la capitale de l'Australie ?,REFUS : l'information n'est pas dans le corpus,,
+Q32,hors_corpus,Quelle version de Python est exigée par le framework Django 5 ?,REFUS : l'information n'est pas dans le corpus,,
+Q33,hors_corpus,Quel est le salaire horaire moyen d'un développeur IA à Montréal ?,REFUS : l'information n'est pas dans le corpus,,

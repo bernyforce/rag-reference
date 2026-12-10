@@ -1,0 +1,408 @@
+{
+ "seuil": 4.5,
+ "methode": "WCAG 2.x, couleurs lues par getComputedStyle (lien et premier fond opaque ancêtre)",
+ "mesures": [
+  {
+   "page": "cockpit",
+   "theme": "win98",
+   "couleur_lien": [
+    255,
+    255,
+    255
+   ],
+   "fond": [
+    0,
+    128,
+    128
+   ],
+   "rapport": 4.77,
+   "PASS": true
+  },
+  {
+   "page": "cockpit",
+   "theme": "winxp",
+   "couleur_lien": [
+    255,
+    255,
+    255
+   ],
+   "fond": [
+    58,
+    110,
+    165
+   ],
+   "rapport": 5.31,
+   "PASS": true
+  },
+  {
+   "page": "cockpit",
+   "theme": "macos",
+   "couleur_lien": [
+    0,
+    88,
+    184
+   ],
+   "fond": [
+    245,
+    245,
+    247
+   ],
+   "rapport": 6.25,
+   "PASS": true
+  },
+  {
+   "page": "cockpit",
+   "theme": "linuxmint",
+   "couleur_lien": [
+    29,
+    92,
+    29
+   ],
+   "fond": [
+    232,
+    232,
+    232
+   ],
+   "rapport": 6.59,
+   "PASS": true
+  },
+  {
+   "page": "cockpit",
+   "theme": "void",
+   "couleur_lien": [
+    121,
+    184,
+    255
+   ],
+   "fond": [
+    13,
+    17,
+    23
+   ],
+   "rapport": 9.11,
+   "PASS": true
+  },
+  {
+   "page": "docs-index.html",
+   "theme": "win98",
+   "couleur_lien": [
+    255,
+    255,
+    255
+   ],
+   "fond": [
+    0,
+    128,
+    128
+   ],
+   "rapport": 4.77,
+   "PASS": true
+  },
+  {
+   "page": "docs-index.html",
+   "theme": "winxp",
+   "couleur_lien": [
+    255,
+    255,
+    255
+   ],
+   "fond": [
+    58,
+    110,
+    165
+   ],
+   "rapport": 5.31,
+   "PASS": true
+  },
+  {
+   "page": "docs-index.html",
+   "theme": "macos",
+   "couleur_lien": [
+    0,
+    88,
+    184
+   ],
+   "fond": [
+    245,
+    245,
+    247
+   ],
+   "rapport": 6.25,
+   "PASS": true
+  },
+  {
+   "page": "docs-index.html",
+   "theme": "linuxmint",
+   "couleur_lien": [
+    29,
+    92,
+    29
+   ],
+   "fond": [
+    232,
+    232,
+    232
+   ],
+   "rapport": 6.59,
+   "PASS": true
+  },
+  {
+   "page": "docs-index.html",
+   "theme": "void",
+   "couleur_lien": [
+    121,
+    184,
+    255
+   ],
+   "fond": [
+    13,
+    17,
+    23
+   ],
+   "rapport": 9.11,
+   "PASS": true
+  },
+  {
+   "page": "docs-rapport-final.html",
+   "theme": "win98",
+   "couleur_lien": [
+    255,
+    255,
+    255
+   ],
+   "fond": [
+    0,
+    128,
+    128
+   ],
+   "rapport": 4.77,
+   "PASS": true
+  },
+  {
+   "page": "docs-rapport-final.html",
+   "theme": "winxp",
+   "couleur_lien": [
+    255,
+    255,
+    255
+   ],
+   "fond": [
+    58,
+    110,
+    165
+   ],
+   "rapport": 5.31,
+   "PASS": true
+  },
+  {
+   "page": "docs-rapport-final.html",
+   "theme": "macos",
+   "couleur_lien": [
+    0,
+    88,
+    184
+   ],
+   "fond": [
+    245,
+    245,
+    247
+   ],
+   "rapport": 6.25,
+   "PASS": true
+  },
+  {
+   "page": "docs-rapport-final.html",
+   "theme": "linuxmint",
+   "couleur_lien": [
+    29,
+    92,
+    29
+   ],
+   "fond": [
+    232,
+    232,
+    232
+   ],
+   "rapport": 6.59,
+   "PASS": true
+  },
+  {
+   "page": "docs-rapport-final.html",
+   "theme": "void",
+   "couleur_lien": [
+    121,
+    184,
+    255
+   ],
+   "fond": [
+    13,
+    17,
+    23
+   ],
+   "rapport": 9.11,
+   "PASS": true
+  },
+  {
+   "page": "docs-modules/cockpit.html",
+   "theme": "win98",
+   "couleur_lien": [
+    255,
+    255,
+    255
+   ],
+   "fond": [
+    0,
+    128,
+    128
+   ],
+   "rapport": 4.77,
+   "PASS": true
+  },
+  {
+   "page": "docs-modules/cockpit.html",
+   "theme": "winxp",
+   "couleur_lien": [
+    255,
+    255,
+    255
+   ],
+   "fond": [
+    58,
+    110,
+    165
+   ],
+   "rapport": 5.31,
+   "PASS": true
+  },
+  {
+   "page": "docs-modules/cockpit.html",
+   "theme": "macos",
+   "couleur_lien": [
+    0,
+    88,
+    184
+   ],
+   "fond": [
+    245,
+    245,
+    247
+   ],
+   "rapport": 6.25,
+   "PASS": true
+  },
+  {
+   "page": "docs-modules/cockpit.html",
+   "theme": "linuxmint",
+   "couleur_lien": [
+    29,
+    92,
+    29
+   ],
+   "fond": [
+    232,
+    232,
+    232
+   ],
+   "rapport": 6.59,
+   "PASS": true
+  },
+  {
+   "page": "docs-modules/cockpit.html",
+   "theme": "void",
+   "couleur_lien": [
+    121,
+    184,
+    255
+   ],
+   "fond": [
+    13,
+    17,
+    23
+   ],
+   "rapport": 9.11,
+   "PASS": true
+  },
+  {
+   "page": "docs-phases/phase-5.html",
+   "theme": "win98",
+   "couleur_lien": [
+    255,
+    255,
+    255
+   ],
+   "fond": [
+    0,
+    128,
+    128
+   ],
+   "rapport": 4.77,
+   "PASS": true
+  },
+  {
+   "page": "docs-phases/phase-5.html",
+   "theme": "winxp",
+   "couleur_lien": [
+    255,
+    255,
+    255
+   ],
+   "fond": [
+    58,
+    110,
+    165
+   ],
+   "rapport": 5.31,
+   "PASS": true
+  },
+  {
+   "page": "docs-phases/phase-5.html",
+   "theme": "macos",
+   "couleur_lien": [
+    0,
+    88,
+    184
+   ],
+   "fond": [
+    245,
+    245,
+    247
+   ],
+   "rapport": 6.25,
+   "PASS": true
+  },
+  {
+   "page": "docs-phases/phase-5.html",
+   "theme": "linuxmint",
+   "couleur_lien": [
+    29,
+    92,
+    29
+   ],
+   "fond": [
+    232,
+    232,
+    232
+   ],
+   "rapport": 6.59,
+   "PASS": true
+  },
+  {
+   "page": "docs-phases/phase-5.html",
+   "theme": "void",
+   "couleur_lien": [
+    121,
+    184,
+    255
+   ],
+   "fond": [
+    13,
+    17,
+    23
+   ],
+   "rapport": 9.11,
+   "PASS": true
+  }
+ ],
+ "minimum": 4.77,
+ "PASS": true
+}

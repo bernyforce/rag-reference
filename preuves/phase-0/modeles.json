@@ -1,0 +1,473 @@
+{
+ "llama_server_8000": {
+  "data": [
+   {
+    "id": "LFM3-1.7B-Q4_K_M",
+    "aliases": [],
+    "tags": [],
+    "object": "model",
+    "owned_by": "llamacpp",
+    "created": 1796882708,
+    "status": {
+     "value": "unloaded",
+     "args": [
+      "/Users/bf/ai-stack/llama-qwen4/src/build/bin/llama-server",
+      "--host",
+      "127.0.0.1",
+      "--jinja",
+      "--log-colors",
+      "off",
+      "--port",
+      "0",
+      "--sleep-idle-seconds",
+      "600",
+      "--alias",
+      "LFM3-1.7B-Q4_K_M",
+      "--ctx-size",
+      "32768",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--flash-attn",
+      "on",
+      "--model",
+      "/Users/bf/ai-stack/models/lfm3/LFM3-1.7B-Q4_K_M.gguf",
+      "--n-gpu-layers",
+      "99"
+     ],
+     "preset": "[LFM3-1.7B-Q4_K_M]\njinja = true\nlog-colors = off\nsleep-idle-seconds = 600\nctx-size = 32768\ncache-type-k = q8_0\ncache-type-v = q8_0\nflash-attn = on\nmodel = /Users/bf/ai-stack/models/lfm3/LFM3-1.7B-Q4_K_M.gguf\nn-gpu-layers = 99\nload-on-startup = false\n\n"
+    },
+    "architecture": {
+     "input_modalities": [
+      "text"
+     ],
+     "output_modalities": [
+      "text"
+     ]
+    },
+    "source": "preset",
+    "can_remove": false,
+    "context_length": 262144
+   },
+   {
+    "id": "Qwen3.8-27B-UD-Q4_K_M",
+    "aliases": [],
+    "tags": [],
+    "object": "model",
+    "owned_by": "llamacpp",
+    "created": 1796882708,
+    "status": {
+     "value": "unloaded",
+     "args": [
+      "/Users/bf/ai-stack/llama-qwen4/src/build/bin/llama-server",
+      "--host",
+      "127.0.0.1",
+      "--jinja",
+      "--log-colors",
+      "off",
+      "--min-p",
+      "0.0",
+      "--port",
+      "58400",
+      "--presence-penalty",
+      "0.0",
+      "--repeat-penalty",
+      "1.0",
+      "--sleep-idle-seconds",
+      "600",
+      "--temperature",
+      "1.0",
+      "--top-k",
+      "20",
+      "--top-p",
+      "0.95",
+      "--alias",
+      "Qwen3.8-27B-UD-Q4_K_M",
+      "--ctx-size",
+      "65536",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--flash-attn",
+      "on",
+      "--model",
+      "/Users/bf/.cache/huggingface/hub/models--unsloth--Qwen3.8-27B-GGUF/snapshots/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/Qwen3.8-27B-UD-Q4_K_M.gguf",
+      "--mmproj",
+      "/Users/bf/.cache/huggingface/hub/models--unsloth--Qwen3.8-27B-GGUF/snapshots/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/mmproj-BF16.gguf",
+      "--n-gpu-layers",
+      "99",
+      "--parallel",
+      "1",
+      "--reasoning",
+      "on"
+     ],
+     "preset": "[Qwen3.8-27B-UD-Q4_K_M]\njinja = true\nlog-colors = off\nmin-p = 0.0\npresence-penalty = 0.0\nrepeat-penalty = 1.0\nsleep-idle-seconds = 600\ntemperature = 1.0\ntop-k = 20\ntop-p = 0.95\nctx-size = 65536\ncache-type-k = q8_0\ncache-type-v = q8_0\nflash-attn = on\nmodel = /Users/bf/.cache/huggingface/hub/models--unsloth--Qwen3.8-27B-GGUF/snapshots/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/Qwen3.8-27B-UD-Q4_K_M.gguf\nmmproj = /Users/bf/.cache/huggingface/hub/models--unsloth--Qwen3.8-27B-GGUF/snapshots/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/mmproj-BF16.gguf\nn-gpu-layers = 99\nparallel = 1\nreasoning = on\nload-on-startup = false\n\n"
+    },
+    "architecture": {
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "output_modalities": [
+      "text"
+     ]
+    },
+    "source": "preset",
+    "can_remove": false,
+    "context_length": 262144
+   },
+   {
+    "id": "Qwen3.8-4B-Distill-Q4_K_M",
+    "aliases": [],
+    "tags": [],
+    "object": "model",
+    "owned_by": "llamacpp",
+    "created": 1796882708,
+    "status": {
+     "value": "unloaded",
+     "args": [
+      "/Users/bf/ai-stack/llama-qwen4/src/build/bin/llama-server",
+      "--chat-template-kwargs",
+      "{\"enable_thinking\":false}",
+      "--host",
+      "127.0.0.1",
+      "--jinja",
+      "--log-colors",
+      "off",
+      "--port",
+      "57223",
+      "--sleep-idle-seconds",
+      "600",
+      "--alias",
+      "Qwen3.8-4B-Distill-Q4_K_M",
+      "--ctx-size",
+      "32768",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--flash-attn",
+      "on",
+      "--model",
+      "/Users/bf/ai-stack/models/chat-distill/Qwen3.8-4B-Q4_K_M.gguf",
+      "--n-gpu-layers",
+      "99"
+     ],
+     "preset": "[Qwen3.8-4B-Distill-Q4_K_M]\nchat-template-kwargs = {\"enable_thinking\":false}\njinja = true\nlog-colors = off\nsleep-idle-seconds = 600\nctx-size = 32768\ncache-type-k = q8_0\ncache-type-v = q8_0\nflash-attn = on\nmodel = /Users/bf/ai-stack/models/chat-distill/Qwen3.8-4B-Q4_K_M.gguf\nn-gpu-layers = 99\nload-on-startup = false\n\n"
+    },
+    "architecture": {
+     "input_modalities": [
+      "text"
+     ],
+     "output_modalities": [
+      "text"
+     ]
+    },
+    "source": "preset",
+    "can_remove": false,
+    "context_length": 262144
+   },
+   {
+    "id": "Qwen4-35B-A3B-UD-Q4_K_M",
+    "aliases": [],
+    "tags": [],
+    "object": "model",
+    "owned_by": "llamacpp",
+    "created": 1796882708,
+    "status": {
+     "value": "loaded",
+     "args": [
+      "/Users/bf/ai-stack/llama-qwen4/src/build/bin/llama-server",
+      "--host",
+      "127.0.0.1",
+      "--jinja",
+      "--log-colors",
+      "off",
+      "--min-p",
+      "0.0",
+      "--port",
+      "58055",
+      "--presence-penalty",
+      "0.0",
+      "--repeat-penalty",
+      "1.0",
+      "--sleep-idle-seconds",
+      "600",
+      "--temperature",
+      "1.0",
+      "--top-k",
+      "20",
+      "--top-p",
+      "0.95",
+      "--alias",
+      "Qwen4-35B-A3B-UD-Q4_K_M",
+      "--ctx-size",
+      "65536",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--flash-attn",
+      "on",
+      "--model",
+      "/Users/bf/.cache/huggingface/hub/models--unsloth--Qwen4-35B-A3B-GGUF/snapshots/85a51187d937d87d799be9a10fa30732ee31432c/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+      "--mmproj",
+      "/Users/bf/.cache/huggingface/hub/models--unsloth--Qwen4-35B-A3B-GGUF/snapshots/85a51187d937d87d799be9a10fa30732ee31432c/mmproj-BF16.gguf",
+      "--n-gpu-layers",
+      "99",
+      "--parallel",
+      "1",
+      "--reasoning",
+      "on"
+     ],
+     "preset": "[Qwen4-35B-A3B-UD-Q4_K_M]\njinja = true\nlog-colors = off\nmin-p = 0.0\npresence-penalty = 0.0\nrepeat-penalty = 1.0\nsleep-idle-seconds = 600\ntemperature = 1.0\ntop-k = 20\ntop-p = 0.95\nctx-size = 65536\ncache-type-k = q8_0\ncache-type-v = q8_0\nflash-attn = on\nmodel = /Users/bf/.cache/huggingface/hub/models--unsloth--Qwen4-35B-A3B-GGUF/snapshots/85a51187d937d87d799be9a10fa30732ee31432c/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf\nmmproj = /Users/bf/.cache/huggingface/hub/models--unsloth--Qwen4-35B-A3B-GGUF/snapshots/85a51187d937d87d799be9a10fa30732ee31432c/mmproj-BF16.gguf\nn-gpu-layers = 99\nparallel = 1\nreasoning = on\nload-on-startup = false\n\n"
+    },
+    "architecture": {
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "output_modalities": [
+      "text"
+     ]
+    },
+    "source": "preset",
+    "can_remove": false,
+    "context_length": 1048576,
+    "meta": {
+     "vocab_type": 2,
+     "n_vocab": 248320,
+     "n_ctx": 65536,
+     "n_ctx_train": 1048576,
+     "n_embd": 2048,
+     "n_params": 56376690560,
+     "size": 35173580288,
+     "ftype": "Q4_K - Medium"
+    }
+   },
+   {
+    "id": "gemma-4-26B-A4B-heretic-Q4_K_M",
+    "aliases": [],
+    "tags": [],
+    "object": "model",
+    "owned_by": "llamacpp",
+    "created": 1796882708,
+    "status": {
+     "value": "loaded",
+     "args": [
+      "/Users/bf/ai-stack/llama-qwen4/src/build/bin/llama-server",
+      "--host",
+      "127.0.0.1",
+      "--jinja",
+      "--log-colors",
+      "off",
+      "--port",
+      "57261",
+      "--sleep-idle-seconds",
+      "600",
+      "--temperature",
+      "1.0",
+      "--top-k",
+      "64",
+      "--top-p",
+      "0.95",
+      "--alias",
+      "gemma-4-26B-A4B-heretic-Q4_K_M",
+      "--ctx-size",
+      "32768",
+      "--cache-type-k",
+      "q8_0",
+      "--cache-type-v",
+      "q8_0",
+      "--flash-attn",
+      "on",
+      "--model",
+      "/Users/bf/ai-stack/models/gemma4-heretic/gemma-4-26B-A4B-it-uncensored-heretic-Q4_K_M.gguf",
+      "--n-gpu-layers",
+      "99",
+      "--parallel",
+      "1"
+     ],
+     "preset": "[gemma-4-26B-A4B-heretic-Q4_K_M]\njinja = true\nlog-colors = off\nsleep-idle-seconds = 600\ntemperature = 1.0\ntop-k = 64\ntop-p = 0.95\nctx-size = 32768\ncache-type-k = q8_0\ncache-type-v = q8_0\nflash-attn = on\nmodel = /Users/bf/ai-stack/models/gemma4-heretic/gemma-4-26B-A4B-it-uncensored-heretic-Q4_K_M.gguf\nn-gpu-layers = 99\nparallel = 1\nload-on-startup = false\n\n"
+    },
+    "architecture": {
+     "input_modalities": [
+      "text"
+     ],
+     "output_modalities": [
+      "text"
+     ]
+    },
+    "source": "preset",
+    "can_remove": false,
+    "context_length": 262144,
+    "meta": {
+     "vocab_type": 2,
+     "n_vocab": 262144,
+     "n_ctx": 32768,
+     "n_ctx_train": 262144,
+     "n_embd": 2816,
+     "n_params": 25233142046,
+     "size": 16780192888,
+     "ftype": "Q4_K - Medium"
+    }
+   },
+   {
+    "id": "handy-computer/SenseVoiceSmall-gguf:Q8_0",
+    "aliases": [],
+    "tags": [],
+    "object": "model",
+    "owned_by": "llamacpp",
+    "created": 1796882708,
+    "status": {
+     "value": "unloaded",
+     "args": [
+      "/Users/bf/ai-stack/llama-qwen4/src/build/bin/llama-server",
+      "--host",
+      "127.0.0.1",
+      "--log-colors",
+      "off",
+      "--port",
+      "0",
+      "--sleep-idle-seconds",
+      "600",
+      "--alias",
+      "handy-computer/SenseVoiceSmall-gguf:Q8_0",
+      "--hf-repo",
+      "handy-computer/SenseVoiceSmall-gguf:Q8_0"
+     ],
+     "preset": "[handy-computer/SenseVoiceSmall-gguf:Q8_0]\nlog-colors = off\nsleep-idle-seconds = 600\nhf-repo = handy-computer/SenseVoiceSmall-gguf:Q8_0\n\n"
+    },
+    "architecture": {
+     "input_modalities": [
+      "text"
+     ],
+     "output_modalities": [
+      "text"
+     ]
+    },
+    "source": "cache",
+    "can_remove": true,
+    "sidecars": []
+   },
+   {
+    "id": "handy-computer/canary-180m-flash-gguf:Q8_0",
+    "aliases": [],
+    "tags": [],
+    "object": "model",
+    "owned_by": "llamacpp",
+    "created": 1796882708,
+    "status": {
+     "value": "unloaded",
+     "args": [
+      "/Users/bf/ai-stack/llama-qwen4/src/build/bin/llama-server",
+      "--host",
+      "127.0.0.1",
+      "--log-colors",
+      "off",
+      "--port",
+      "0",
+      "--sleep-idle-seconds",
+      "600",
+      "--alias",
+      "handy-computer/canary-180m-flash-gguf:Q8_0",
+      "--hf-repo",
+      "handy-computer/canary-180m-flash-gguf:Q8_0"
+     ],
+     "preset": "[handy-computer/canary-180m-flash-gguf:Q8_0]\nlog-colors = off\nsleep-idle-seconds = 600\nhf-repo = handy-computer/canary-180m-flash-gguf:Q8_0\n\n"
+    },
+    "architecture": {
+     "input_modalities": [
+      "text"
+     ],
+     "output_modalities": [
+      "text"
+     ]
+    },
+    "source": "cache",
+    "can_remove": true,
+    "sidecars": []
+   },
+   {
+    "id": "unsloth/Qwen4-35B-A3B-GGUF:Q4_K_M",
+    "aliases": [],
+    "tags": [],
+    "object": "model",
+    "owned_by": "llamacpp",
+    "created": 1796882708,
+    "status": {
+     "value": "unloaded",
+     "args": [
+      "/Users/bf/ai-stack/llama-qwen4/src/build/bin/llama-server",
+      "--host",
+      "127.0.0.1",
+      "--log-colors",
+      "off",
+      "--port",
+      "0",
+      "--sleep-idle-seconds",
+      "600",
+      "--alias",
+      "unsloth/Qwen4-35B-A3B-GGUF:Q4_K_M",
+      "--hf-repo",
+      "unsloth/Qwen4-35B-A3B-GGUF:Q4_K_M"
+     ],
+     "preset": "[unsloth/Qwen4-35B-A3B-GGUF:Q4_K_M]\nlog-colors = off\nsleep-idle-seconds = 600\nhf-repo = unsloth/Qwen4-35B-A3B-GGUF:Q4_K_M\n\n"
+    },
+    "architecture": {
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "output_modalities": [
+      "text"
+     ]
+    },
+    "source": "cache",
+    "can_remove": true,
+    "context_length": 1048576,
+    "sidecars": [
+     "mmproj"
+    ]
+   }
+  ],
+  "object": "list"
+ },
+ "ollama_tags_11434": {
+  "models": [
+   {
+    "name": "bge-m3:latest",
+    "model": "bge-m3:latest",
+    "modified_at": "2026-12-10T00:59:10.910594033-05:00",
+    "size": 1157672605,
+    "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "bert",
+     "families": [
+      "bert"
+     ],
+     "parameter_size": "566.70M",
+     "quantization_level": "F16",
+     "context_length": 8192,
+     "embedding_length": 1024,
+     "runner": "ggml"
+    },
+    "capabilities": [
+     "embedding"
+    ]
+   }
+  ]
+ },
+ "bge_m3_digest": [
+  {
+   "name": "bge-m3:latest",
+   "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+  }
+ ]
+}

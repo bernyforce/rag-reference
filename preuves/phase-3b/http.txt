@@ -1,0 +1,6 @@
+200 /
+200 /static/htmx.min.js
+200 /fragment/question
+200 /fragment/modeles
+200 /fragment/actif?date=2026-12-10T12:00:00
+200 /etat.json

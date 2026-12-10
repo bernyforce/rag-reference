@@ -1,0 +1,13 @@
+.venv/
+data/
+exports/
+__pycache__/
+*.pyc
+.DS_Store
+.agent-ledger.jsonl
+.backups/
+dossiers.yaml
+*.tar.gz
+*.db
+*.sqlite
+preuves/**/index-*/

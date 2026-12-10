@@ -1,0 +1,13 @@
+{
+ "bases_restantes": [
+  {
+   "db": "data/collections/420-A61-BB_PR_PARATION_DE_LA_SOLUTION_D_-50c3b5c2/index.db",
+   "passages": 137
+  }
+ ],
+ "passages_A": 0,
+ "dossier_A_existe": false,
+ "passages_B": 137,
+ "passages_B_avant": 137,
+ "PASS": true
+}

@@ -1,0 +1,1 @@
+{"version_contrat":"1","mission":"rag-reference","exigences":["E1","E2","E3","E4","E5","E6"],"seuils":{"fidelite":0.90,"citations":0.95,"refus":0.90,"connect_couverture":1.0,"disconnect_restants":0,"update_sans_changement":0}}

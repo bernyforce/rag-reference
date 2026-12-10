@@ -1,0 +1,25 @@
+{
+ "ollama": [
+  {
+   "nom": "bge-m3:latest",
+   "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+  },
+  {
+   "nom": "qwen2.5vl-3b-cpu:latest",
+   "digest": "f01ab9917bde21d4cadd1c318575c8a82e4ad83bd026cdbb456e5888fc0264d8"
+  }
+ ],
+ "gguf": [
+  {
+   "nom": "Qwen4-35B-A3B-UD-Q4_K_M",
+   "fichier": "Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "sha256": "e726deb276e49404c7f4c9f9b095755f658504fc7a2debd81c23f50be45f7d76"
+  },
+  {
+   "nom": "Qwen4-35B-A3B-UD-Q4_K_M",
+   "fichier": "Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf",
+   "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+  }
+ ],
+ "source": "curl 127.0.0.1:11434/api/tags ; shasum -a 256 sur les fichiers GGUF utilis\u00e9s par le bloc reponse"
+}

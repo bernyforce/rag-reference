@@ -1,0 +1,19 @@
+{
+  "verifie_le": "2026-12-10T06:01:09.411519Z",
+  "controles": {
+    "PLAN_PRESENT": true,
+    "CHECKLIST_PRESENT": true,
+    "CONTRACT_FROZEN": true,
+    "DASHBOARD_BOUND_TO_SOURCE_OF_TRUTH": true,
+    "DASHBOARD_STARTED": true,
+    "ENDPOINT_REACHABLE": true,
+    "CLICKABLE_LINK_TESTED": true
+  },
+  "details": {
+    "_fragment_octets": 3493
+  },
+  "preconditions_ok": true,
+  "manquants": [],
+  "EXECUTION_ALLOWED": true,
+  "STOP_THE_LINE": false
+}

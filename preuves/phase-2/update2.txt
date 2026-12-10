@@ -1,0 +1,3 @@
+{"collection": "420-A62-BB_PROJET_DE_SYNTH_SE-3cc29f09", "pris_en_charge": 4, "traites": 0, "inchanges": 4, "retires": 0, "illisibles": 0, "passages": 111, "exclus": 0}
+{"collection": "420-A61-BB_PR_PARATION_DE_LA_SOLUTION_D_-50c3b5c2", "pris_en_charge": 36, "traites": 0, "inchanges": 36, "retires": 0, "illisibles": 0, "passages": 137, "exclus": 28241}
+rc=0
