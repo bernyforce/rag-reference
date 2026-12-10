@@ -36,4 +36,14 @@ document.addEventListener('DOMContentLoaded',function(){setTheme(document.docume
 <h2>Preuve</h2>
 <p>Dossier : <code>preuves/phase-7/</code></p>
 <h2>Verdict officiel</h2>
-<p>PARTIEL puis PASS en 7b ; mémoire avant incomplète (2 modèles). Source : <code>00-DIRECTION/phase-7-verdict.md et phase-7b-verdict.md</code>.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>
+<p>PARTIEL puis PASS en 7b ; mémoire avant incomplète (2 modèles). Source : <code>00-DIRECTION/phase-7-verdict.md et phase-7b-verdict.md</code>.</p>
+<h2>Code déterminant</h2>
+<p>Emplacement : <code>rejouer.sh:8-14</code></p>
+<pre><code># Phase 2 sur clone neuf : si l&#x27;index est absent, un update d&#x27;amorçage précède la mesure (traites=0 au second update).
+CIBLE=&quot;$(printf &#x27;%s\n&#x27; &quot;$@&quot; | grep -v &#x27;^--&#x27; | head -n 1)&quot;
+if { [ -z &quot;$CIBLE&quot; ] || [ &quot;$CIBLE&quot; = &quot;tout&quot; ] || [ &quot;$CIBLE&quot; = &quot;2&quot; ]; } &amp;&amp; { [ -f &quot;$DIR/dossiers.yaml&quot; ] || [ -n &quot;${RAG_DOSSIERS:-}&quot; ]; } \
+   &amp;&amp; [ -z &quot;$(ls -A &quot;$DIR/data/collections&quot; 2&gt;/dev/null)&quot; ]; then
+  echo &quot;index absent : update d&#x27;amorçage&quot; &gt;&amp;2
+  &quot;$DIR/rag.sh&quot; update &gt;/dev/null || echo &quot;amorçage en échec&quot; &gt;&amp;2
+fi</code></pre>
+<p>Explication : Sur un clone neuf, l'index n'existe pas. Le rejeu fait d'abord un update d'amorçage, puis mesure : le second update doit traiter 0 fichier.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>

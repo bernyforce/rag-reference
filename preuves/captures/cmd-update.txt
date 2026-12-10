@@ -1,0 +1,3 @@
+$ ./rag.sh update
+{"collection": "corpus-c28ab59b", "pris_en_charge": 5, "traites": 5, "inchanges": 0, "retires": 0, "illisibles": 0, "passages": 5, "exclus": 0}
+[code de sortie 0]

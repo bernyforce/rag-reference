@@ -15,3 +15,26 @@ Dossier : `preuves/phase-4b/`
 
 ## Verdict officiel
 T4 rejetée (rapport exécutant, `phase-4b-report.md`). Source : `00-DIRECTION/phase-4b-report.md`.
+
+<!-- code-determinant:debut -->
+## Code déterminant
+
+Emplacement : `rag/vision.py:45-55`
+
+```python
+    b = config.modeles().get("vision") or {}
+    if b.get("actif"):
+        try:
+            toujours = bool(reglages.get("vision_toujours", False))
+            avec_texte = toujours or len(texte) < reglages["vision_si_ocr_moins_de"]
+            t2, desc = _analyser(chemin_image, avec_texte)
+            if toujours:
+                ocr_texte, texte = texte, t2
+            elif avec_texte and t2:
+                texte = t2
+            modele = b["modele"]
+```
+
+Explication : Avec `vision_toujours`, le modèle de vision relit TOUTES les images, même quand tesseract a déjà du texte. Mesuré : moins bon (0,8214), donc rejeté.
+
+<!-- code-determinant:fin -->

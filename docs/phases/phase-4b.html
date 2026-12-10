@@ -33,4 +33,18 @@ document.addEventListener('DOMContentLoaded',function(){setTheme(document.docume
 <h2>Preuve</h2>
 <p>Dossier : <code>preuves/phase-4b/</code></p>
 <h2>Verdict officiel</h2>
-<p>T4 rejetée (rapport exécutant, <code>phase-4b-report.md</code>). Source : <code>00-DIRECTION/phase-4b-report.md</code>.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>
+<p>T4 rejetée (rapport exécutant, <code>phase-4b-report.md</code>). Source : <code>00-DIRECTION/phase-4b-report.md</code>.</p>
+<h2>Code déterminant</h2>
+<p>Emplacement : <code>rag/vision.py:45-55</code></p>
+<pre><code>    b = config.modeles().get(&quot;vision&quot;) or {}
+    if b.get(&quot;actif&quot;):
+        try:
+            toujours = bool(reglages.get(&quot;vision_toujours&quot;, False))
+            avec_texte = toujours or len(texte) &lt; reglages[&quot;vision_si_ocr_moins_de&quot;]
+            t2, desc = _analyser(chemin_image, avec_texte)
+            if toujours:
+                ocr_texte, texte = texte, t2
+            elif avec_texte and t2:
+                texte = t2
+            modele = b[&quot;modele&quot;]</code></pre>
+<p>Explication : Avec <code>vision_toujours</code>, le modèle de vision relit TOUTES les images, même quand tesseract a déjà du texte. Mesuré : moins bon (0,8214), donc rejeté.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>

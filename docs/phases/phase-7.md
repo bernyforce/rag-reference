@@ -16,3 +16,22 @@ Dossier : `preuves/phase-7/`
 
 ## Verdict officiel
 PARTIEL puis PASS en 7b ; mémoire avant incomplète (2 modèles). Source : `00-DIRECTION/phase-7-verdict.md et phase-7b-verdict.md`.
+
+<!-- code-determinant:debut -->
+## Code déterminant
+
+Emplacement : `rejouer.sh:8-14`
+
+```bash
+# Phase 2 sur clone neuf : si l'index est absent, un update d'amorçage précède la mesure (traites=0 au second update).
+CIBLE="$(printf '%s\n' "$@" | grep -v '^--' | head -n 1)"
+if { [ -z "$CIBLE" ] || [ "$CIBLE" = "tout" ] || [ "$CIBLE" = "2" ]; } && { [ -f "$DIR/dossiers.yaml" ] || [ -n "${RAG_DOSSIERS:-}" ]; } \
+   && [ -z "$(ls -A "$DIR/data/collections" 2>/dev/null)" ]; then
+  echo "index absent : update d'amorçage" >&2
+  "$DIR/rag.sh" update >/dev/null || echo "amorçage en échec" >&2
+fi
+```
+
+Explication : Sur un clone neuf, l'index n'existe pas. Le rejeu fait d'abord un update d'amorçage, puis mesure : le second update doit traiter 0 fichier.
+
+<!-- code-determinant:fin -->

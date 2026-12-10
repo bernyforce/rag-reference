@@ -102,6 +102,17 @@ Verdict : PASS (B1, B2, B3, B5) ; seuil citations non atteint (B4).
 - Citations sous 0,95 : Q11 et Q12 citent la bonne leçon à la mauvaise page.
 - Preuve : `preuves/bascule-gemma/metriques.md`, verdict `00-DIRECTION/bascule-gemma-verdict.md`.
 
+## Explicabilité (lot 8)
+Exigences ajoutées au cahier des charges (`00-DIRECTION/plan.md`) :
+
+- E1 Carte des fichiers avec rôle et importance : [carte des fichiers](carte-des-fichiers.md).
+- E2 Code déterminant par phase, avec chemin:ligne et explication : section « Code déterminant » de chaque page de phase.
+- E3 Capture réelle de chaque étape décisive : `preuves/captures/index.json` (cockpit, onglet Modèles, actif le, bascule, commandes).
+- E4 Carnet Colab rejouable, GPU par défaut, installation comme sur une machine cible : `notebooks/rag-reference.ipynb`, preuve `preuves/colab/`.
+- E5 README avec badge Colab : `README.md` à la racine.
+- E6 Vidéo vérifiée par Gemini 4 Néon : `preuves/video/verif-gemini.md`.
+- Présentation, une diapositive par phase avec capture : [présentation](presentation.md).
+
 ## Démo de 10 questions (phase 4)
 Réponses et sources de `preuves/phase-4/demo.md` (page, fichier, type de source). Vidéo : [rag-reference.mp4](video/sortie/rag-reference.mp4).
 

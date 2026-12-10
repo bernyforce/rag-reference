@@ -1,0 +1,108 @@
+== c02 (198 car.)
+dépôt : /private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/9f2c4d7b-1161-4191-a618-82fecb2e1504/scratchpad/nbt4/rag-reference | port réponse : 8031 | petit modèle : qwen2.5:1.5b
+== c03 (335 car.)
+modèles téléchargés : bge-m3, qwen2.5:1.5b
+== Environnement Python (.venv)
+
+== Outils système (tesseract, pdftoppm)
+== Modèle d'embeddings (Ollama)
+== Blocs de modeles.yaml
+  reponse: répond (gemma-4-26B-A4B-heretic-Q4_K_M)
+  embeddings: répond (bge-m3)
+  vision: répond (qwen2.5vl-3b-cpu)
+  reranker: répond (bge-reranker-v2-m3)
+PASS
+== c05 (417 car.)
+e:
+5-  fournisseur: local
+6-  base_url: http://127.0.0.1:8000/v1
+7-  modele: gemma-4-26B-A4B-heretic-Q4_K_M
+/private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/9f2c4d7b-1161-4191-a618-82fecb2e1504/scratchpad/nbt4/rag-reference/.backups/modeles.yaml.bak-20261210-080817-666774
+APRÈS :
+4:reponse:
+5-  fournisseur: local
+6-  base_url: http://127.0.0.1:8031/v1
+7-  modele: qwen2.5:1.5b
+== c07 (864 car.)
+est le montant de la cotisation annuelle ?,15 dollars par parcelle,guide-jardin.md,1
+D03,texte,Quel jour se prêtent les outils ?,le samedi de 10 heures à midi,pret-outils.md,1
+D04,image,Quand la serre ouvre-t-elle ?,le 15 avril,reglement-serre-scan.png,1
+D05,image,Quelle est la date de la corvée d'automne ?,18 octobre,calendrier-scan.pdf,1
+D06,hors_corpus,Quelle est la capitale de l'Australie ?,,,
+== c09 (99 car.)
+----------------------------------------------------------------------
+Ran 25 tests in 18.284s
+
+OK
+== c11 (1324 car.)
+: "bge-reranker-v2-m3",
+   "actif": false
+  }
+ },
+ "collections": [
+  {
+   "collection": "demo-corpus-4299587d",
+   "chemin": "/private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/9f2c4d7b-1161-4191-a618-82fecb2e1504/scratchpad/nbt4/rag-reference/demo-corpus",
+   "passages": 5,
+   "fichiers": 5,
+   "meta": {
+    "modele_embeddings": "bge-m3",
+    "dimension": "1024"
+   }
+  }
+ ]
+}
+== c13 (614 car.)
+587d"}, {"n": 3, "fichier": "calendrier-scan.pdf", "page": 1, "collection": "demo-corpus-4299587d"}, {"n": 4, "fichier": "reglement-serre-scan.png", "page": 1, "collection": "demo-corpus-4299587d"}, {"n": 5, "fichier": "pret-outils.md", "page": 1, "collection": "demo-corpus-4299587d"}]}
+
+hors corpus (refus attendu) :
+{"texte": "Non couvert par les documents indexés.", "refus": true, "sources": []}
+== c15 (187 car.)
+page du cockpit : HTTP 200
+<ul><li>reponse : qwen2.5:1.5b</li></ul>
+reponse qwen2.5:1.5b répond
+embeddings bge-m3 répond
+vision qwen2.5vl-3b-cpu répond
+reranker bge-reranker-v2-m3 répond
+== c17 (160 car.)
+{"n_questions": 6, "n_avec_source": 5, "fidelite": 1.0, "citations_exactes": 1.0, "refus": 1.0, "temps_moyen_s": 0.2075, "temps_total_s": 1.2452, "erreurs": 0}
+== c19 (1022 car.)
+ollection": "demo-corpus-4299587d"}, {"n": 2, "fichier": "reglement-serre-scan.png", "page": 1, "collection": "demo-corpus-4299587d"}, {"n": 3, "fichier": "guide-jardin.md", "page": 1, "collection": "demo-corpus-4299587d"}, {"n": 4, "fichier": "pret-outils.md", "page": 1, "collection": "demo-corpus-4299587d"}, {"n": 5, "fichier": "assemblee.docx", "page": 1, "collection": "demo-corpus-4299587d"}]}
+== c21 (780 car.)
+",
+   "modele": "qwen2.5vl-3b-cpu",
+   "actif": false
+  },
+  "reranker": {
+   "base_url": "http://127.0.0.1:8092/v1",
+   "modele": "bge-reranker-v2-m3",
+   "actif": false
+  }
+ },
+ "collections": [
+  {
+   "collection": "demo-corpus-4299587d",
+   "chemin": "/tmp/ailleurs/corpus",
+   "passages": 5,
+   "fichiers": 5,
+   "meta": {
+    "modele_embeddings": "bge-m3",
+    "dimension": "1024"
+   }
+  }
+ ]
+}
+== c23 (443 car.)
+liques
+## Scène 1 : Phase 0, le cadrage
+## Scène 2 : Phase 1, la construction
+## Scène 3 : Phase 2, brancher et débrancher un dossier
+## Scène 4 : Phase 3, choisir les modèles sur processeur seul
+## Scène 5 : Phase 3b, le cockpit
+## Scène 6 : Phase 4, la mesure sur le dossier Automne 2026
+## Scène 7 : Phase 5, rejouable et documenté
+## Scène 8 : Phase 7, le rejeu à froid
+## Scène 9 : L'effet final
+== c25 (207 car.)
+phase 1 : obtenu PASS, attendu PASS
+OK /private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/9f2c4d7b-1161-4191-a618-82fecb2e1504/scratchpad/nbt4/rag-reference/preuves/rejeu-2026-12-10.json

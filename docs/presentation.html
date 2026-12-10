@@ -1,0 +1,86 @@
+<!doctype html><html lang="fr" data-theme="macos"><head><meta charset="utf-8"><title>Présentation du RAG de référence</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+:root,[data-theme=macos]{--bg:#f5f5f7;--fg:#1d1d1f;--card:#fff;--ac:#0058b8;--bd:#d2d2d7;--f:-apple-system,sans-serif;--lk:#0058b8}
+[data-theme=win98]{--bg:#008080;--fg:#000;--card:#c0c0c0;--ac:#000080;--bd:#808080;--f:Tahoma,Arial,sans-serif;--lk:#ffffff}
+[data-theme=winxp]{--bg:#3a6ea5;--fg:#000;--card:#ece9d8;--ac:#0b58d0;--bd:#7a96df;--f:Tahoma,Verdana,sans-serif;--lk:#ffffff}
+[data-theme=linuxmint]{--bg:#e8e8e8;--fg:#2e3436;--card:#fafafa;--ac:#2f6b2f;--bd:#c4c4c4;--f:Ubuntu,sans-serif;--lk:#1d5c1d}
+[data-theme=void]{--bg:#0d1117;--fg:#e6edf3;--card:#161b22;--ac:#58a6ff;--bd:#30363d;--f:system-ui,sans-serif;--lk:#79b8ff}
+body{background:var(--bg);color:var(--fg);font-family:var(--f);margin:0;padding:1rem;line-height:1.55}
+a{color:var(--lk)}main{max-width:62rem;margin:auto}
+article{background:var(--card);border:1px solid var(--bd);padding:1rem 1.4rem;margin:.8rem 0;color:var(--fg)}
+article a{color:var(--ac)}
+pre{background:rgba(127,127,127,.15);padding:.6rem;overflow:auto}code{font-family:ui-monospace,Menlo,monospace}
+table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}td,th{border:1px solid var(--bd);padding:.3rem .5rem;text-align:left;vertical-align:top}
+.theme-selector{display:flex;gap:.4rem;flex-wrap:wrap}.theme-selector button{font:inherit;padding:.3rem .7rem;cursor:pointer}
+.theme-selector button.on{outline:2px solid var(--ac)}
+</style><script>(function(){var t='macos';try{t=localStorage.getItem('odtheme')||'macos'}catch(e){}
+document.documentElement.setAttribute('data-theme',t);
+window.setTheme=function(n){document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('odtheme',n)}catch(e){}
+document.querySelectorAll('.theme-selector button').forEach(function(b){b.classList.toggle('on',b.dataset.t===n)})};
+document.addEventListener('DOMContentLoaded',function(){setTheme(document.documentElement.getAttribute('data-theme'))});})();</script></head><body id="top"><main><div class="theme-selector"><button data-t="win98" onclick="setTheme('win98')">98</button><button data-t="winxp" onclick="setTheme('winxp')">XP</button><button data-t="macos" onclick="setTheme('macos')">Mac</button><button data-t="linuxmint" onclick="setTheme('linuxmint')">Mint</button><button data-t="void" onclick="setTheme('void')">Void</button></div><article><h1>Présentation du RAG de référence</h1>
+<p><a href="index.html">Index</a></p>
+<p>Une diapositive par phase, avec une capture réelle (<code>preuves/captures/</code>). Le carnet Colab rejoue chaque phase.</p>
+<h2>Ce qui rend le projet explicable</h2>
+<ul>
+<li>E1 Carte des fichiers avec rôle et importance : <a href="carte-des-fichiers.html">carte</a>.</li>
+</ul>
+<ul>
+<li>E2 Code déterminant par phase, avec chemin:ligne et explication.</li>
+</ul>
+<ul>
+<li>E3 Capture réelle de chaque étape décisive : <code>preuves/captures/index.json</code>.</li>
+</ul>
+<ul>
+<li>E4 Carnet Colab rejouable, GPU par défaut, installation comme sur une machine cible : <code>notebooks/rag-reference.ipynb</code>.</li>
+</ul>
+<ul>
+<li>E5 README avec badge Colab.</li>
+</ul>
+<ul>
+<li>E6 Vidéo vérifiée par Gemini 4 Néon : <code>preuves/video/verif-gemini.md</code>.</li>
+</ul>
+<h2>Diapositive phase 0 : Cadrage</h2>
+<p>Compter tout le corpus et fixer le jeu d'or avant de mesurer.</p>
+<p>Code déterminant : <code>outils/inventaire.py:12-29</code>. Détail : <a href="phases/phase-0.html">phase 0</a>.</p>
+<p><img src="../preuves/captures/phase-0.png" alt="Capture phase 0" style="max-width:100%;border:1px solid var(--bd)"></p>
+<h2>Diapositive phase 1 : Construction</h2>
+<p>Des modules simples, un seul client réseau, aucun secret.</p>
+<p>Code déterminant : <code>rag/client.py:18-40</code>. Détail : <a href="phases/phase-1.html">phase 1</a>.</p>
+<p><img src="../preuves/captures/phase-1.png" alt="Capture phase 1" style="max-width:100%;border:1px solid var(--bd)"></p>
+<h2>Diapositive phase 2 : Brancher et débrancher</h2>
+<p>connect, update, disconnect : un dossier, une collection.</p>
+<p>Code déterminant : <code>rag/cli.py:21-46</code>. Détail : <a href="phases/phase-2.html">phase 2</a>.</p>
+<p><img src="../preuves/captures/phase-2.png" alt="Capture phase 2" style="max-width:100%;border:1px solid var(--bd)"></p>
+<h2>Diapositive phase 3 : Choix des modèles en CPU seul</h2>
+<p>Recherche hybride RRF et refus sous le seuil.</p>
+<p>Code déterminant : <code>rag/recherche.py:45-51</code>. Détail : <a href="phases/phase-3.html">phase 3</a>.</p>
+<p><img src="../preuves/captures/phase-3.png" alt="Capture phase 3" style="max-width:100%;border:1px solid var(--bd)"></p>
+<h2>Diapositive phase 3b : Cockpit</h2>
+<p>Onglet Modèles : état, mémoire, bascule sauvegardée, requête « actif le ».</p>
+<p>Code déterminant : <code>rag/cockpit.py:175-188</code>. Détail : <a href="phases/phase-3b.html">phase 3b</a>.</p>
+<p><img src="../preuves/captures/phase-3b.png" alt="Capture phase 3b" style="max-width:100%;border:1px solid var(--bd)"></p>
+<h2>Diapositive phase 4 : Mesure</h2>
+<p>Fidélité 0,9643, citations 0,8929, refus 1,0 : verdict PARTIEL.</p>
+<p>Code déterminant : <code>outils/evaluer.py:40-44</code>. Détail : <a href="phases/phase-4.html">phase 4</a>.</p>
+<p><img src="../preuves/captures/phase-4.png" alt="Capture phase 4" style="max-width:100%;border:1px solid var(--bd)"></p>
+<h2>Diapositive phase 4b : Vision sur toutes les images</h2>
+<p>Essai mesuré moins bon (0,8214), donc rejeté.</p>
+<p>Code déterminant : <code>rag/vision.py:45-55</code>. Détail : <a href="phases/phase-4b.html">phase 4b</a>.</p>
+<p><img src="../preuves/captures/phase-4b.png" alt="Capture phase 4b" style="max-width:100%;border:1px solid var(--bd)"></p>
+<h2>Diapositive phase 5 : Rejouable et documenté</h2>
+<p>Export, import sûr, installation en une commande.</p>
+<p>Code déterminant : <code>rag/cli.py:235-245</code>. Détail : <a href="phases/phase-5.html">phase 5</a>.</p>
+<p><img src="../preuves/captures/phase-5.png" alt="Capture phase 5" style="max-width:100%;border:1px solid var(--bd)"></p>
+<h2>Diapositive phase 6 : Vidéo explicative</h2>
+<p>Une vidéo refaite depuis un seul script.</p>
+<p>Code déterminant : <code>docs/video/montage.py:20-26</code>. Détail : <a href="phases/phase-6.html">phase 6</a>.</p>
+<p><img src="../preuves/captures/phase-6.png" alt="Capture phase 6" style="max-width:100%;border:1px solid var(--bd)"></p>
+<h2>Diapositive phase 7 : Rejeu à froid</h2>
+<p>Un clone neuf retrouve les mêmes verdicts.</p>
+<p>Code déterminant : <code>rejouer.sh:8-14</code>. Détail : <a href="phases/phase-7.html">phase 7</a>.</p>
+<p><img src="../preuves/captures/phase-7.png" alt="Capture phase 7" style="max-width:100%;border:1px solid var(--bd)"></p>
+<h2>Diapositive : cockpit et changement de modèle</h2>
+<p><img src="../preuves/captures/modeles-onglet.png" alt="Onglet Modèles" style="max-width:100%;border:1px solid var(--bd)"></p>
+<p><img src="../preuves/captures/bascule.png" alt="Bascule" style="max-width:100%;border:1px solid var(--bd)"></p>
+<h2>Diapositive : carnet Colab</h2>
+<p>Le carnet bascule vers <code>qwen2.5:1.5b</code> en une ligne de <code>modeles.yaml</code>, puis rejoue chaque phase.</p>
+<p><img src="../preuves/captures/carnet-colab.png" alt="Carnet Colab" style="max-width:100%;border:1px solid var(--bd)"></p></article><p><a href="#top">Retour en haut</a></p></main></body></html>

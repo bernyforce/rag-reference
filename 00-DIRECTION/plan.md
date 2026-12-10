@@ -12,6 +12,15 @@ Version 1, 2026-12-10. Planificateur-vérificateur : Claude Opus 5.5. Exécutant
 - E7 Vidéo explicative 8 à 12 min, voix Bf_voice, sous-titres, chapitres.
 - Le corpus Aut. 2026 est en lecture seule. Index, exports et données personnelles restent hors git.
 
+## Exigences d'explicabilité (lot 8, mandat 00-DIRECTION/explicabilite-task.md)
+Ces E1 à E6 complètent les exigences ci-dessus ; elles portent sur l'explication du projet à un débutant.
+- E1 Carte des fichiers avec rôle et importance (docs/carte-des-fichiers.md et .html).
+- E2 Code déterminant par phase, avec chemin:ligne et explication (docs/phases/phase-N.md).
+- E3 Capture réelle de chaque étape décisive (preuves/captures/index.json).
+- E4 Carnet Colab rejouable, GPU par défaut, installation comme sur une machine cible (notebooks/rag-reference.ipynb).
+- E5 README avec badge Colab.
+- E6 Vidéo vérifiée par Gemini 4 Néon (preuves/video/verif-gemini.md).
+
 ## Phases (version 2, après consignes du 2026-12-10)
 | Phase | But | Métriques binaires | Preuve |
 |---|---|---|---|

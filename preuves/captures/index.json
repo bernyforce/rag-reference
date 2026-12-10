@@ -1,0 +1,160 @@
+{
+ "genere": "2026-12-10T08:03:08",
+ "elements_requis": [
+  "cockpit-question",
+  "modeles-onglet",
+  "actif-le",
+  "bascule",
+  "structure-fichiers",
+  "cmd-connect",
+  "cmd-update",
+  "cmd-ask",
+  "cmd-eval",
+  "cmd-disconnect",
+  "cmd-rejouer",
+  "phase-0",
+  "phase-1",
+  "phase-2",
+  "phase-3",
+  "phase-3b",
+  "phase-4",
+  "phase-4b",
+  "phase-5",
+  "phase-6",
+  "phase-7"
+ ],
+ "captures": [
+  {
+   "element": "structure-fichiers",
+   "fichier": "preuves/captures/structure-carte.png",
+   "quoi": "docs/carte-des-fichiers.html",
+   "luminance": 243.35
+  },
+  {
+   "element": "structure-fichiers",
+   "fichier": "preuves/captures/structure-arbre.png",
+   "quoi": "sortie réelle de : git ls-files | grep -v -e '^preuves/' -e '^data/' | cut -d/ -f1-2 | sort -u | head -n 40",
+   "luminance": 26.48
+  },
+  {
+   "element": "cmd-connect",
+   "fichier": "preuves/captures/cmd-connect.png",
+   "quoi": "sortie réelle de : ./rag.sh connect /private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/9f2c4d7b-1161-4191-a618-82fecb2e1504/scratchpad/demo/corpus",
+   "luminance": 18.71
+  },
+  {
+   "element": "cmd-update",
+   "fichier": "preuves/captures/cmd-update.png",
+   "quoi": "sortie réelle de : ./rag.sh update",
+   "luminance": 17.2
+  },
+  {
+   "element": "modeles-onglet",
+   "fichier": "preuves/captures/modeles-onglet.png",
+   "quoi": "onglet Modèles : modèle actif, état, mémoire, boutons charger/décharger",
+   "luminance": 247.02
+  },
+  {
+   "element": "bascule",
+   "fichier": "preuves/captures/bascule.png",
+   "quoi": "bascule du rôle reponse vers qwen2.5:1.5b depuis le cockpit",
+   "luminance": 247.11
+  },
+  {
+   "element": "actif-le",
+   "fichier": "preuves/captures/actif-le.png",
+   "quoi": "requête « actif le » : modèle actif par rôle à une date",
+   "luminance": 247.01
+  },
+  {
+   "element": "cockpit-question",
+   "fichier": "preuves/captures/cockpit-question.png",
+   "quoi": "onglet Question : réponse citée et sources (fichier, page)",
+   "luminance": 245.27
+  },
+  {
+   "element": "cmd-ask",
+   "fichier": "preuves/captures/cmd-ask.png",
+   "quoi": "sortie réelle de : ./rag.sh ask \"Quelle est la date de la corvée d'automne ?\" --json",
+   "luminance": 19.75
+  },
+  {
+   "element": "cmd-eval",
+   "fichier": "preuves/captures/cmd-eval.png",
+   "quoi": "sortie réelle de : .venv/bin/python outils/evaluer.py --jeu notebooks/demo-corpus/jeu-demo.csv --sortie /private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/9f2c4d7b-1161-4191-a618-82fecb2e1504/scratchpad/demo/eval",
+   "luminance": 18.85
+  },
+  {
+   "element": "cmd-disconnect",
+   "fichier": "preuves/captures/cmd-disconnect.png",
+   "quoi": "sortie réelle de : ./rag.sh disconnect /private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/9f2c4d7b-1161-4191-a618-82fecb2e1504/scratchpad/demo/corpus && ./rag.sh status",
+   "luminance": 21.65
+  },
+  {
+   "element": "cmd-rejouer",
+   "fichier": "preuves/captures/cmd-rejouer.png",
+   "quoi": "sortie réelle de : ./rejouer.sh 1 2>&1 | tail -n 12",
+   "luminance": 17.22
+  },
+  {
+   "element": "phase-0",
+   "fichier": "preuves/captures/phase-0.png",
+   "quoi": "docs/phases/phase-0.html, section Code déterminant",
+   "luminance": 244.42
+  },
+  {
+   "element": "phase-1",
+   "fichier": "preuves/captures/phase-1.png",
+   "quoi": "docs/phases/phase-1.html, section Code déterminant",
+   "luminance": 245.14
+  },
+  {
+   "element": "phase-2",
+   "fichier": "preuves/captures/phase-2.png",
+   "quoi": "docs/phases/phase-2.html, section Code déterminant",
+   "luminance": 244.79
+  },
+  {
+   "element": "phase-3",
+   "fichier": "preuves/captures/phase-3.png",
+   "quoi": "docs/phases/phase-3.html, section Code déterminant",
+   "luminance": 244.7
+  },
+  {
+   "element": "phase-3b",
+   "fichier": "preuves/captures/phase-3b.png",
+   "quoi": "docs/phases/phase-3b.html, section Code déterminant",
+   "luminance": 244.52
+  },
+  {
+   "element": "phase-4",
+   "fichier": "preuves/captures/phase-4.png",
+   "quoi": "docs/phases/phase-4.html, section Code déterminant",
+   "luminance": 244.97
+  },
+  {
+   "element": "phase-4b",
+   "fichier": "preuves/captures/phase-4b.png",
+   "quoi": "docs/phases/phase-4b.html, section Code déterminant",
+   "luminance": 243.93
+  },
+  {
+   "element": "phase-5",
+   "fichier": "preuves/captures/phase-5.png",
+   "quoi": "docs/phases/phase-5.html, section Code déterminant",
+   "luminance": 245.2
+  },
+  {
+   "element": "phase-6",
+   "fichier": "preuves/captures/phase-6.png",
+   "quoi": "docs/phases/phase-6.html, section Code déterminant",
+   "luminance": 244.89
+  },
+  {
+   "element": "phase-7",
+   "fichier": "preuves/captures/phase-7.png",
+   "quoi": "docs/phases/phase-7.html, section Code déterminant",
+   "luminance": 245.09
+  }
+ ]
+}

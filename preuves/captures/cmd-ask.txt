@@ -1,0 +1,3 @@
+$ ./rag.sh ask "Quelle est la date de la corvée d'automne ?" --json
+{"texte": "18 octobre.", "refus": false, "sources": [{"n": 1, "fichier": "calendrier-scan.pdf", "page": 1, "collection": "corpus-c28ab59b"}, {"n": 2, "fichier": "reglement-serre-scan.png", "page": 1, "collection": "corpus-c28ab59b"}, {"n": 3, "fichier": "guide-jardin.md", "page": 1, "collection": "corpus-c28ab59b"}, {"n": 4, "fichier": "pret-outils.md", "page": 1, "collection": "corpus-c28ab59b"}, {"n": 5, "fichier": "assemblee.docx", "page": 1, "collection": "corpus-c28ab59b"}]}
+[code de sortie 0]

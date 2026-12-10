@@ -239,7 +239,7 @@ def main():
     idx = ["# Documentation du RAG de référence", "", "Point d'entrée : [rapport final](rapport-final.md). Rejeu pas à pas : `REJOUER.md` à la racine.", "", "## Modules"]
     idx += [f"- [{n}](modules/{n}.md)" for n in [*MODULES, *EXISTANTS]]
     idx += ["", "## Phases"] + [f"- [Phase {p[0]} : {p[1]}](phases/phase-{p[0]}.md)" for p in PHASES]
-    idx += ["", "## Autres", "- [Décision sur le skill](decision-skill.md)", "- [Sources](sources.md)"]
+    idx += ["", "## Autres", "- [Carte des fichiers](carte-des-fichiers.md)", "- [Présentation par phase](presentation.md)", "- [Décision sur le skill](decision-skill.md)", "- [Sources](sources.md)"]
     ecrire(D / "index.md", "Documentation RAG", "\n".join(idx))
     rf = ["# Rapport final", "", "[Index](index.md)", "", "Chiffres recopiés des verdicts du vérificateur, sans arrondi. Phases 3 et 4 : PARTIEL (citations sous 0,95). Phase 7 : PARTIEL puis PASS en 7b, mémoire avant incomplète. Les autres phases sont PASS. Fichiers de verdict dans `00-DIRECTION/`.", ""]
     for p in PHASES:
@@ -250,6 +250,14 @@ def main():
            "- Essai unique top_k 12 (sources : Anthropic « Contextual Retrieval » 2024-09-19, Liu et al. arXiv:2307.03172) : fidélité 0,9286, citations 0,9286, refus 1,0, 4,77 s par question. Retenu.",
            "- Citations sous 0,95 : Q11 et Q12 citent la bonne leçon à la mauvaise page.",
            "- Preuve : `preuves/bascule-gemma/metriques.md`, verdict `00-DIRECTION/bascule-gemma-verdict.md`.", ""]
+    rf += ["## Explicabilité (lot 8)", "Exigences ajoutées au cahier des charges (`00-DIRECTION/plan.md`) :", "",
+           "- E1 Carte des fichiers avec rôle et importance : [carte des fichiers](carte-des-fichiers.md).",
+           "- E2 Code déterminant par phase, avec chemin:ligne et explication : section « Code déterminant » de chaque page de phase.",
+           "- E3 Capture réelle de chaque étape décisive : `preuves/captures/index.json` (cockpit, onglet Modèles, actif le, bascule, commandes).",
+           "- E4 Carnet Colab rejouable, GPU par défaut, installation comme sur une machine cible : `notebooks/rag-reference.ipynb`, preuve `preuves/colab/`.",
+           "- E5 README avec badge Colab : `README.md` à la racine.",
+           "- E6 Vidéo vérifiée par Gemini 4 Néon : `preuves/video/verif-gemini.md`.",
+           "- Présentation, une diapositive par phase avec capture : [présentation](presentation.md).", ""]
     rf += ["## Démo de 10 questions (phase 4)", "Réponses et sources de `preuves/phase-4/demo.md` (page, fichier, type de source). Vidéo : [rag-reference.mp4](video/sortie/rag-reference.mp4).", "", demo()]
     ecrire(D / "rapport-final.md", "Rapport final", "\n".join(rf))
     for nom in ("decision-skill", "sources"):  # fichiers existants : seule la version HTML est ajoutée

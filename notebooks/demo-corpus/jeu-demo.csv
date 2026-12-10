@@ -1,0 +1,7 @@
+id,categorie,question,reponse_attendue,fichier,page
+D01,texte,Combien de parcelles compte le jardin des Érables ?,24 parcelles,guide-jardin.md,1
+D02,texte,Quel est le montant de la cotisation annuelle ?,15 dollars par parcelle,guide-jardin.md,1
+D03,texte,Quel jour se prêtent les outils ?,le samedi de 10 heures à midi,pret-outils.md,1
+D04,image,Quand la serre ouvre-t-elle ?,le 15 avril,reglement-serre-scan.png,1
+D05,image,Quelle est la date de la corvée d'automne ?,18 octobre,calendrier-scan.pdf,1
+D06,hors_corpus,Quelle est la capitale de l'Australie ?,,,

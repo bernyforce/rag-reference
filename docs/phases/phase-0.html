@@ -33,4 +33,25 @@ document.addEventListener('DOMContentLoaded',function(){setTheme(document.docume
 <h2>Preuve</h2>
 <p>Dossier : <code>preuves/phase-0/</code></p>
 <h2>Verdict officiel</h2>
-<p>PASS. Source : <code>00-DIRECTION/phase-0-verdict.md</code>.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>
+<p>PASS. Source : <code>00-DIRECTION/phase-0-verdict.md</code>.</p>
+<h2>Code déterminant</h2>
+<p>Emplacement : <code>outils/inventaire.py:12-29</code></p>
+<pre><code>def classer(args):
+    rel, full = args
+    parts = rel.split(os.sep)
+    nom = parts[-1]
+    ext = os.path.splitext(nom)[1].lower()
+    try: taille = os.lstat(full).st_size
+    except OSError as e: return (rel,ext,-1,&quot;illisible&quot;,&quot;erreur_&quot;+type(e).__name__,)
+    if any(c in CODE for c in parts[:-1]) or nom in CODE: return (rel,ext,taille,&quot;exclu&quot;,&quot;dossier_code&quot;)
+    def sonde(tout):
+        try: lire(full,tout); return None
+        except Exception as e: return type(e).__name__
+    if nom.startswith(&quot;.&quot;) or nom.startswith(&quot;~$&quot;): sonde(False); return (rel,ext,taille,&quot;exclu&quot;,&quot;cache&quot;)
+    if ext not in EXT: sonde(False); return (rel,ext,taille,&quot;exclu&quot;,&quot;extension&quot;)
+    if taille == 0: return (rel,ext,taille,&quot;illisible&quot;,&quot;vide&quot;)
+    if taille &gt; MAX: sonde(False); return (rel,ext,taille,&quot;exclu&quot;,&quot;taille&quot;)
+    err = sonde(True)
+    if err: return (rel,ext,taille,&quot;illisible&quot;,&quot;erreur_&quot;+err)
+    return (rel,ext,taille,&quot;pris_en_charge&quot;,&quot;&quot;)</code></pre>
+<p>Explication : Chaque fichier reçoit un statut et une raison : exclu, illisible ou pris en charge. Rien n'est jeté en silence, tout est compté, c'est ce qui permet de dire 28276 fichiers égaux à <code>find</code>.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>

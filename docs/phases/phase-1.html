@@ -33,4 +33,30 @@ document.addEventListener('DOMContentLoaded',function(){setTheme(document.docume
 <h2>Preuve</h2>
 <p>Dossier : <code>preuves/phase-1/</code></p>
 <h2>Verdict officiel</h2>
-<p>PASS. Source : <code>00-DIRECTION/phase-1-verdict.md</code>.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>
+<p>PASS. Source : <code>00-DIRECTION/phase-1-verdict.md</code>.</p>
+<h2>Code déterminant</h2>
+<p>Emplacement : <code>rag/client.py:18-40</code></p>
+<pre><code>def _post(b, chemin, corps):
+    url = b[&quot;base_url&quot;].rstrip(&quot;/&quot;) + chemin
+    entetes = {&quot;Content-Type&quot;: &quot;application/json&quot;}
+    if b.get(&quot;cle_env&quot;):
+        valeur = os.environ.get(b[&quot;cle_env&quot;], &quot;&quot;)
+        if valeur:
+            entetes[&quot;Authorization&quot;] = &quot;Bearer &quot; + valeur
+    donnees = json.dumps(corps).encode(&quot;utf-8&quot;)
+    derniere = None
+    for essai in range(3):
+        try:
+            req = urllib.request.Request(url, data=donnees, headers=entetes, method=&quot;POST&quot;)
+            with urllib.request.urlopen(req, timeout=600) as r:
+                return json.loads(r.read().decode(&quot;utf-8&quot;))
+        except urllib.error.HTTPError as e:
+            if e.code &lt; 500 and e.code != 429:
+                raise RuntimeError(f&quot;HTTP {e.code} sur {url}&quot;) from e
+            derniere = e
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            derniere = e
+        if essai &lt; 2:
+            time.sleep(1 + essai)  # attente croissante : 1 s puis 2 s
+    raise RuntimeError(f&quot;échec réseau après 3 essais sur {url}: {derniere}&quot;)</code></pre>
+<p>Explication : C'est le seul endroit qui parle au réseau. La clé n'est jamais écrite : on lit seulement le NOM de la variable d'environnement. En cas de panne, 3 essais avec une attente de 1 s puis 2 s.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>

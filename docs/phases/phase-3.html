@@ -39,4 +39,20 @@ document.addEventListener('DOMContentLoaded',function(){setTheme(document.docume
 <h2>Preuve</h2>
 <p>Dossier : <code>preuves/phase-3/</code></p>
 <h2>Verdict officiel</h2>
-<p>PARTIEL (le fichier de verdict écrit : PASS avec écarts ; citations 0,8571 &lt; 0,95). Source : <code>00-DIRECTION/phase-3-verdict.md</code>.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>
+<p>PARTIEL (le fichier de verdict écrit : PASS avec écarts ; citations 0,8571 &lt; 0,95). Source : <code>00-DIRECTION/phase-3-verdict.md</code>.</p>
+<h2>Code déterminant</h2>
+<p>Emplacement : <code>rag/recherche.py:45-51</code></p>
+<pre><code>    dense.sort(key=lambda t: -t[0])
+    lexical.sort(key=lambda t: t[0])
+    rrf = {}
+    for rang, (_, nom, id_) in enumerate(dense[:CANDIDATS]):
+        rrf[(nom, id_)] = rrf.get((nom, id_), 0.0) + 1.0 / (K_RRF + rang + 1)
+    for rang, (_, nom, id_) in enumerate(lexical[:CANDIDATS]):
+        rrf[(nom, id_)] = rrf.get((nom, id_), 0.0) + 1.0 / (K_RRF + rang + 1)</code></pre>
+<p>Explication : Fusion RRF : chaque passage gagne 1/(60 + rang) dans la liste par sens (cosinus) et dans la liste par mots (BM25). Un passage bien classé dans les deux listes passe devant.</p>
+<p>Emplacement : <code>rag/reponse.py:10-13</code></p>
+<pre><code>def repondre(question, resultats, reglages):
+    &quot;&quot;&quot;Rend {texte, refus, sources}. Refus si rien n&#x27;est trouvé ou si le cosinus max est sous le seuil.&quot;&quot;&quot;
+    if not resultats or max(r[&quot;cosinus&quot;] for r in resultats) &lt; reglages[&quot;seuil_refus&quot;]:
+        return valider(&quot;reponse&quot;, {&quot;texte&quot;: REFUS, &quot;refus&quot;: True, &quot;sources&quot;: []})</code></pre>
+<p>Explication : Le refus est décidé avant d'appeler le modèle : si le meilleur cosinus est sous <code>seuil_refus</code>, la réponse est « Non couvert par les documents indexés. »</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>

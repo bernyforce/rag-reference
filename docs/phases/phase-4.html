@@ -39,4 +39,23 @@ document.addEventListener('DOMContentLoaded',function(){setTheme(document.docume
 <h2>Preuve</h2>
 <p>Dossier : <code>preuves/phase-4/</code></p>
 <h2>Verdict officiel</h2>
-<p>PARTIEL (citations 0,8929 &lt; 0,95). Source : <code>00-DIRECTION/phase-4-verdict.md</code>.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>
+<p>PARTIEL (citations 0,8929 &lt; 0,95). Source : <code>00-DIRECTION/phase-4-verdict.md</code>.</p>
+<h2>Code déterminant</h2>
+<p>Emplacement : <code>outils/evaluer.py:40-44</code></p>
+<pre><code>def citation_exacte(sources, fichier_or, page_or):
+    for s in sources:
+        if fichier_or.replace(&quot;\\&quot;, &quot;/&quot;).endswith(s[&quot;fichier&quot;]) and str(s[&quot;page&quot;]) == str(page_or):
+            return True
+    return False</code></pre>
+<p>Explication : Une citation est exacte seulement si le fichier ET la page correspondent à la réponse d'or. C'est cette règle stricte qui donne 0,8929.</p>
+<p>Emplacement : <code>rag/reponse.py:14-22</code></p>
+<pre><code>    contexte = &quot;\n\n&quot;.join(f&quot;[{i}] {r[&#x27;texte&#x27;]}&quot; for i, r in enumerate(resultats, start=1))
+    systeme = (&quot;Réponds seulement à partir des passages fournis. Cite [n] après chaque phrase. &quot;
+               f&quot;Si les passages ne permettent pas de répondre, écris exactement : {REFUS}&quot;)
+    msgs = [{&quot;role&quot;: &quot;system&quot;, &quot;content&quot;: systeme},
+            {&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: f&quot;Passages :\n{contexte}\n\nQuestion : {question}&quot;}]
+    opts = {&quot;temperature&quot;: 0}
+    if client.bloc(&quot;reponse&quot;).get(&quot;fournisseur&quot;) == &quot;local&quot;:
+        opts[&quot;chat_template_kwargs&quot;] = {&quot;enable_thinking&quot;: False}
+    texte = client.chat(&quot;reponse&quot;, msgs, **opts).strip()</code></pre>
+<p>Explication : Le modèle reçoit les passages numérotés, doit citer [n] après chaque phrase, avec une température 0 pour des réponses stables.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>

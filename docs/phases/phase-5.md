@@ -18,3 +18,26 @@ Dossier : `preuves/phase-5/`
 
 ## Verdict officiel
 PASS (3e tentative, réserve D3). Source : `00-DIRECTION/phase-5d-verdict.md`.
+
+<!-- code-determinant:debut -->
+## Code déterminant
+
+Emplacement : `rag/cli.py:235-245`
+
+```python
+    with tempfile.TemporaryDirectory() as tmp:
+        with tarfile.open(a.fichier, "r:gz") as t:
+            for m in t.getmembers():
+                if not m.isfile() or m.name.startswith("/") or ".." in Path(m.name).parts:
+                    print(f"Membre refusé: {m.name}", file=sys.stderr)
+                    return 1
+            t.extractall(tmp, filter="data")
+        manifeste = json.loads((Path(tmp) / "MANIFEST.json").read_text(encoding="utf-8"))
+        for nom, sha in manifeste.items():
+            if not (Path(tmp) / nom).is_file() or _sha(Path(tmp) / nom) != sha:
+                print(f"Manifeste invalide pour {nom}", file=sys.stderr)
+```
+
+Explication : L'import refuse toute archive dangereuse : chemin absolu, `..`, ou SHA-256 différent du manifeste. On peut déplacer l'index sans risque.
+
+<!-- code-determinant:fin -->

@@ -33,4 +33,33 @@ document.addEventListener('DOMContentLoaded',function(){setTheme(document.docume
 <h2>Preuve</h2>
 <p>Dossier : <code>preuves/phase-2/</code></p>
 <h2>Verdict officiel</h2>
-<p>PASS. Source : <code>00-DIRECTION/phase-2-verdict.md</code>.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>
+<p>PASS. Source : <code>00-DIRECTION/phase-2-verdict.md</code>.</p>
+<h2>Code déterminant</h2>
+<p>Emplacement : <code>rag/cli.py:21-46</code></p>
+<pre><code>def cmd_connect(a):
+    chemin = Path(a.dossier).expanduser().resolve()
+    if not chemin.is_dir():
+        print(f&quot;Dossier introuvable: {chemin}&quot;, file=sys.stderr)
+        return 1
+    liste = config.dossiers()
+    nom = config.nom_collection(chemin)
+    if not any(d[&quot;chemin&quot;] == str(chemin) for d in liste):
+        liste.append({&quot;chemin&quot;: str(chemin), &quot;collection&quot;: nom})
+        config.ecrire_dossiers(liste)
+    _sortie({&quot;connecte&quot;: str(chemin), &quot;collection&quot;: nom})
+    return 0
+
+
+def cmd_disconnect(a):
+    chemin = str(Path(a.dossier).expanduser().resolve())
+    liste = config.dossiers()
+    cible = [d for d in liste if d[&quot;chemin&quot;] == chemin]
+    if not cible:
+        print(f&quot;Dossier non branché: {chemin}&quot;, file=sys.stderr)
+        return 0
+    config.ecrire_dossiers([d for d in liste if d[&quot;chemin&quot;] != chemin])
+    for d in cible:
+        shutil.rmtree(config.dossier_collection(d[&quot;collection&quot;]), ignore_errors=True)
+    _sortie({&quot;deconnecte&quot;: chemin, &quot;collections_supprimees&quot;: [d[&quot;collection&quot;] for d in cible]})
+    return 0</code></pre>
+<p>Explication : <code>connect</code> ajoute le dossier à <code>dossiers.yaml</code>, <code>disconnect</code> le retire et efface sa collection, et elle seule. C'est ce qui rend l'outil prêt à l'emploi.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>

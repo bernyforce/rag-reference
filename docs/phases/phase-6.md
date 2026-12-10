@@ -16,3 +16,22 @@ Dossier : `preuves/phase-6/`
 
 ## Verdict officiel
 PASS (3e tentative). Source : `00-DIRECTION/phase-6c-verdict.md`.
+
+<!-- code-determinant:debut -->
+## Code déterminant
+
+Emplacement : `docs/video/montage.py:20-26`
+
+```python
+def lire_script():
+    scenes, cur = [], None
+    for ligne in (HERE / "script.md").read_text(encoding="utf-8").splitlines():
+        m = re.match(r"## Scène (\d+) : (.*)", ligne)
+        if m:
+            cur = {"n": int(m.group(1)), "titre": m.group(2), "images": [], "narration": [], "commande": "", "preuve": ""}
+            scenes.append(cur)
+```
+
+Explication : La vidéo part d'un seul fichier, `script.md`. Chaque titre « Scène N » ouvre une scène avec ses images et sa narration : on refait la vidéo en relançant le script.
+
+<!-- code-determinant:fin -->

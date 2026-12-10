@@ -31,5 +31,7 @@ Point d'entrée : [rapport final](rapport-final.md). Rejeu pas à pas : `REJOUER
 - [Phase 7 : Rejeu à froid](phases/phase-7.md)
 
 ## Autres
+- [Carte des fichiers](carte-des-fichiers.md)
+- [Présentation par phase](presentation.md)
 - [Décision sur le skill](decision-skill.md)
 - [Sources](sources.md)

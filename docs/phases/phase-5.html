@@ -42,4 +42,18 @@ document.addEventListener('DOMContentLoaded',function(){setTheme(document.docume
 <h2>Preuve</h2>
 <p>Dossier : <code>preuves/phase-5/</code></p>
 <h2>Verdict officiel</h2>
-<p>PASS (3e tentative, réserve D3). Source : <code>00-DIRECTION/phase-5d-verdict.md</code>.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>
+<p>PASS (3e tentative, réserve D3). Source : <code>00-DIRECTION/phase-5d-verdict.md</code>.</p>
+<h2>Code déterminant</h2>
+<p>Emplacement : <code>rag/cli.py:235-245</code></p>
+<pre><code>    with tempfile.TemporaryDirectory() as tmp:
+        with tarfile.open(a.fichier, &quot;r:gz&quot;) as t:
+            for m in t.getmembers():
+                if not m.isfile() or m.name.startswith(&quot;/&quot;) or &quot;..&quot; in Path(m.name).parts:
+                    print(f&quot;Membre refusé: {m.name}&quot;, file=sys.stderr)
+                    return 1
+            t.extractall(tmp, filter=&quot;data&quot;)
+        manifeste = json.loads((Path(tmp) / &quot;MANIFEST.json&quot;).read_text(encoding=&quot;utf-8&quot;))
+        for nom, sha in manifeste.items():
+            if not (Path(tmp) / nom).is_file() or _sha(Path(tmp) / nom) != sha:
+                print(f&quot;Manifeste invalide pour {nom}&quot;, file=sys.stderr)</code></pre>
+<p>Explication : L'import refuse toute archive dangereuse : chemin absolu, <code>..</code>, ou SHA-256 différent du manifeste. On peut déplacer l'index sans risque.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>

@@ -33,4 +33,30 @@ document.addEventListener('DOMContentLoaded',function(){setTheme(document.docume
 <h2>Preuve</h2>
 <p>Dossier : <code>preuves/phase-3b/</code></p>
 <h2>Verdict officiel</h2>
-<p>PASS. Source : <code>00-DIRECTION/phase-3b-verdict.md</code>.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>
+<p>PASS. Source : <code>00-DIRECTION/phase-3b-verdict.md</code>.</p>
+<h2>Code déterminant</h2>
+<p>Emplacement : <code>rag/cockpit.py:175-188</code></p>
+<pre><code>def basculer(role, modele, qui=&quot;cockpit&quot;):
+    &quot;&quot;&quot;Change `modele:` du bloc du rôle dans modeles.yaml (commentaires conservés), sauvegarde horodatée avant.&quot;&quot;&quot;
+    modele = modele.strip()
+    if not re.fullmatch(r&quot;[\w./:@+-]+&quot;, modele):
+        raise ValueError(&quot;nom de modèle invalide&quot;)
+    f = config.fichier_modeles()
+    if role not in config.modeles():
+        raise KeyError(f&quot;rôle inconnu : {role}&quot;)
+    rep = f.parent / &quot;.backups&quot;
+    rep.mkdir(exist_ok=True)
+    sauve = rep / f&quot;{f.name}.bak-{datetime.datetime.now():%Y%m%d-%H%M%S-%f}&quot;
+    shutil.copy2(f, sauve)
+    if sauve.read_bytes() != f.read_bytes():
+        raise RuntimeError(&quot;sauvegarde non conforme, modification annulée&quot;)</code></pre>
+<p>Explication : Avant de changer de modèle, le cockpit copie <code>modeles.yaml</code> dans <code>.backups/</code> et vérifie la copie octet pour octet. Si la copie diffère, rien n'est modifié.</p>
+<p>Emplacement : <code>rag/cockpit.py:51-57</code></p>
+<pre><code>def actif_le(date_heure):
+    &quot;&quot;&quot;Dernier événement « bascule » par rôle, à la date donnée ou avant (ISO). Rend {role: modele}.&quot;&quot;&quot;
+    res = {}
+    for e in sorted(evenements(), key=lambda e: e[&quot;horodatage&quot;]):
+        if e.get(&quot;action&quot;) == &quot;bascule&quot; and e[&quot;horodatage&quot;] &lt;= date_heure:
+            res[e[&quot;role&quot;]] = e[&quot;modele&quot;]
+    return res</code></pre>
+<p>Explication : La requête « actif le » relit le journal des bascules et rend, pour chaque rôle, le dernier modèle actif à la date demandée.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>

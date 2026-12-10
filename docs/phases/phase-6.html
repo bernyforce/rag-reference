@@ -36,4 +36,14 @@ document.addEventListener('DOMContentLoaded',function(){setTheme(document.docume
 <h2>Preuve</h2>
 <p>Dossier : <code>preuves/phase-6/</code></p>
 <h2>Verdict officiel</h2>
-<p>PASS (3e tentative). Source : <code>00-DIRECTION/phase-6c-verdict.md</code>.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>
+<p>PASS (3e tentative). Source : <code>00-DIRECTION/phase-6c-verdict.md</code>.</p>
+<h2>Code déterminant</h2>
+<p>Emplacement : <code>docs/video/montage.py:20-26</code></p>
+<pre><code>def lire_script():
+    scenes, cur = [], None
+    for ligne in (HERE / &quot;script.md&quot;).read_text(encoding=&quot;utf-8&quot;).splitlines():
+        m = re.match(r&quot;## Scène (\d+) : (.*)&quot;, ligne)
+        if m:
+            cur = {&quot;n&quot;: int(m.group(1)), &quot;titre&quot;: m.group(2), &quot;images&quot;: [], &quot;narration&quot;: [], &quot;commande&quot;: &quot;&quot;, &quot;preuve&quot;: &quot;&quot;}
+            scenes.append(cur)</code></pre>
+<p>Explication : La vidéo part d'un seul fichier, <code>script.md</code>. Chaque titre « Scène N » ouvre une scène avec ses images et sa narration : on refait la vidéo en relançant le script.</p></article><p><a href="#top">Retour en haut</a></p></main></body></html>

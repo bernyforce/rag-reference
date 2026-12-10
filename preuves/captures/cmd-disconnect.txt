@@ -1,0 +1,26 @@
+$ ./rag.sh disconnect /private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/9f2c4d7b-1161-4191-a618-82fecb2e1504/scratchpad/demo/corpus && ./rag.sh status
+{"deconnecte": "/private/tmp/claude-501/-Users-bf-orca-workspaces-rag-reference-marron/9f2c4d7b-1161-4191-a618-82fecb2e1504/scratchpad/demo/corpus", "collections_supprimees": ["corpus-c28ab59b"]}
+{
+ "modeles": {
+  "reponse": {
+   "base_url": "http://127.0.0.1:11434/v1",
+   "modele": "qwen2.5:1.5b"
+  },
+  "embeddings": {
+   "base_url": "http://127.0.0.1:11434/v1",
+   "modele": "bge-m3"
+  },
+  "vision": {
+   "base_url": "http://127.0.0.1:11434/v1",
+   "modele": "qwen2.5vl-3b-cpu",
+   "actif": false
+  },
+  "reranker": {
+   "base_url": "http://127.0.0.1:8092/v1",
+   "modele": "bge-reranker-v2-m3",
+   "actif": false
+  }
+ },
+ "collections": []
+}
+[code de sortie 0]
